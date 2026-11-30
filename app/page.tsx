@@ -6,7 +6,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://facturationpro.com
 
 export const metadata: Metadata = buildMetadata({
   title: 'Facturation électronique obligatoire 2026 : Êtes-vous prêt ?',
-  description: 'La facturation électronique devient obligatoire pour toutes les entreprises françaises. Découvrez les échéances, les obligations légales et les logiciels conformes pour être en règle.',
+  description: 'La facturation électronique est obligatoire dès 2026. Comparez les meilleurs logiciels conformes et préparez-vous avec notre guide et checklist.',
   path: '/',
   type: 'website',
 })
