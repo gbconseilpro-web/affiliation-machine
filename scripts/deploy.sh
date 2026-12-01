@@ -30,3 +30,15 @@ echo "=============================="
 echo "==> DEPLOY OK: $(date)"
 echo "==> Site : $SITE_URL"
 echo "=============================="
+
+# IndexNow : notification automatique apres chaque deploiement reussi
+INDEXNOW_KEY="ab66357b2f72bb572bae7e1a050bb4d7caecf8a25bc683b9e3f2ce23a1f49864"
+PORT=3000
+URLS=$(curl -s "http://127.0.0.1:$PORT/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's#</*loc>##g' | grep -v '/images/')
+if [ -n "$URLS" ]; then
+  JSON_URLS=$(printf '%s\n' $URLS | sed 's/.*/\"&\"/' | paste -sd, -)
+  PAYLOAD="{\"host\":\"facturationpro.com\",\"key\":\"$INDEXNOW_KEY\",\"keyLocation\":\"https://facturationpro.com/$INDEXNOW_KEY.txt\",\"urlList\":[$JSON_URLS]}"
+  IN_CODE=$(curl -s -o /dev/null -w "%{http_code}" -m 20 -X POST "https://api.indexnow.org/indexnow" \
+    -H "Content-Type: application/json; charset=utf-8" --data "$PAYLOAD" || echo "000")
+  echo "==> IndexNow : $(printf '%s\n' $URLS | wc -l) URL envoyees, reponse $IN_CODE (200 ou 202 = acceptees)"
+fi
