@@ -6032,6 +6032,640 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
     tags: ['artisan', 'batiment', 'logiciel facturation', 'peintre', 'macon', 'charpentier', 'Axonaut'],
   },
 
+  // ============================================================
+  // ARTICLE A6 : logiciel-facturation-auto-entrepreneur-gratuit
+  // Requete : logiciel facturation auto-entrepreneur gratuit
+  // Volume estime : 2 000-4 000 / mois
+  // ============================================================
+  {
+    slug: 'logiciel-facturation-auto-entrepreneur-gratuit',
+    title: 'Logiciel de facturation gratuit pour auto-entrepreneur : ce qui existe vraiment (2026)',
+    metaTitle: 'Logiciel de facturation gratuit pour auto-entrepreneur 2026 : comparatif complet',
+    metaDescription: 'Quels logiciels de facturation sont vraiment gratuits pour les auto-entrepreneurs en 2026 ? Tiime, Freebe Free, outils en ligne : comparatif honnete des limites et alternatives payantes a 7 EUR/mois.',
+    excerpt: 'Tiime, Freebe, Indy, outils en ligne gratuits : on fait le tour de ce qui est reellement gratuit pour un auto-entrepreneur en 2026, et ce que ca ne couvre pas (e-facturation 2027, synchro bancaire, alertes TVA).',
+    date: '2026-12-01',
+    readTime: 12,
+    category: 'Logiciels',
+    keywords: ['logiciel facturation auto entrepreneur gratuit', 'facturation gratuite auto entrepreneur', 'tiime gratuit auto entrepreneur', 'outil facturation gratuit freelance', 'facturation en ligne gratuite'],
+    image: '/blog/logiciel-facturation-auto-entrepreneur-gratuit.svg',
+    author: "L'equipe FacturationPro",
+    tags: ['gratuit', 'auto-entrepreneur', 'micro-entrepreneur', 'Tiime', 'facturation'],
+    content: `
+<h2>Un logiciel de facturation vraiment gratuit pour auto-entrepreneur : ca existe ?</h2>
+<p>La reponse courte : oui, mais avec des limites importantes. En 2026, quelques logiciels proposent une offre gratuite utilisable pour une micro-entreprise peu active. La vraie question n'est pas "gratuit ou pas ?" mais "gratuit jusqu'ou ?" : e-facturation obligatoire en 2027, synchronisation bancaire, alertes de seuil TVA et rappels URSSAF sont rarement inclus dans les offres gratuites.</p>
+<p>Ce guide fait le tour honnete de ce qui existe, ce que ca couvre reellement, et quand ca vaut la peine de passer a un outil payant (souvent des 7 EUR/mois).</p>
+
+<h2>Tiime AE : la meilleure option gratuite pour les debutants</h2>
+<p><a href="https://c3po.link/QsBurabSNE" rel="nofollow sponsored">Tiime</a> propose une offre gratuite permanente, appele Tiime AE, specifiquement orientee micro-entreprises et auto-entrepreneurs. C'est l'outil gratuit le plus complet du marche francais en 2026.</p>
+<p><strong>Ce que Tiime gratuit couvre reellement :</strong></p>
+<ul>
+<li>Creation et envoi de factures conformes (mentions obligatoires automatiques, numerotation chronologique)</li>
+<li>Devis et conversion en facture en un clic</li>
+<li>Suivi des encaissements et des impayes</li>
+<li>Application mobile iOS et Android tres bien notee (4,5/5 sur les stores)</li>
+<li>Archivage legale des factures (10 ans, obligation fiscale)</li>
+<li>Export PDF et envoi par mail depuis l'app</li>
+</ul>
+<p><strong>Ce que Tiime gratuit ne couvre pas :</strong></p>
+<ul>
+<li>La synchronisation bancaire automatique (disponible a partir de Tiime Account, payant)</li>
+<li>Les alertes de depassement du seuil TVA en temps reel</li>
+<li>Les declarations URSSAF pre-remplies (disponibles avec Tiime Account)</li>
+<li>La facturation electronique certifiee pour 2027 (en cours de roadmap)</li>
+<li>Le suivi de temps par projet</li>
+<li>Les notes de frais et remboursements</li>
+</ul>
+<p><strong>Pour qui Tiime gratuit est adapte :</strong> un auto-entrepreneur qui demarre, avec moins de 20 clients par an et qui gere sa comptabilite manuellement. Des que l'activite monte, les gains de temps de la version payante (12 EUR/mois) justifient largement l'investissement.</p>
+
+<h2>Indy : version gratuite limitee mais bon point de depart</h2>
+<p><a href="https://www.indy.fr/?ae=2183" rel="nofollow sponsored">Indy</a> propose une offre d'essai gratuit de 30 jours, puis son plan le plus bas demarre a 7 EUR/mois. Il n'existe pas de version gratuite permanente d'Indy, contrairement a ce qu'on peut lire. L'essai gratuit couvre toutes les fonctionnalites du plan Pro pendant 30 jours, ce qui permet de bien evaluer l'outil.</p>
+<p>Apres 30 jours, sans abonnement, l'acces est bloque. Les factures restent archivees mais non editables.</p>
+<p><strong>Pourquoi l'essai Indy vaut quand meme le coup :</strong></p>
+<ul>
+<li>30 jours pour tester la synchro bancaire la plus rapide du marche (Open Banking)</li>
+<li>Alertes de seuil TVA en temps reel (36 800 EUR pour les services en 2026)</li>
+<li>Rappels de declaration URSSAF avec montant calcule automatiquement</li>
+<li>Application mobile complete iOS/Android</li>
+</ul>
+<p>Si vous hesitez sur un outil payant, l'essai Indy 30 jours gratuit est probablement le meilleur test disponible sur le marche.</p>
+
+<h2>Freebe : version gratuite limitee a 3 factures par mois</h2>
+<p><a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog" rel="nofollow sponsored">Freebe</a> a eu une offre gratuite par le passe, mais en 2026 l'offre d'entree est son plan Starter a 9 EUR/mois avec un essai gratuit 30 jours. Certains articles anciens mentionnent encore une limitation a 3 factures/mois, qui correspond a une offre abandonnee.</p>
+<p>La bonne nouvelle : l'essai gratuit 30 jours de Freebe ne necessite pas de carte bancaire, ce qui en fait un test sans risque.</p>
+
+<h2>Outils en ligne gratuits : attention aux fausses bonnes idees</h2>
+<p>Il existe des generateurs de factures gratuits en ligne (Zervant, Invoice Ninja, Facture.net). Voici ce qu'il faut savoir avant de les utiliser :</p>
+<ul>
+<li><strong>Conformite limitee :</strong> certains n'incluent pas automatiquement toutes les mentions obligatoires pour une micro-entreprise francaise (mention de franchise TVA, SIRET, penalites de retard). Une facture non conforme expose a une amende</li>
+<li><strong>Archivage incertain :</strong> l'obligation d'archivage sur 10 ans impose un stockage fiable. Si le service ferme ou si vous perdez votre acces, vous etes en infraction</li>
+<li><strong>Incompatibilite e-facturation 2027 :</strong> ces outils ne sont pas positionnes pour obtenir la certification PDP/OD requise pour l'obligation d'emission de septembre 2027</li>
+<li><strong>Export comptable inexistant :</strong> si vous travaillez avec un expert-comptable, l'absence d'export FEC standardise fait perdre du temps (et de l'argent en honoraires) a la cloture</li>
+</ul>
+<p>Pour une activite serieuse, meme debutante, les outils gratuits en ligne presentent plus de risques que d'economies.</p>
+
+<h2>Facture.net et Henrri : les solutions gratuites grand public</h2>
+<p>Facture.net (rachete par Henrri) est l'outil gratuit le plus connu en France pour la facturation independante. Il couvre la creation de factures basiques et le suivi des encaissements. Les limites sont reelles : pas de synchro bancaire, pas d'alertes TVA, pas de certification e-facturation, interface datable.</p>
+<p>Henrri (l'outil integre a Facture.net) a ete rachete par Tiime en 2024. Les deux bases ont ete fusionnees progressivement. Si vous utilisez encore Henrri/Facture.net, la migration vers Tiime AE est recommandee car l'outil sera progressivement deprecie.</p>
+
+<h2>L'alternative : 7 EUR/mois pour tout couvrir</h2>
+<p>Pour mettre les choses en perspective : le plan Solo d'<a href="https://www.indy.fr/?ae=2183" rel="nofollow sponsored">Indy</a> a 7 EUR/mois represente moins d'une heure de travail pour la quasi-totalite des auto-entrepreneurs. Ce que ca apporte en plus d'un outil gratuit :</p>
+<ul>
+<li>Synchronisation bancaire automatique : economise 30 a 60 minutes par mois de rapprochement manuel</li>
+<li>Alertes TVA en temps reel : evite le depassement de seuil non detecte (et les regularisations fiscales associees)</li>
+<li>Rappels URSSAF automatiques avec montant calcule : elimine les risques d'oubli et les majorations (5 a 10% du montant)</li>
+<li>Conformite e-facturation 2027 : vous n'avez pas a migrer en urgence l'an prochain</li>
+</ul>
+<p>Pour la tres grande majorite des auto-entrepreneurs actifs, le passage a 7 EUR/mois se rembourse au premier rappel URSSAF evite ou a la premiere heure de rapprochement bancaire economisee.</p>
+
+<h2>Comparatif synthese : gratuit vs payant</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;">
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">Outil</th>
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">Prix</th>
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">Synchro bancaire</th>
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">Alertes TVA/URSSAF</th>
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">E-fact. 2027</th>
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">Pour qui</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid #e2e8f0;">
+<td style="padding:10px 12px;"><strong>Tiime AE</strong></td>
+<td style="padding:10px 12px;">Gratuit</td>
+<td style="padding:10px 12px;">Non (payant)</td>
+<td style="padding:10px 12px;">Non</td>
+<td style="padding:10px 12px;">En cours</td>
+<td style="padding:10px 12px;">Debutant, peu de factures</td>
+</tr>
+<tr style="background:#f8fafc;border-bottom:1px solid #e2e8f0;">
+<td style="padding:10px 12px;"><strong>Indy Solo</strong></td>
+<td style="padding:10px 12px;">7 EUR/mois</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">En cours</td>
+<td style="padding:10px 12px;">Auto-entrepreneur actif</td>
+</tr>
+<tr style="border-bottom:1px solid #e2e8f0;">
+<td style="padding:10px 12px;"><strong>Freebe Starter</strong></td>
+<td style="padding:10px 12px;">9 EUR/mois</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Partiel</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Freelance SASU/EURL</td>
+</tr>
+<tr style="background:#f8fafc;border-bottom:1px solid #e2e8f0;">
+<td style="padding:10px 12px;"><strong>Facture.net/Henrri</strong></td>
+<td style="padding:10px 12px;">Gratuit</td>
+<td style="padding:10px 12px;">Non</td>
+<td style="padding:10px 12px;">Non</td>
+<td style="padding:10px 12px;">Non</td>
+<td style="padding:10px 12px;">Usage tres ponctuel uniquement</td>
+</tr>
+<tr style="border-bottom:1px solid #e2e8f0;">
+<td style="padding:10px 12px;"><strong>Pennylane</strong></td>
+<td style="padding:10px 12px;">26 EUR/mois</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Certifie</td>
+<td style="padding:10px 12px;">Avec expert-comptable</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Notre recommandation par profil</h2>
+<ul>
+<li><strong>Auto-entrepreneur qui demarre, moins de 10 factures par an :</strong> Tiime AE gratuit est suffisant pour commencer. Passez a Tiime Account (12 EUR/mois) quand l'activite devient reguliere.</li>
+<li><strong>Auto-entrepreneur actif avec synchro bancaire necessaire :</strong> Indy a 7 EUR/mois est le meilleur rapport qualite/prix, sans hesitation.</li>
+<li><strong>Freelance en SASU ou EURL :</strong> Freebe a 9 EUR/mois ou Pennylane selon si vous avez un expert-comptable.</li>
+<li><strong>TPE avec salaries et CRM :</strong> Axonaut ou Sellsy, qui depassent le scope "gratuit" mais couvrent vraiment le besoin.</li>
+</ul>
+<p>Pour une comparaison complete de tous les logiciels, consultez notre <a href="/comparatif">comparatif logiciels de facturation 2026</a> ou notre <a href="/blog/logiciel-facturation-auto-entrepreneur">guide complet pour auto-entrepreneur</a>.</p>
+
+<h2>FAQ : logiciel de facturation gratuit auto-entrepreneur</h2>
+<p><strong>Tiime est-il vraiment gratuit pour les auto-entrepreneurs ?</strong> Oui, Tiime AE est gratuit de facon permanente pour les micro-entrepreneurs. Les fonctionnalites avancees (synchro bancaire, declarations URSSAF, e-facturation) sont dans les plans payants a partir de 12 EUR/mois.</p>
+<p><strong>Un logiciel gratuit est-il suffisant pour etre conforme en 2026 ?</strong> Tiime AE couvre les mentions obligatoires et l'archivage legal. En revanche, l'obligation d'emission de factures electroniques prevue pour 2027 necessite un outil certifie que les solutions gratuites actuelles ne couvrent pas encore.</p>
+<p><strong>Peut-on utiliser Excel ou Word pour facturer en tant qu'auto-entrepreneur ?</strong> Techniquement oui, mais c'est risque : il est facile d'oublier une mention obligatoire, de faire une erreur de numerotation ou de ne pas archiver correctement. Les outils dedies automatisent tout ca pour quelques euros par mois.</p>
+<p><strong>Indy a-t-il une version gratuite ?</strong> Indy propose un essai gratuit de 30 jours couvrant toutes les fonctionnalites. Il n'existe pas de plan Indy gratuit permanent apres cet essai.</p>
+<p><strong>Quel outil gratuit pour faire une premiere facture rapidement ?</strong> Tiime AE permet de creer une premiere facture conforme en moins de 5 minutes, sans inscription fastidieuse ni carte bancaire.</p>
+    `.trim(),
+  },
+
+  // ============================================================
+  // ARTICLE A7 : facture-avoir-comment-faire
+  // Requete : facture avoir comment faire
+  // Volume estime : ~1 000 / mois
+  // ============================================================
+  {
+    slug: 'facture-avoir-comment-faire',
+    title: "Facture d'avoir : comment faire, que doit-elle contenir et quand l'emettre ? (guide 2026)",
+    metaTitle: "Facture d'avoir : comment faire et mentions obligatoires 2026",
+    metaDescription: "Comment rediger une facture d'avoir conforme en 2026 : mentions obligatoires, cas d'utilisation (remboursement, remise, correction), modele gratuit et logiciels qui l'automatisent.",
+    excerpt: "Remboursement d'un client, correction d'erreur ou remise commerciale : la facture d'avoir est obligatoire dans plusieurs situations. Guide complet sur quand l'emettre, ce qu'elle doit contenir et comment la creer rapidement.",
+    date: '2026-12-01',
+    readTime: 10,
+    category: 'Guides',
+    keywords: ["facture avoir comment faire", "note de credit", "avoir facture freelance", "modele facture avoir", "remboursement facture auto entrepreneur"],
+    image: '/blog/facture-avoir-comment-faire.svg',
+    author: "L'equipe FacturationPro",
+    tags: ['avoir', 'facture', 'remboursement', 'mentions obligatoires', 'auto-entrepreneur'],
+    content: `
+<h2>Qu'est-ce qu'une facture d'avoir ?</h2>
+<p>Une facture d'avoir (ou note de credit) est un document comptable qui annule ou reduit partiellement une facture precedemment emise. C'est en quelque sorte le "contraire" d'une facture : au lieu de reclamer un paiement, vous reconnaissez une dette vis-a-vis de votre client (montant a rembourser, credit commercial, correction d'erreur).</p>
+<p>L'avoir est obligatoire dans plusieurs situations : on ne peut pas modifier ou annuler une facture deja emise. La seule facon legale de corriger une facture, d'accorder une remise apres facturation ou de rembourser un client est d'emettre un avoir.</p>
+
+<h2>Dans quels cas doit-on emettre une facture d'avoir ?</h2>
+<ul>
+<li><strong>Remboursement total ou partiel :</strong> votre client retourne une marchandise, annule une prestation ou demande un remboursement partiel suite a un litige. L'avoir annule la facture initiale (totalement ou en partie) avant le remboursement.</li>
+<li><strong>Correction d'une erreur sur une facture :</strong> montant errone, mauvaise designation, taux de TVA incorrect. Vous ne pouvez pas modifier une facture envoyee : vous emettez un avoir pour l'annuler, puis une nouvelle facture correcte.</li>
+<li><strong>Remise commerciale accordee apres facturation :</strong> vous accordez un geste commercial a un bon client apres l'envoi de la facture. L'avoir formalise cette remise de facon comptable.</li>
+<li><strong>Annulation totale d'une commande non livree :</strong> la prestation n'a pas eu lieu et une facture avait ete emise (facture d'acompte par exemple). L'avoir annule l'acompte.</li>
+<li><strong>Fin de contrat et regularisation :</strong> lors de la cloture d'un contrat, si un trop-percu a ete facture, l'avoir regularise la situation avant le solde final.</li>
+</ul>
+
+<h2>Les mentions obligatoires d'une facture d'avoir en 2026</h2>
+<p>Une facture d'avoir est un document fiscal au meme titre qu'une facture. Elle doit contenir :</p>
+<ul>
+<li><strong>La mention "AVOIR" ou "NOTE DE CREDIT"</strong> de facon explicite en titre du document</li>
+<li><strong>Un numero unique et chronologique</strong> dans une sequence d'avoirs (exemple : AV-2026-001), separee de la numerotation des factures</li>
+<li><strong>La date d'emission de l'avoir</strong></li>
+<li><strong>Vos coordonnees completes :</strong> nom/raison sociale, adresse, SIRET, forme juridique</li>
+<li><strong>Les coordonnees de votre client</strong></li>
+<li><strong>La reference a la facture initiale :</strong> numero et date de la facture que l'avoir annule ou corrige (mention obligatoire pour le rapprochement comptable)</li>
+<li><strong>Le detail des lignes :</strong> designation de la prestation ou du bien, quantite, prix unitaire HT, taux de TVA, montant TTC. Les montants sont en negatif si l'avoir annule une facture</li>
+<li><strong>Le montant total HT, la TVA et le total TTC</strong> (en valeur negative ou comme credit)</li>
+<li><strong>Les modalites de remboursement :</strong> credit sur prochaine facture, virement, etc.</li>
+</ul>
+<p>Pour un auto-entrepreneur sous le regime de la franchise de TVA (article 293 B du CGI), la TVA n'apparait pas sur l'avoir, comme elle n'apparait pas sur les factures.</p>
+
+<h2>Comment rediger une facture d'avoir : le modele etape par etape</h2>
+
+<h3>Etape 1 : identifiez la facture a corriger</h3>
+<p>Notez le numero, la date et le montant de la facture initiale. L'avoir doit y faire reference explicitement (exemple : "Avoir sur facture FAC-2026-042 du 15 novembre 2026").</p>
+
+<h3>Etape 2 : determinez le type d'avoir</h3>
+<ul>
+<li><strong>Avoir total :</strong> annule completement la facture initiale. Le montant de l'avoir est egal au montant TTC de la facture.</li>
+<li><strong>Avoir partiel :</strong> corrige une ligne ou reduit le montant. Par exemple, si vous remboursez 20% du montant suite a un retard, l'avoir porte sur 20% du total.</li>
+</ul>
+
+<h3>Etape 3 : renseignez les informations obligatoires</h3>
+<p>Creez un document avec le titre "AVOIR" ou "NOTE DE CREDIT", en reprenant toutes les mentions obligatoires listees ci-dessus. Les montants sont generalement presentes en positif dans un avoir (c'est un credit en faveur du client), la nature du document etant explicite par le titre.</p>
+
+<h3>Etape 4 : precisez les modalites</h3>
+<p>Indiquez clairement si le credit sera : impute sur une prochaine facture (souvent appele "credit note"), rembourse par virement (indiquez alors votre IBAN), ou deduit d'une facture en cours.</p>
+
+<h3>Etape 5 : transmettez et conservez</h3>
+<p>Envoyez l'avoir a votre client par les memes canaux que vos factures. Archivez-le avec vos documents comptables (obligation de 10 ans). En comptabilite, l'avoir genere une ecriture qui annule en tout ou partie la facture initiale.</p>
+
+<h2>Exemple de facture d'avoir</h2>
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:20px;font-size:14px;margin:20px 0;">
+<p style="text-align:center;font-size:18px;font-weight:bold;margin-bottom:20px;">AVOIR N AV-2026-001</p>
+<p><strong>Emetteur :</strong> Marie Dupont - Consultante Independante<br>
+12 rue des Arts, 75003 Paris<br>
+SIRET : 123 456 789 00012<br>
+Micro-entreprise - TVA non applicable (art. 293 B du CGI)</p>
+<p><strong>Client :</strong> Societe Exemple SAS<br>
+8 avenue de la Republique, 69001 Lyon<br>
+SIRET : 987 654 321 00034</p>
+<p><strong>Date :</strong> 1er decembre 2026<br>
+<strong>Avoir sur facture :</strong> FAC-2026-042 du 15 novembre 2026</p>
+<p><strong>Motif :</strong> Annulation partielle - Prestation reduite de 2 jours a 1 jour suite a modification de scope client</p>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:15px;">
+<thead>
+<tr style="background:#e2e8f0;">
+<th style="padding:8px 10px;text-align:left;">Designation</th>
+<th style="padding:8px 10px;text-align:right;">Quantite</th>
+<th style="padding:8px 10px;text-align:right;">Prix unitaire HT</th>
+<th style="padding:8px 10px;text-align:right;">Montant HT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:8px 10px;">Conseil en strategie digitale - journee</td>
+<td style="padding:8px 10px;text-align:right;">1</td>
+<td style="padding:8px 10px;text-align:right;">600,00 EUR</td>
+<td style="padding:8px 10px;text-align:right;">600,00 EUR</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="margin-top:15px;"><strong>Total avoir : 600,00 EUR (TVA non applicable)</strong></p>
+<p><strong>Modalites :</strong> Credit impute sur prochaine facture ou remboursement par virement sur demande.</p>
+</div>
+
+<h2>Les logiciels qui automatisent les avoirs</h2>
+<p>Creer un avoir manuellement est fastidieux et source d'erreurs (oubli de reference a la facture initiale, mauvaise numerotation). Les bons logiciels de facturation permettent de generer un avoir en deux clics depuis la facture initiale.</p>
+<ul>
+<li><strong><a href="https://www.indy.fr/?ae=2183" rel="nofollow sponsored">Indy</a> :</strong> generation d'avoir directement depuis la facture initiale, numerotation automatique, envoi par email. Ideal pour micro-entrepreneurs actifs (a partir de 7 EUR/mois).</li>
+<li><strong><a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog" rel="nofollow sponsored">Freebe</a> :</strong> gestion complete des avoirs avec suivi comptable integre. Particulierement bien fait pour les freelances en SASU/EURL (a partir de 9 EUR/mois).</li>
+<li><strong><a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier" rel="nofollow sponsored">Pennylane</a> :</strong> gestion avancee des avoirs avec rapprochement comptable automatique. Recommande si vous avez un expert-comptable.</li>
+<li><strong><a href="https://c3po.link/QsBurabSNE" rel="nofollow sponsored">Tiime</a> :</strong> disponible dans les plans payants (Account), pas dans la version gratuite.</li>
+</ul>
+
+<h2>Avoir et TVA : ce qu'il faut savoir</h2>
+<p>Si vous etes assujetti a la TVA (au-dessus des seuils de franchise), la facture d'avoir doit faire apparaitre la TVA correspondante. Elle va generer une ecriture de regularisation dans votre declaration de TVA :</p>
+<ul>
+<li>Si votre client a deja deduit la TVA sur la facture initiale, l'avoir annule cette deduction (il devra la reverser ou la reduire dans sa prochaine declaration)</li>
+<li>Si vous avez deja collecte la TVA sur cette facture, vous pouvez la recuperer sur votre prochaine declaration</li>
+</ul>
+<p>Pour les micro-entrepreneurs sous franchise TVA, la question ne se pose pas : ni les factures ni les avoirs ne font apparaitre de TVA.</p>
+
+<h2>Questions frequentes sur les factures d'avoir</h2>
+<p><strong>Peut-on modifier une facture apres l'avoir envoyee ?</strong> Non, une facture emise ne peut pas etre modifiee. La seule facon legale de corriger une facture est d'emettre un avoir qui l'annule, puis de creer une nouvelle facture correcte.</p>
+<p><strong>Un avoir doit-il etre signe ?</strong> Non, un avoir n'a pas d'obligation de signature en France. Cependant, pour les litiges importants, une confirmation ecrite du client avant l'emission peut eviter des contestations ulterieures.</p>
+<p><strong>Quel delai pour emettre un avoir ?</strong> Il n'y a pas de delai legal strict, mais emettre l'avoir rapidement (dans les 30 jours suivant l'evenement declencheur) est une bonne pratique pour maintenir une comptabilite propre.</p>
+<p><strong>Un avoir peut-il etre negatif ?</strong> Dans la pratique, un avoir represente un credit en faveur du client. Selon la presentation choisie, les montants peuvent apparaitre soit en positif (credit note explicite), soit avec un signe moins (annulation de la facture). Les deux sont acceptes comptablement.</p>
+<p><strong>Faut-il un avoir pour rembourser un acompte non utilise ?</strong> Oui. Si vous avez emis une facture d'acompte et que la prestation n'a pas lieu, vous devez emettre un avoir sur cet acompte avant de proceder au remboursement.</p>
+    `.trim(),
+  },
+
+  // ============================================================
+  // ARTICLE A5 : plateforme-dematerialisation-partenaire-pdp
+  // Requete : plateforme de dematerialisation partenaire PDP
+  // Volume estime : 100-300 / mois
+  // ============================================================
+  {
+    slug: 'plateforme-dematerialisation-partenaire-pdp',
+    title: "PDP (Plateforme de Dematerialisation Partenaire) : qu'est-ce que c'est et comment choisir ? (2026)",
+    metaTitle: "Plateforme de dematerialisation partenaire (PDP) : definition et choix 2026",
+    metaDescription: "Qu'est-ce qu'une PDP (Plateforme de Dematerialisation Partenaire) et comment en choisir une pour la facturation electronique obligatoire ? Guide complet, liste des criteres et logiciels conformes en 2026.",
+    excerpt: "PDP, PPF, e-reporting : le jargon de la facturation electronique peut etre decourageant. Ce guide explique clairement ce qu'est une PDP, pourquoi vous en avez besoin et comment choisir la bonne solution pour votre activite.",
+    date: '2026-12-01',
+    readTime: 9,
+    category: 'Facturation electronique',
+    keywords: ['plateforme de dematerialisation partenaire', 'PDP facturation', 'PDP e-facture', 'qu est ce qu une PDP', 'PDP vs PPF', 'facturation electronique PDP freelance'],
+    image: '/blog/plateforme-dematerialisation-partenaire-pdp.svg',
+    author: "L'equipe FacturationPro",
+    tags: ['PDP', 'facturation electronique', 'dematerialisation', 'e-facture', 'DGFiP'],
+    content: `
+<h2>PDP : definition simple</h2>
+<p>Une PDP, ou Plateforme de Dematerialisation Partenaire, est une entreprise privee qui a recu l'agrement de la DGFiP (Direction generale des finances publiques) pour transmettre des factures electroniques entre entreprises francaises. Concretement, c'est l'intermediaire technique entre votre logiciel de facturation et votre client ou fournisseur, dans le cadre de l'obligation de facturation electronique.</p>
+<p>Pour comprendre le role d'une PDP, imaginez un La Poste numerique : quand vous envoyez une lettre, La Poste prend en charge la transmission et garantit la livraison. Une PDP fait la meme chose avec vos factures electroniques, en garantissant en plus leur authenticite, leur integrite et leur transmission aux services fiscaux.</p>
+
+<h2>Pourquoi une PDP est-elle necessaire ?</h2>
+<p>La loi de finances 2020 et ses decrets d'application ont rendu obligatoire la facturation electronique entre toutes les entreprises francaises assujetties a la TVA. Contrairement aux pays nordiques ou la facturation electronique repose sur un reseau public (Peppol), la France a choisi un modele mixte : un portail public d'etat (le PPF) et des PDP privees agreees qui s'y connectent.</p>
+<p>Cette architecture garantit plusieurs choses :</p>
+<ul>
+<li><strong>L'authenticite :</strong> la facture vient bien de l'emetteur annonce (via signature electronique et horodatage)</li>
+<li><strong>L'integrite :</strong> la facture n'a pas ete modifiee apres emission</li>
+<li><strong>La lisibilite :</strong> la facture est dans un format exploitable (Factur-X, UBL, CII)</li>
+<li><strong>La transmission fiscale :</strong> les donnees de TVA sont transmises automatiquement a l'administration (e-reporting)</li>
+</ul>
+
+<h2>PDP vs PPF : comprendre la difference</h2>
+<p>En France, il existe deux types de plateformes pour gerer la facturation electronique :</p>
+<ul>
+<li><strong>Le PPF (Portail Public de Facturation) :</strong> c'est la solution gratuite de l'Etat. Elle est accessible a toutes les entreprises et garantit la conformite legale. Ses limites : c'est un portail web manuel, sans API pour les logiciels, sans automatisation avancee, et peu adapte a un usage professionnel quotidien.</li>
+<li><strong>Une PDP (Plateforme de Dematerialisation Partenaire) :</strong> c'est une solution privee agreee, generalement integree dans votre logiciel de facturation. Elle offre des fonctionnalites avancees (integration comptable, automatisation, archivage, suivi en temps reel) et se connecte au PPF pour l'echange et la transmission aux services fiscaux.</li>
+</ul>
+<p>Les deux options sont legalement equivalentes. Pour la quasi-totalite des professionnels, une PDP integree dans leur logiciel est bien plus pratique.</p>
+
+<h2>Comment une PDP obtient-elle son agrement ?</h2>
+<p>L'agrement PDP est delivre par la DGFiP apres une phase de qualification stricte. Pour etre agreee, une plateforme doit :</p>
+<ol>
+<li>S'inscrire sur le portail de pre-enregistrement de la DGFiP</li>
+<li>Passer une phase de qualification technique (connexion au PPF, formats de factures, e-reporting)</li>
+<li>Realiser des tests d'interoperabilite avec d'autres PDP</li>
+<li>Obtenir la signature du contrat de service avec la DGFiP</li>
+<li>Maintenir son agrement par des audits reguliers</li>
+</ol>
+<p>La liste officielle des PDP agreees est disponible sur le site de la DGFiP. Elle est mise a jour au fur et a mesure des agremens. En 2026, plusieurs dizaines de plateformes figurent sur cette liste, dont les modules de facturation electronique de logiciels comme <a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier" rel="nofollow sponsored">Pennylane</a> et Tiime.</p>
+
+<h2>Qu'est-ce que l'e-reporting ?</h2>
+<p>L'e-reporting est l'obligation paralelle a la facturation electronique : transmettre a l'administration fiscale les donnees de TVA sur les transactions qui ne font pas l'objet d'une facture electronique (ventes aux particuliers, transactions avec des entreprises etrangeres). La PDP que vous choisissez doit gerer cet e-reporting automatiquement, sinon c'est une contrainte supplementaire a gerer manuellement.</p>
+
+<h2>Comment choisir sa PDP : les questions a poser</h2>
+<p>Voici les questions cles avant de choisir une PDP :</p>
+<ul>
+<li><strong>Est-elle deja agreee par la DGFiP ?</strong> Verifiez la liste officielle. Certains editeurs annoncent une "conformite" sans agrement officiel.</li>
+<li><strong>S'integre-t-elle a mon logiciel actuel ?</strong> Le cas ideal est un logiciel de facturation qui integre directement une PDP agreee (comme Pennylane ou Tiime).</li>
+<li><strong>Gere-t-elle tous les formats requis ?</strong> Factur-X est le format principal pour les PME/TPE francaises. UBL et CII sont aussi requis pour l'interoperabilite europeenne.</li>
+<li><strong>Comment gere-t-elle le e-reporting ?</strong> L'automatisation du e-reporting est un critere cle pour eviter les taches manuelles.</li>
+<li><strong>Quel est le niveau de support ?</strong> La transition vers la facturation electronique est technique. Un support reactif est important.</li>
+</ul>
+
+<h2>Les logiciels avec PDP integree pour freelances et TPE</h2>
+<p>Pour la grande majorite des independants et TPE, la bonne approche est de choisir un logiciel de facturation qui integre une PDP. Voici les options certifiees ou avancees en 2026 :</p>
+<ul>
+<li><strong><a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier" rel="nofollow sponsored">Pennylane</a> :</strong> PDP certifiee, facturation electronique nativement integree. Solution complete pour les entreprises avec un expert-comptable. A partir de 26 EUR/mois.</li>
+<li><strong><a href="https://c3po.link/QsBurabSNE" rel="nofollow sponsored">Tiime</a> :</strong> PDP certifiee via Tiime Account. Bonne option pour les micro-entrepreneurs qui veulent anticiper. A partir de 12 EUR/mois.</li>
+<li><strong><a href="https://www.indy.fr/?ae=2183" rel="nofollow sponsored">Indy</a> :</strong> roadmap PDP 2027. Tres bien adapte aux micro-entrepreneurs, PDP a venir. A partir de 7 EUR/mois.</li>
+<li><strong><a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog" rel="nofollow sponsored">Freebe</a> :</strong> partenariat PDP en cours. Solution recommandee pour les freelances en SASU/EURL. A partir de 9 EUR/mois.</li>
+</ul>
+<p>Notre recommandation : si la conformite PDP est une priorite immediate, choisissez Pennylane ou Tiime Account qui sont certifies. Si votre obligation d'emission n'arrive qu'en 2028 (TPE, freelance), un outil avec roadmap PDP claire comme Indy ou Freebe est suffisant, a condition de surveiller les mises a jour.</p>
+
+<h2>Calendrier de l'obligation : ce qui s'applique a vous</h2>
+<ul>
+<li><strong>Depuis septembre 2026 :</strong> vous devez pouvoir recevoir des factures electroniques. C'est deja en vigueur.</li>
+<li><strong>Septembre 2027 :</strong> obligation d'emission pour les grandes entreprises (+250 salaries ou +50M EUR CA). Si vous etes leur fournisseur, ils vous enverront des factures electroniques et attendront les votres.</li>
+<li><strong>Septembre 2028 :</strong> obligation d'emission pour toutes les PME, TPE et micro-entrepreneurs.</li>
+</ul>
+<p>Consultez notre <a href="/blog/plateforme-agreee-facturation-electronique-choisir">guide complet pour choisir sa plateforme agreee</a> et notre <a href="/blog/facturation-electronique-auto-entrepreneur-2027">guide facturation electronique pour auto-entrepreneurs</a> pour aller plus loin.</p>
+
+<h2>FAQ : PDP et facturation electronique</h2>
+<p><strong>Une PDP est-elle obligatoire ou peut-on utiliser le PPF ?</strong> Les deux sont legalement equivalents. Le PPF est gratuit mais manuel et peu pratique. Une PDP (souvent integree dans votre logiciel) est plus adaptee a un usage professionnel. Aucune des deux n'est "obligatoire" par rapport a l'autre.</p>
+<p><strong>Est-ce que ma PDP peut emettre des factures vers l'etranger ?</strong> La facturation electronique obligatoire ne concerne que les transactions entre entreprises francaises assujetties a la TVA (B2B domestique). Pour les factures a l'export ou les clients etrangers, les regles sont differentes et le systeme PDP/PPF ne s'applique pas.</p>
+<p><strong>Combien coute une PDP ?</strong> Les PDP integrees dans des logiciels de facturation sont generalement incluses dans l'abonnement mensuel. Pour les grandes entreprises utilisant une PDP standalone, les tarifs varient selon les volumes (souvent entre 0,10 et 0,50 EUR par facture).</p>
+<p><strong>Une startup peut-elle devenir PDP ?</strong> Oui, la DGFiP accepte les candidatures de tout operateur prive souhaitant devenir PDP, sous reserve de passer la qualification technique. Le processus est long (12 a 24 mois) et couteux, mais plusieurs editeurs de logiciels de taille moyenne l'ont fait.</p>
+    `.trim(),
+  },
+
+  // ============================================================
+  // ARTICLE A8 : logiciel-facturation-medecin-liberal-2026
+  // Requete : logiciel facturation medecin liberal
+  // Volume estime : ~400 / mois
+  // ============================================================
+  {
+    slug: 'logiciel-facturation-medecin-liberal-2026',
+    title: 'Logiciel de facturation pour medecin liberal en 2026 : quels outils pour vos honoraires et FSE ?',
+    metaTitle: 'Logiciel facturation medecin liberal 2026 : comparatif complet',
+    metaDescription: 'Quel logiciel de facturation choisir pour un medecin liberal en 2026 ? FSE, feuilles de soins electroniques, Sesam-Vitale, declaration URSSAF : comparatif des solutions adaptees aux professionnels de sante.',
+    excerpt: 'Entre les FSE, la declaration URSSAF BNC, les honoraires secteur 1/2/3 et la e-facturation : un medecin liberal a des besoins tres specifiques. Tour d horizon des logiciels adaptes en 2026.',
+    date: '2026-12-01',
+    readTime: 11,
+    category: 'Logiciels',
+    keywords: ['logiciel facturation medecin liberal', 'logiciel comptabilite medecin liberal', 'logiciel BNC medecin', 'feuilles de soins electroniques logiciel', 'facturation honoraires medecin'],
+    image: '/blog/logiciel-facturation-medecin-liberal-2026.svg',
+    author: "L'equipe FacturationPro",
+    tags: ['medecin', 'liberal', 'BNC', 'professionnel de sante', 'FSE', 'Sesam-Vitale'],
+    content: `
+<h2>La facturation d'un medecin liberal : un cas particulier</h2>
+<p>La facturation d'un medecin liberal est fondamentalement differente de celle d'un freelance classique. Elle implique des processus specifiques au systeme de sante francais que la plupart des logiciels de facturation generalistes ne gerent pas : feuilles de soins electroniques (FSE), tiers payant Sesam-Vitale, cotations NGAP/CCAM, Carte de Professionnel de Sante (CPS), transmission en temps reel a la CPAM.</p>
+<p>Ce guide distingue clairement deux besoins :</p>
+<ul>
+<li>La <strong>facturation des actes medicaux</strong> (FSE, Sesam-Vitale) : logiciels metier medicaux specifiques</li>
+<li>La <strong>comptabilite et gestion financiere</strong> du cabinet (declaration BNC, URSSAF, charges) : logiciels generalistes adaptes aux professions liberales</li>
+</ul>
+<p>Les deux sont necessaires, et souvent complementaires.</p>
+
+<h2>Logiciels de facturation des actes medicaux (FSE)</h2>
+<p>Pour la facturation des actes aupres des caisses d'assurance maladie, vous avez besoin d'un logiciel certifie Sesam-Vitale (certification delivree par le GIE SESAM-Vitale). Ces logiciels sont specifiques a la medecine et ne sont pas couverts par ce guide - consultez le site de l'Assurance Maladie pour la liste officielle des logiciels certifies (Doctolib, Maiia, Desmos Sante, MedScript, etc.).</p>
+<p>Ces logiciels gerent : la lecture de la carte Vitale du patient, la transmission electronique des FSE a la CPAM, le retour des flux de remboursement, la gestion du tiers payant. Ils ne gerent generalement pas la comptabilite globale du cabinet (revenus BNC, charges, URSSAF, impots).</p>
+
+<h2>Logiciels de comptabilite et gestion financiere du cabinet</h2>
+<p>En parallele des logiciels de facturation medicale, un medecin liberal a besoin d'un outil pour gerer ses revenus et charges au sens comptable et fiscal :</p>
+<ul>
+<li>Suivi du chiffre d'affaires (honoraires total, par type d'acte, par periode)</li>
+<li>Suivi des charges deductibles (loyer cabinet, materiel medical, cotisations URPS, formation...)</li>
+<li>Calcul et declaration des cotisations URSSAF (BNC, Cipav ou CARMF pour les medecins)</li>
+<li>Declaration 2035 (declaration annuelle BNC) preparee pour l'expert-comptable ou remplie directement</li>
+<li>Suivi de tresorerie</li>
+</ul>
+
+<h2>Les meilleurs logiciels generalistes pour medecin liberal en 2026</h2>
+
+<h3>Indy : le choix des professions liberales BNC</h3>
+<p><a href="https://www.indy.fr/?ae=2183" rel="nofollow sponsored">Indy</a> s'est specialise dans les professions liberales au regime BNC (benefices non commerciaux), ce qui inclut les medecins, chirurgiens, dentistes, kinesitherapeutes et autres professionnels de sante en liberal.</p>
+<p><strong>Ce qu'Indy couvre pour un medecin liberal :</strong></p>
+<ul>
+<li>Synchronisation bancaire avec les principaux comptes professionnels</li>
+<li>Categorisation automatique des depenses selon le plan comptable BNC</li>
+<li>Calcul automatique des cotisations URSSAF avec alerte si depassement de seuil</li>
+<li>Preparation de la declaration 2035 avec le comptable ou en autonomie</li>
+<li>Suivi des recettes par periode (mensuel, trimestriel, annuel)</li>
+<li>Gestion des notes de frais et frais de deplacement (tres utiles pour les medecins avec plusieurs cabinets)</li>
+</ul>
+<p><strong>Limites :</strong> Indy ne gere pas les FSE ni la transmission Sesam-Vitale. Il est complementaire de votre logiciel metier medical, pas un remplacement. A partir de 7 EUR/mois pour les independants.</p>
+
+<h3>Pennylane : pour les cabinets avec un expert-comptable</h3>
+<p><a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier" rel="nofollow sponsored">Pennylane</a> est particulierement adapte si vous travaillez avec un expert-comptable specialise en professions de sante. La plateforme permet au comptable de travailler directement sur vos donnees en temps reel, ce qui reduit les honoraires de comptabilite (moins de ressaisie, moins d'allers-retours).</p>
+<p><strong>Points forts pour les medecins :</strong></p>
+<ul>
+<li>Partage en temps reel avec le cabinet comptable</li>
+<li>Gestion des immobilisations (materiel medical, mobilier cabinet)</li>
+<li>Suivi des investissements et amortissements</li>
+<li>Gestion multi-comptes (utile si vous avez un compte perso et un compte cabinet)</li>
+<li>Facturation electronique certifiee PDP (utile si vous avez des patients ou structures qui requierent une facturation formelle)</li>
+</ul>
+<p>A partir de 26 EUR/mois.</p>
+
+<h3>Axonaut : pour les cabinets medicaux avec personnel</h3>
+<p>Si vous avez un cabinet avec secretaire, assistante medicale ou associes, <a href="https://axonaut.com/?a=B7B10H14AC" rel="nofollow sponsored">Axonaut</a> offre une gestion plus complete : CRM patients, planning, devis (pour les actes hors nomenclature comme l'esthetique medicale), facturation non conventionnee, et RH basique. C'est davantage un outil de gestion de cabinet que de comptabilite pure.</p>
+
+<h2>Le cas particulier des medecins en secteur 2 et 3</h2>
+<p>Les medecins en secteur 2 (honoraires libres) et secteur 3 ont des revenus qui incluent des depassements d'honoraires. Ces depassements doivent etre trackes separement pour la declaration fiscale et pour le calcul des cotisations (la CARMF prend en compte les revenus nets BNC).</p>
+<p>Indy et Pennylane permettent de categoriser les depassements d'honoraires separement des honoraires conventionnes, ce qui facilite la preparation de la 2035 et le justificatif de revenus pour la CARMF.</p>
+
+<h2>Quid de la e-facturation pour les medecins liberaux ?</h2>
+<p>L'obligation de facturation electronique B2B concerne theoriquement tous les assujettis a la TVA. Les medecins liberaux sont generalement exoneres de TVA sur leurs actes medicaux (article 261 du CGI pour les soins medicaux), ce qui les place en dehors du perimetre de la reforme e-facturation pour leurs actes courants.</p>
+<p>Cependant, si vous facturez des activites taxables (formation medicale continue, expertise medicale, activites de conseil non medicales), vous pourriez etre concerne. Verifiez avec votre expert-comptable specialise en professions de sante.</p>
+
+<h2>Combien ca coute : tableau recapitulatif</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<thead>
+<tr style="background:#f1f5f9;">
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">Outil</th>
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">Prix/mois</th>
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">BNC / 2035</th>
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">Synchro bancaire</th>
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">Partage comptable</th>
+<th style="padding:10px 12px;text-align:left;border-bottom:2px solid #e2e8f0;">Adapte si</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid #e2e8f0;">
+<td style="padding:10px 12px;"><strong>Indy</strong></td>
+<td style="padding:10px 12px;">7 EUR</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Partiel</td>
+<td style="padding:10px 12px;">Medecin solo, peu de charges complexes</td>
+</tr>
+<tr style="background:#f8fafc;border-bottom:1px solid #e2e8f0;">
+<td style="padding:10px 12px;"><strong>Pennylane</strong></td>
+<td style="padding:10px 12px;">26 EUR</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Oui (natif)</td>
+<td style="padding:10px 12px;">Avec expert-comptable, immobilisations</td>
+</tr>
+<tr style="border-bottom:1px solid #e2e8f0;">
+<td style="padding:10px 12px;"><strong>Axonaut</strong></td>
+<td style="padding:10px 12px;">59 EUR</td>
+<td style="padding:10px 12px;">Partiel</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Oui</td>
+<td style="padding:10px 12px;">Cabinet avec personnel, actes hors nomenclature</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Notre recommandation pour un medecin liberal</h2>
+<p><strong>Stack recommande :</strong> logiciel metier certifie Sesam-Vitale (Doctolib, Maiia, Desmos...) + <a href="https://www.indy.fr/?ae=2183" rel="nofollow sponsored">Indy</a> pour la comptabilite BNC. Cette combinaison couvre 90% des besoins d'un medecin en cabinet solo pour environ 7 EUR/mois.</p>
+<p>Si vous avez un expert-comptable specialise, remplacez Indy par <a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier" rel="nofollow sponsored">Pennylane</a> pour faciliter la collaboration en temps reel et reduire les honoraires comptables.</p>
+
+<h2>FAQ : logiciel de facturation medecin liberal</h2>
+<p><strong>Un medecin liberal doit-il tenir une comptabilite ?</strong> Oui, les medecins liberaux sont soumis au regime BNC (benefices non commerciaux) et doivent tenir une comptabilite de tresorerie. Ils doivent deposer une declaration 2035 annuelle. Les medecins adherant a une AGA (Association de Gestion Agree) beneficient d'avantages fiscaux.</p>
+<p><strong>Quel est le meilleur logiciel pour preparer la declaration 2035 ?</strong> Indy est tres bien positionne pour la 2035 des medecins liberaux en regime BNC. Pennylane est preferable si vous avez un expert-comptable, car il permet une collaboration en temps reel et simplifie la preparation du dossier fiscal.</p>
+<p><strong>Un logiciel de facturation remplace-t-il l'expert-comptable pour un medecin ?</strong> Non. Un medecin liberal a des specificites fiscales (cotisations CARMF, deductions specifiques, immobilisations materiel medical) qui justifient l'expertise d'un comptable specialise en professions de sante. Le logiciel facilite la collaboration et reduit le temps de travail du comptable, mais ne le remplace pas.</p>
+<p><strong>Les medecins sont-ils concernes par la e-facturation obligatoire ?</strong> En general non, car les soins medicaux sont exoneres de TVA. Si vous avez des activites taxables (formation, expertise, conseil), consultez votre comptable. La regle generale : les assujettis a la TVA sont concernes, les exoneres ne le sont pas.</p>
+    `.trim(),
+  },
+
+  // ============================================================
+  // ARTICLE A9 : facture-tva-intracommunautaire-autoliquidation
+  // Requete : facture tva intracommunautaire autoliquidation
+  // Volume estime : ~600 / mois
+  // ============================================================
+  {
+    slug: 'facture-tva-intracommunautaire-autoliquidation',
+    title: 'TVA intracommunautaire et autoliquidation : comment facturer correctement un client europeen ?',
+    metaTitle: 'TVA intracommunautaire autoliquidation : facture et mentions obligatoires 2026',
+    metaDescription: "Comment facturer un client professionnel en Europe en 2026 ? TVA intracommunautaire, autoliquidation, mentions obligatoires sur la facture, numero de TVA intracommunautaire : guide complet pour freelances et TPE.",
+    excerpt: "Vous avez un client en Allemagne, Espagne ou Belgique ? Les regles de TVA changent. Guide complet sur la TVA intracommunautaire, l'autoliquidation, les mentions a mettre sur la facture et comment declarer.",
+    date: '2026-12-01',
+    readTime: 12,
+    category: 'Guides',
+    keywords: ['tva intracommunautaire autoliquidation', 'facture client europeen', 'autoliquidation tva', 'mentions facture tva intracommunautaire', 'numero tva intracommunautaire'],
+    image: '/blog/facture-tva-intracommunautaire-autoliquidation.svg',
+    author: "L'equipe FacturationPro",
+    tags: ['TVA', 'intracommunautaire', 'autoliquidation', 'Europe', 'export', 'freelance'],
+    content: `
+<h2>TVA intracommunautaire : le principe de base</h2>
+<p>Quand vous facturez un client professionnel (assujetti a la TVA) dans un autre pays de l'Union Europeenne, les regles de TVA sont differentes des regles nationales. Le principe fondamental est celui de la territorialite de la TVA : pour les prestations de services B2B, la TVA est due dans le pays du client, pas dans le pays du prestataire.</p>
+<p>Cela signifie que si vous etes freelance francais et que vous facturez une entreprise allemande assujettie a la TVA, vous ne facturez pas de TVA francaise. C'est le client allemand qui va lui-meme declarer et payer la TVA en Allemagne selon ses regles nationales. C'est ce qu'on appelle l'autoliquidation de la TVA.</p>
+
+<h2>Quand l'autoliquidation s'applique-t-elle ?</h2>
+<p>L'autoliquidation s'applique dans les conditions suivantes :</p>
+<ul>
+<li><strong>Vous facturez un professionnel (B2B) :</strong> votre client doit etre assujetti a la TVA dans son pays. Si c'est un particulier (B2C), les regles sont differentes.</li>
+<li><strong>Votre client est dans un autre pays de l'UE :</strong> Allemagne, Belgique, Espagne, Italie, Pays-Bas, Autriche, etc.</li>
+<li><strong>Il s'agit de prestations de services :</strong> conseil, developpement informatique, design, formation, traduction, etc. Pour les ventes de biens physiques, les regles sont differentes (livraisons intracommunautaires).</li>
+<li><strong>Vous avez un numero de TVA intracommunautaire valide :</strong> vous devez etre assujetti a la TVA en France (au-dessus des seuils de franchise) pour facturer en TVA intracommunautaire.</li>
+</ul>
+<p><strong>Cas particulier : auto-entrepreneur sous franchise TVA.</strong> Si vous etes micro-entrepreneur sous le regime de la franchise de TVA (en dessous des seuils : 36 800 EUR pour les services en 2026), vous ne facturez jamais de TVA, que ce soit pour des clients francais ou europeens. Vous n'avez pas de numero de TVA intracommunautaire actif. L'autoliquidation ne vous concerne pas dans ce cas.</p>
+
+<h2>Les mentions obligatoires sur une facture intracommunautaire</h2>
+<p>Une facture pour un client professionnel europeen doit contenir des mentions specifiques en plus des mentions habituelles :</p>
+<ul>
+<li><strong>Votre numero de TVA intracommunautaire :</strong> format FR + 11 chiffres pour la France (ex : FR12345678901). Vous l'obtenez aupres des impots via votre espace professionnel en ligne.</li>
+<li><strong>Le numero de TVA intracommunautaire de votre client :</strong> il doit vous le fournir. Verifiez sa validite sur le site VIES (systeme de validation de la TVA de la Commission Europeenne).</li>
+<li><strong>La mention "Autoliquidation"</strong> ou "Reverse charge" (en anglais) ou la reference a l'article 196 de la directive TVA : "TVA autoliquidee par le preneur - Art. 283 1 du CGI"</li>
+<li><strong>Le montant HT</strong> de la facture : il n'y a pas de TVA sur une facture intracommunautaire, donc pas de ligne TVA, pas de montant TTC different du HT.</li>
+<li><strong>La devise</strong> si ce n'est pas l'euro (mention du taux de change si applicable)</li>
+</ul>
+<p>Les mentions habituelles restent obligatoires : vos coordonnees completes, celles du client, le detail des prestations, le numero et la date de facture, les conditions de paiement.</p>
+
+<h2>Exemple de facture intracommunautaire conforme</h2>
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:20px;font-size:14px;margin:20px 0;">
+<p><strong>FACTURE N FAC-2026-057</strong></p>
+<p><strong>Emetteur :</strong> Jean Martin Conseil<br>
+15 boulevard Haussmann, 75009 Paris<br>
+SIRET : 456 789 123 00045<br>
+TVA intracommunautaire : FR78456789123</p>
+<p><strong>Client :</strong> Schmidt &amp; Partner GmbH<br>
+Maximilianstrasse 12, 80333 Munich, Deutschland<br>
+TVA intracommunautaire : DE123456789</p>
+<p><strong>Date :</strong> 1er decembre 2026 | <strong>Echeance :</strong> 31 decembre 2026</p>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;margin-top:15px;">
+<thead>
+<tr style="background:#e2e8f0;">
+<th style="padding:8px 10px;text-align:left;">Designation</th>
+<th style="padding:8px 10px;text-align:right;">Quantite</th>
+<th style="padding:8px 10px;text-align:right;">Prix unitaire HT</th>
+<th style="padding:8px 10px;text-align:right;">Montant HT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:8px 10px;">Conseil en strategie digitale - decembre 2026</td>
+<td style="padding:8px 10px;text-align:right;">1</td>
+<td style="padding:8px 10px;text-align:right;">3 500,00 EUR</td>
+<td style="padding:8px 10px;text-align:right;">3 500,00 EUR</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="margin-top:15px;"><strong>Total HT : 3 500,00 EUR</strong><br>
+TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2006/112/CE<br>
+<strong>Total a payer : 3 500,00 EUR</strong></p>
+</div>
+
+<h2>Comment declarer la TVA intracommunautaire en France ?</h2>
+<p>En tant que prestataire francais assujetti a la TVA, vous devez declarer vos prestations intracommunautaires dans votre declaration de TVA francaise (CA3 ou CA12) et dans la Declaration d'Echanges de Services (DES).</p>
+<ul>
+<li><strong>Sur votre declaration TVA :</strong> les prestations intracommunautaires apparaissent dans les cases dediees aux "prestations de services imposables dans un autre etat membre" (case B4 sur la CA3 selon les versions). Pas de TVA collectee, mais l'operation doit figurer.</li>
+<li><strong>Declaration d'Echanges de Services (DES) :</strong> obligatoire pour toute prestation de service B2B intracommunautaire, a declarer mensuellement sur le portail des douanes. Cette declaration recense par pays et par numero de TVA du client le montant des prestations. A ne pas oublier sous peine d'amende.</li>
+</ul>
+<p>La DES est souvent oubliee par les freelances qui commencent a facturer des clients europeens. Les amendes sont de 750 EUR par declaration manquante et 15 EUR par information incorrecte ou manquante.</p>
+
+<h2>Verifier le numero de TVA de votre client europeen</h2>
+<p>Avant d'emettre une facture en autoliquidation, vous devez vous assurer que votre client est bien assujetti a la TVA dans son pays. Pour ca, utilisez le systeme VIES (VAT Information Exchange System) accessible sur le site de la Commission Europeenne.</p>
+<p>Cette verification est importante : si vous facturez sans TVA un client dont le numero de TVA n'est pas valide, vous etes responsable de la TVA non collectee. Conservez toujours une trace de la verification VIES (capture d'ecran datee par exemple).</p>
+
+<h2>Autoliquidation avec un logiciel de facturation</h2>
+<p>Les bons logiciels de facturation gerent automatiquement les factures intracommunautaires :</p>
+<ul>
+<li><strong><a href="https://www.indy.fr/?ae=2183" rel="nofollow sponsored">Indy</a> :</strong> configuration du regime TVA du client (intracommunautaire), generation automatique de la mention d'autoliquidation, sans TVA sur la facture. Tres bien adapte pour les freelances avec quelques clients europeens.</li>
+<li><strong><a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog" rel="nofollow sponsored">Freebe</a> :</strong> gestion native des factures europeennes avec autoliquidation automatique. Bien positionne pour les freelances en SASU/EURL avec clients internationaux.</li>
+<li><strong><a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier" rel="nofollow sponsored">Pennylane</a> :</strong> gestion avancee de la TVA intracommunautaire avec rapprochement comptable. Ideal si vous avez de nombreux clients europeens ou si vous travaillez avec un expert-comptable.</li>
+<li><strong><a href="https://axonaut.com/?a=B7B10H14AC" rel="nofollow sponsored">Axonaut</a> :</strong> gestion complete de la TVA intracommunautaire pour les TPE avec un volume de facturation important vers l'Europe.</li>
+</ul>
+
+<h2>Cas particuliers a connaitre</h2>
+<ul>
+<li><strong>Client europeen non assujetti a la TVA (particulier) :</strong> les regles sont differentes. Pour les services electroniques B2C, le systeme OSS (One Stop Shop) peut s'appliquer. Consultez votre expert-comptable si vous avez des clients particuliers europeens.</li>
+<li><strong>Client hors UE (Suisse, UK post-Brexit, Etats-Unis...) :</strong> ce n'est pas de la TVA intracommunautaire mais de l'export. Les prestations sont generalement exonerees de TVA francaise, avec des regles propres selon le pays. La DES ne s'applique pas pour les pays hors UE.</li>
+<li><strong>Auto-entrepreneur sous franchise TVA avec client europeen :</strong> vous facturez HT, sans TVA, sans mention d'autoliquidation. Vous mentionnez "TVA non applicable - article 293 B du CGI" comme sur vos factures francaises. Pas de DES a faire non plus.</li>
+<li><strong>Depassement du seuil de franchise en cours d'annee :</strong> si vous depassez le seuil de franchise TVA (36 800 EUR) pendant l'annee, vous devez collecter la TVA des le depassement. Pour vos clients europeens assujettis, vous devez alors obtenir votre numero de TVA intracommunautaire et passer en autoliquidation.</li>
+</ul>
+
+<h2>FAQ : TVA intracommunautaire et autoliquidation</h2>
+<p><strong>Dois-je facturer la TVA a un client en Belgique ?</strong> Non, si votre client belge est assujetti a la TVA. Vous facturez HT avec la mention d'autoliquidation. Votre client declare et paye la TVA en Belgique selon son taux national. Verifiez son numero de TVA via VIES avant de facturer.</p>
+<p><strong>Qu'est-ce que la Declaration d'Echanges de Services (DES) ?</strong> La DES est une declaration mensuelle obligatoire a faire aupres des douanes francaises pour toute prestation de service B2B intracommunautaire. Elle recense le detail de vos factures par pays et par numero de TVA client. Ne pas la faire expose a des amendes de 750 EUR par declaration manquante.</p>
+<p><strong>Un auto-entrepreneur doit-il faire la DES ?</strong> Non, si vous etes sous le regime de la franchise de TVA (non assujetti a la TVA), la DES ne s'applique pas. Elle ne concerne que les assujettis a la TVA qui realisent des prestations B2B intracommunautaires.</p>
+<p><strong>Comment obtenir mon numero de TVA intracommunautaire ?</strong> Le numero de TVA intracommunautaire est attribue automatiquement lors de votre assujettissement a la TVA. Vous le trouvez dans votre espace professionnel sur impots.gouv.fr. Si vous venez de passer le seuil de franchise, contactez votre service des impots (SIE) pour l'activer.</p>
+<p><strong>Que faire si mon client europeen ne me donne pas son numero de TVA ?</strong> Sans numero de TVA valide de votre client, vous ne pouvez pas appliquer l'autoliquidation. Vous devriez theoriquement collecter la TVA selon les regles B2C, ce qui implique potentiellement le systeme OSS. En pratique, insistez aupres de votre client pour obtenir son numero de TVA : sans lui, la situation fiscale se complique pour les deux parties.</p>
+    `.trim(),
+  },
+
 ]
 
 export function getBlogPost(slug: string): BlogPost | undefined {
