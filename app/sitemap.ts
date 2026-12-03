@@ -49,6 +49,11 @@ const blogSlugs = [
   'logiciel-facturation-tpe',
   'shine-vs-indy-comparatif',
   'logiciel-facturation-artisan-batiment',
+  'logiciel-facturation-auto-entrepreneur-gratuit',
+  'facture-avoir-comment-faire',
+  'plateforme-dematerialisation-partenaire-pdp',
+  'logiciel-facturation-medecin-liberal-2026',
+  'facture-tva-intracommunautaire-autoliquidation',
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {
