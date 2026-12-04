@@ -32,9 +32,11 @@ echo "==> Site : $SITE_URL"
 echo "=============================="
 
 # IndexNow : notification automatique apres chaque deploiement reussi
+# set +e : IndexNow est optionnel, un echec ne doit pas bloquer le deploy
+set +e
 INDEXNOW_KEY="ab66357b2f72bb572bae7e1a050bb4d7caecf8a25bc683b9e3f2ce23a1f49864"
 PORT=3000
-URLS=$(curl -s "http://127.0.0.1:$PORT/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's#</*loc>##g' | grep -v '/images/')
+URLS=$(curl -s "http://127.0.0.1:$PORT/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's#</*loc>##g' | grep -v '/images/' || true)
 if [ -n "$URLS" ]; then
   JSON_URLS=$(printf '%s\n' $URLS | sed 's/.*/\"&\"/' | paste -sd, -)
   PAYLOAD="{\"host\":\"facturationpro.com\",\"key\":\"$INDEXNOW_KEY\",\"keyLocation\":\"https://facturationpro.com/$INDEXNOW_KEY.txt\",\"urlList\":[$JSON_URLS]}"
