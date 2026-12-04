@@ -26,6 +26,7 @@ cp -r public .next/standalone/public
 echo "==> [6/6] Redemarrage PM2..."
 pm2 restart "$PM2_NAME" || pm2 start .next/standalone/server.js --name "$PM2_NAME" --env production
 pm2 save
+sleep 5  # Attente demarrage Next.js avant la section IndexNow
 echo "=============================="
 echo "==> DEPLOY OK: $(date)"
 echo "==> Site : $SITE_URL"
