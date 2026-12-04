@@ -550,20 +550,26 @@ export default function PillarGuidePage() {
           <section id="statuts" className="mb-14">
             <h2>7. Facturation selon le statut juridique : micro-entrepreneur, SASU, EURL</h2>
 
-            <h3>Micro-entrepreneur (auto-entrepreneur)</h3>
-            <p>
-              La micro-entreprise est le statut le plus simple pour demarrer en freelance. Sur la facture : SIREN obligatoire, mention de franchise TVA si applicable, pas de bilan comptable a produire. Les seuils de CA limitent la croissance mais la gestion est minimale.
-            </p>
-
-            <h3>SASU (Societe par Actions Simplifiee Unipersonnelle)</h3>
-            <p>
-              La SASU est le statut favori des freelances avec un CA eleve ou souhaitant optimiser leur remuneration (salaire + dividendes). Sur la facture : denomination sociale (ex. : "NOM SAS"), capital social, numero SIREN, numero TVA intracommunautaire, siege social. Comptabilite obligatoire (expert-comptable recommande).
-            </p>
-
-            <h3>EURL (Entreprise Unipersonnelle a Responsabilite Limitee)</h3>
-            <p>
-              L'EURL fonctionne comme une SARL a associe unique. Charges sociales plus elevees qu'en SASU pour le gerant majoritaire, mais option IS possible. Memes exigences de facturation que la SASU. Adapte aux artisans et aux activites avec des charges deductibles importantes.
-            </p>
+            <div className="not-prose grid gap-4 my-6">
+              <div className="border border-gray-200 rounded-xl p-5">
+                <h3 className="text-base font-semibold text-blue-700 mb-2">Micro-entrepreneur (auto-entrepreneur)</h3>
+                <p className="text-sm text-gray-700 leading-relaxed">
+                  La micro-entreprise est le statut le plus simple pour demarrer en freelance. Sur la facture : SIREN obligatoire, mention de franchise TVA si applicable, pas de bilan comptable a produire. Les seuils de CA limitent la croissance mais la gestion est minimale.
+                </p>
+              </div>
+              <div className="border border-gray-200 rounded-xl p-5">
+                <h3 className="text-base font-semibold text-blue-700 mb-2">SASU (Societe par Actions Simplifiee Unipersonnelle)</h3>
+                <p className="text-sm text-gray-700 leading-relaxed">
+                  La SASU est le statut favori des freelances avec un CA eleve ou souhaitant optimiser leur remuneration (salaire + dividendes). Sur la facture : denomination sociale (ex. : "NOM SAS"), capital social, numero SIREN, numero TVA intracommunautaire, siege social. Comptabilite obligatoire (expert-comptable recommande).
+                </p>
+              </div>
+              <div className="border border-gray-200 rounded-xl p-5">
+                <h3 className="text-base font-semibold text-blue-700 mb-2">EURL (Entreprise Unipersonnelle a Responsabilite Limitee)</h3>
+                <p className="text-sm text-gray-700 leading-relaxed">
+                  L'EURL fonctionne comme une SARL a associe unique. Charges sociales plus elevees qu'en SASU pour le gerant majoritaire, mais option IS possible. Memes exigences de facturation que la SASU. Adapte aux artisans et aux activites avec des charges deductibles importantes.
+                </p>
+              </div>
+            </div>
 
             <h3>Tableau comparatif simplifie</h3>
             <div className="not-prose overflow-x-auto my-6">
