@@ -6665,6 +6665,153 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <p><strong>Que faire si mon client europeen ne me donne pas son numero de TVA ?</strong> Sans numero de TVA valide de votre client, vous ne pouvez pas appliquer l'autoliquidation. Vous devriez theoriquement collecter la TVA selon les regles B2C, ce qui implique potentiellement le systeme OSS. En pratique, insistez aupres de votre client pour obtenir son numero de TVA : sans lui, la situation fiscale se complique pour les deux parties.</p>
     `.trim(),
   },
+  {
+    slug: 'facture-pro-forma',
+    title: 'Facture pro forma : définition, modèle et mentions obligatoires',
+    excerpt: 'La facture pro forma n\'est pas une facture au sens fiscal. Elle ne génère pas d\'obligation de paiement et n\'est pas comptabilisée. Tour des mentions obligatoires et des cas d\'usage.',
+    date: '2026-12-07',
+    readTime: 7,
+    category: 'Guides',
+    keywords: ['facture pro forma', 'factura pro forma', 'modèle facture pro forma', 'mentions obligatoires facture pro forma'],
+    content: `
+<h2>Facture pro forma ou facture définitive : la différence en pratique</h2>
+<p>Une facture pro forma ressemble à une facture ordinaire mais n'en est pas une au sens fiscal. Elle ne génère aucune obligation de paiement, ne figure dans aucun livre comptable et ne permet pas de récupérer la TVA. Le terme "pro forma" vient du latin et signifie "pour la forme", ce qui résume bien son statut : c'est un document indicatif, non une pièce comptable.</p>
+<p>La vraie facture doit respecter les règles de l'article 289 du Code général des impôts : numérotation chronologique, 15 mentions légales obligatoires, archivage sur 10 ans. La pro forma n'est soumise à aucune de ces contraintes, à condition qu'elle soit clairement identifiée comme telle dans son titre.</p>
+
+<h2>Les 3 situations où la facture pro forma est utile</h2>
+<p><strong>Importation ou exportation de marchandises.</strong> Les douanes exigent souvent une facture pro forma pour évaluer la valeur des marchandises avant dédouanement. Elle précise le prix unitaire, la description et l'origine des produits. Les autorités douanières de plus de 50 pays acceptent ce document pour les formalités d'entrée de marchandises.</p>
+<p><strong>Validation budgétaire côté client.</strong> Avant de lancer un projet, un client peut avoir besoin d'un document chiffré pour obtenir un accord interne ou débloquer un budget. La pro forma lui fournit ce support écrit sans engager formellement le prestataire sur un délai ou un périmètre définitif.</p>
+<p><strong>Remplacement provisoire de la facture.</strong> Certains prestataires envoient une pro forma pour permettre au client de passer une commande en urgence, en attendant la facture définitive après livraison ou réalisation. Cette pratique est courante dans le commerce international et la distribution B2B.</p>
+
+<h2>Les mentions à inclure sur une facture pro forma</h2>
+<p>Aucun article du Code de commerce ne définit exactement le contenu d'une facture pro forma. En pratique, les professionnels incluent les mêmes éléments qu'une facture ordinaire, avec deux ajouts indispensables :</p>
+<ul>
+<li>La mention visible <strong>"FACTURE PRO FORMA"</strong> ou <strong>"DOCUMENT PRO FORMA"</strong>, placée en haut du document, de préférence dans le titre</li>
+<li>Une <strong>date de validité</strong>, généralement entre 15 et 30 jours selon l'usage commercial</li>
+</ul>
+<p>Les autres mentions recommandées :</p>
+<ul>
+<li>Vos coordonnées complètes : raison sociale, SIRET, adresse, coordonnées de contact</li>
+<li>Les coordonnées du client destinataire</li>
+<li>La désignation détaillée des prestations ou produits avec leur quantité</li>
+<li>Le prix unitaire HT et le total HT</li>
+<li>Le taux de TVA applicable ou la mention de franchise si vous êtes micro-entrepreneur sous le seuil de 36 800 EUR (services) ou 91 900 EUR (ventes en 2026)</li>
+<li>Le total TTC</li>
+<li>Les conditions de paiement envisagées et les délais prévus</li>
+</ul>
+<p>Vous n'avez pas à lui attribuer de numéro de facture. La pro forma peut avoir sa propre séquence de numérotation, distincte de celle de vos factures officielles.</p>
+
+<h2>Facture pro forma et TVA</h2>
+<p>Une facture pro forma ne déclenche pas l'exigibilité de la TVA. Pour les prestations de services, la TVA est exigible à l'encaissement selon l'article 269 du CGI. Pour les livraisons de biens, elle est exigible à la livraison. La pro forma, qui intervient avant ces deux événements, ne modifie pas ces règles.</p>
+<p>Votre client ne peut donc pas déduire la TVA figurant sur une pro forma, même si vous êtes assujetti. La déduction ne sera possible que sur la facture définitive. Pour les opérations d'exportation hors UE, la pro forma valorise les marchandises pour les douanes mais la TVA française ne s'applique pas (exonération à l'export).</p>
+
+<h2>Comment créer une facture pro forma</h2>
+<p>La majorité des logiciels de facturation permettent de créer un document pro forma à partir d'un devis ou d'un brouillon de facture. Il suffit d'ajouter manuellement la mention "PRO FORMA" dans le titre ou l'en-tête, sans lui attribuer de numéro définitif dans votre séquence de facturation.</p>
+<p>Une alternative simple : utiliser un modèle Word ou Google Docs avec vos informations pré-remplies. Ajoutez le mot "PRO FORMA" en gras dans le titre, précisez la date de validité, et envoyez en PDF. Ce n'est pas un document comptable, donc les contraintes de mise en forme sont minimes.</p>
+<p>Pour les volumes élevés, un logiciel comme <a href="https://c3po.link/QsBurabSNE">Tiime</a> ou <a href="https://www.indy.fr/?ae=2183">Indy</a> vous permet de suivre les documents émis et de les convertir en facture définitive en un clic, sans ressaisir les informations.</p>
+
+<h2>FAQ : facture pro forma</h2>
+<p><strong>Une facture pro forma peut-elle servir de justificatif de dépense ?</strong> Non. Seule la facture définitive constitue un justificatif comptable déductible. La pro forma ne peut pas être enregistrée comme charge dans votre comptabilité.</p>
+<p><strong>Faut-il archiver une facture pro forma pendant 10 ans ?</strong> L'obligation d'archivage sur 10 ans concerne les factures fiscales au sens de l'article 289 du CGI. La pro forma n'y est pas soumise légalement, mais conservez-la si elle a servi à formaliser un accord commercial.</p>
+<p><strong>Un auto-entrepreneur peut-il émettre une facture pro forma ?</strong> Oui, sans contrainte particulière. Ajoutez la mention "PRO FORMA" en haut du document, précisez la date de validité et incluez votre numéro de SIRET, qui est obligatoire sur tout document commercial.</p>
+<p><strong>Une facture pro forma engage-t-elle le prestataire sur le prix ?</strong> Elle n'est pas juridiquement contraignante en tant que telle. Mais si le client l'a signée ou confirmée par email, un tribunal peut la qualifier d'offre commerciale acceptée et en tirer des conséquences sur le prix convenu.</p>
+    `.trim(),
+  },
+  {
+    slug: 'devis-gratuit-auto-entrepreneur',
+    title: 'Devis gratuit pour auto-entrepreneur : comment en faire un conforme',
+    excerpt: 'Un auto-entrepreneur n\'est pas toujours tenu de remettre un devis écrit, mais dans certains secteurs et au-delà de 150 EUR, il est obligatoire. Voici les 9 mentions à inclure et les outils gratuits qui automatisent la mise en page.',
+    date: '2026-12-07',
+    readTime: 6,
+    category: 'Guides',
+    keywords: ['devis auto-entrepreneur', 'modèle devis auto-entrepreneur gratuit', 'devis conforme auto-entrepreneur', 'logiciel devis auto-entrepreneur gratuit'],
+    content: `
+<h2>Le devis est-il obligatoire pour un auto-entrepreneur ?</h2>
+<p>En France, l'obligation de remettre un devis écrit dépend du secteur et du montant. Pour les artisans du bâtiment (plombiers, électriciens, peintres), un devis est obligatoire pour toute prestation supérieure à 150 EUR HT en vertu de l'article L.111-3 du Code de la consommation, dès lors que le client est un particulier.</p>
+<p>Pour les autres prestations aux particuliers (informatique, ménage, cours particuliers, garde d'enfants), le devis écrit est obligatoire dès que le montant dépasse 100 EUR TTC, ou sur simple demande du client, quel que soit le montant, selon l'article L.111-1 du Code de la consommation.</p>
+<p>Pour les prestations B2B (entre professionnels), aucun seuil légal ne rend le devis obligatoire. Mais sans devis signé, prouver le prix convenu en cas d'impayé devient plus difficile. La plupart des auto-entrepreneurs en émettent un dès que la mission dépasse 2 heures de travail.</p>
+
+<h2>Les 9 mentions d'un devis conforme</h2>
+<p>Un devis n'a pas de format imposé par la loi, mais certaines mentions le rendent valide devant un tribunal et évitent les contestations :</p>
+<ul>
+<li><strong>La date d'émission et le numéro du devis</strong>, par exemple DEV-2026-001 dans une séquence propre</li>
+<li><strong>Vos coordonnées</strong> : nom ou raison sociale, adresse, numéro SIRET, et la mention "Entrepreneur individuel en micro-entreprise" comme forme juridique</li>
+<li><strong>Les coordonnées du client</strong> : nom, adresse, et numéro de TVA si client professionnel assujetti à la TVA</li>
+<li><strong>La description précise des prestations</strong> : intitulé, quantité ou durée en heures, prix unitaire HT</li>
+<li><strong>Le total HT</strong> de l'ensemble des prestations listées</li>
+<li><strong>La TVA</strong> : soit le taux et le montant, soit la mention "TVA non applicable, article 293 B du CGI" si votre chiffre d'affaires reste sous le seuil de franchise (36 800 EUR pour les services en 2026)</li>
+<li><strong>Le total TTC</strong>, identique au total HT pour les auto-entrepreneurs sous franchise de TVA</li>
+<li><strong>Les conditions de paiement</strong> : délai de règlement, acompte éventuel en pourcentage, pénalités de retard au taux légal ou supérieur</li>
+<li><strong>La durée de validité</strong> : par convention commerciale, entre 1 et 3 mois selon la complexité du projet</li>
+</ul>
+<p>Pour les artisans du bâtiment, ajoutez le délai d'exécution des travaux, la date de début de chantier prévisionnelle, et la mention de votre assurance décennale (numéro de police et nom de l'assureur) si vos travaux y sont soumis.</p>
+
+<h2>Outils gratuits pour faire un devis auto-entrepreneur</h2>
+<p><a href="https://c3po.link/QsBurabSNE">Tiime</a> propose un plan entièrement gratuit qui inclut la création de devis en PDF. Vous renseignez vos informations une fois (SIRET, adresse, coordonnées bancaires) et le logiciel les insère automatiquement sur chaque nouveau devis. La conversion devis-vers-facture se fait en un clic, sans ressaisie. Tiime est utilisé par plus de 400 000 professionnels en France.</p>
+<p><a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog">Freebe</a> est pensé pour les freelances : suivi du taux de conversion devis (nombre de devis acceptés sur total émis), relances automatiques à la date d'expiration, historique par client. Son plan gratuit est limité à 3 devis et 3 factures actifs simultanément. Le plan Pro à 11,99 EUR/mois supprime ces limites.</p>
+<p><a href="https://www.indy.fr/?ae=2183">Indy</a> inclut la gestion des devis dans son plan Starter à 7 EUR/mois. La synchronisation bancaire permet de vérifier en temps réel si un acompte a bien été encaissé après signature du devis.</p>
+<p>Pour les volumes faibles (moins de 2 devis par mois), un fichier Google Docs avec un modèle pré-rempli fonctionne. Les logiciels apportent surtout de la valeur quand le nombre de clients augmente : relances automatiques, archivage par client, suivi des acceptations sur 12 mois glissants.</p>
+
+<h2>Comment rendre un devis contraignant</h2>
+<p>Un devis non signé est une offre commerciale unilatérale, pas un contrat. Pour le rendre opposable, deux options existent :</p>
+<p><strong>La signature manuscrite ou électronique.</strong> Faites signer le devis "Bon pour accord" avec la date et les initiales sur chaque page si le document dépasse une page. Des outils comme Yousign ou Signaturely permettent la signature électronique à valeur probante. Certains logiciels de facturation (Tiime, Freebe) l'intègrent nativement.</p>
+<p><strong>La confirmation par email.</strong> Si le client répond par email "Je valide le devis DEV-2026-001 pour 1 500 EUR HT", cette acceptation écrite peut valoir accord en cas de litige. Conservez tous les emails liés au devis, car ils constituent une preuve complémentaire de la relation contractuelle.</p>
+
+<h2>Devis et acompte</h2>
+<p>Vous pouvez demander un acompte sur la base d'un devis accepté, avant de commencer la mission. Émettez alors une facture d'acompte, avec sa propre numérotation, correspondant au pourcentage convenu dans le devis (30 %, 40 % ou 50 % selon l'usage de votre secteur).</p>
+<p>Cette facture d'acompte déclenche la TVA sur le montant encaissé si vous êtes assujetti. Pour les auto-entrepreneurs sous franchise de TVA, elle suit les mêmes règles que vos autres factures : pas de TVA collectée, mention de l'article 293 B du CGI.</p>
+
+<h2>FAQ : devis auto-entrepreneur</h2>
+<p><strong>Un devis a-t-il une durée de validité légale ?</strong> Non, aucun texte ne l'impose. En pratique, indiquez une durée sur le document : 1 mois pour les prestations courantes, 3 mois pour les projets complexes. Passé ce délai, vous pouvez revoir vos tarifs sans justification.</p>
+<p><strong>Un devis signé peut-il être modifié ?</strong> Oui, par accord mutuel formalisé par un avenant signé des deux parties. Sans avenant, le devis initial fait foi. Toute modification unilatérale est sans valeur juridique et peut entraîner un litige sur le prix définitif.</p>
+<p><strong>Un auto-entrepreneur doit-il indiquer son SIRET sur un devis ?</strong> Oui, le SIRET est obligatoire sur tout document commercial émis par un professionnel, devis inclus, en application de l'article R. 123-237 du Code de commerce. L'absence de SIRET peut entraîner une amende administrative allant jusqu'à 750 EUR.</p>
+    `.trim(),
+  },
+  {
+    slug: 'logiciel-comptabilite-micro-entreprise',
+    title: 'Logiciel de comptabilité pour micro-entreprise : les 5 meilleures solutions',
+    excerpt: 'La micro-entreprise n\'impose qu\'un journal des recettes et un registre des achats. Mais un bon outil va plus loin : synchronisation bancaire, déclaration URSSAF, suivi de CA. Comparatif des 5 meilleures solutions en 2026.',
+    date: '2026-12-07',
+    readTime: 10,
+    category: 'Comparatifs',
+    keywords: ['logiciel comptabilité micro-entreprise', 'logiciel comptabilité micro-entrepreneur', 'meilleur logiciel comptabilité auto-entrepreneur', 'application comptabilité auto-entrepreneur gratuit'],
+    content: `
+<h2>Ce que la loi exige réellement d'une micro-entreprise</h2>
+<p>En régime micro-entreprise, les obligations comptables sont réduites à deux documents obligatoires : un journal des recettes (toutes les sommes encaissées, dans l'ordre chronologique, avec le nom du client et le moyen de paiement) et, pour les activités d'achat-revente, un registre des achats. Pas de bilan, pas de compte de résultat, pas d'expert-comptable obligatoire.</p>
+<p>Cette simplicité ne signifie pas qu'un outil de gestion est inutile. Dès que le chiffre d'affaires dépasse 20 000 EUR annuels ou que vous avez plus de 10 clients actifs, un logiciel réduit les risques d'erreur et vous aide à anticiper les déclarations URSSAF trimestrielles ou mensuelles.</p>
+
+<h2>Les 5 logiciels les mieux adaptés à la micro-entreprise en 2026</h2>
+
+<h3>1. Tiime - gratuit, pensé pour l'auto-entrepreneur</h3>
+<p><a href="https://c3po.link/QsBurabSNE">Tiime</a> propose un plan entièrement gratuit qui couvre les besoins de base : facturation, devis, suivi des recettes. L'interface est conçue pour les non-comptables, avec un tableau de bord qui affiche le CA mensuel et le montant des cotisations URSSAF à prévoir. Le journal des recettes se génère automatiquement à partir des factures créées. Tiime est référencé par l'Ordre des Experts-Comptables, ce qui facilite le partage si vous prenez un comptable plus tard.</p>
+
+<h3>2. Indy - comptabilité autonome à partir de 7 EUR/mois</h3>
+<p><a href="https://www.indy.fr/?ae=2183">Indy</a> synchronise votre compte bancaire professionnel et catégorise les transactions automatiquement. Son module de déclaration URSSAF calcule les montants à déclarer chaque trimestre et pré-remplit les formulaires. Pour une micro-entreprise avec un compte bancaire dédié à l'activité, Indy élimine environ 2 heures de saisie manuelle par mois. Tarif : 7 EUR/mois pour le plan Starter, sans engagement annuel.</p>
+
+<h3>3. Freebe - suivi TJM et rentabilité pour les freelances</h3>
+<p><a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog">Freebe</a> va plus loin que la simple comptabilité : tableau de bord de rentabilité par client, suivi du taux journalier moyen sur 12 mois, alertes si le CA hebdomadaire s'éloigne de l'objectif annuel. Son plan gratuit inclut 3 clients actifs et 3 factures simultanées. Le plan Pro à 11,99 EUR/mois débloque les clients illimités, l'export comptable et la signature électronique des devis.</p>
+
+<h3>4. Pennylane - quand l'activité se complexifie</h3>
+<p><a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier">Pennylane</a> est surdimensionné pour une micro-entreprise débutante, mais adapté si vous avez plusieurs sources de revenus, des frais professionnels importants à suivre ou si vous envisagez de passer en EURL ou SASU. La synchronisation multi-comptes bancaires, les notes de frais et la collaboration directe avec un expert-comptable sont intégrées. Tarif : à partir de 26 EUR/mois.</p>
+
+<h3>5. Shine - compte pro et comptabilité tout-en-un</h3>
+<p><a href="https://c3po.link/nQR5AyKCjc">Shine</a> combine un compte bancaire professionnel (IBAN français, carte Mastercard Visa Business) et des outils de gestion : facturation, devis, suivi des dépenses, déclarations URSSAF guidées. Pour un auto-entrepreneur qui veut centraliser toutes ses opérations dans une seule application mobile, c'est l'option la plus pratique. Tarif : à partir de 7,90 EUR/mois.</p>
+
+<h2>Faut-il un compte bancaire professionnel en micro-entreprise ?</h2>
+<p>Légalement, un auto-entrepreneur avec un chiffre d'affaires inférieur à 10 000 EUR deux années consécutives peut utiliser son compte personnel. Au-delà de ce seuil, l'ouverture d'un compte bancaire dédié à l'activité est obligatoire depuis la loi PACTE du 22 mai 2019. En pratique, séparer les flux dès le premier euro simplifie le journal des recettes et évite les confusions fiscales lors d'un contrôle URSSAF.</p>
+
+<h2>Comment choisir entre ces 5 options</h2>
+<p>Tiime est le bon point de départ si votre chiffre d'affaires est inférieur à 20 000 EUR et que vous n'avez pas de frais professionnels à suivre. Indy convient dès que vous voulez automatiser les déclarations URSSAF et éviter la saisie manuelle. Freebe est préférable pour les freelances en mission longue qui veulent piloter leur rentabilité client par client. Pennylane prend le relais quand l'activité grossit ou que vous préparez un changement de statut juridique. Shine est le plus pratique si vous n'avez pas encore de compte bancaire professionnel et souhaitez éviter de multiplier les applications.</p>
+
+<h2>Micro-entreprise et facturation électronique en 2027</h2>
+<p>À partir du 1er septembre 2027, les micro-entrepreneurs assujettis à la TVA devront émettre leurs factures en format électronique via une Plateforme de Dématérialisation Partenaire (PDP) agréée par la DGFIP. Tiime, Indy et Pennylane ont confirmé leur conformité PDP dans leur roadmap publique 2026. Pour les auto-entrepreneurs sous franchise de TVA, l'obligation d'émission électronique ne s'applique pas immédiatement. L'obligation de réception des factures électroniques émises par leurs fournisseurs est en revanche active depuis le 1er septembre 2026.</p>
+
+<h2>FAQ : comptabilité micro-entreprise</h2>
+<p><strong>Dois-je faire une liasse fiscale en micro-entreprise ?</strong> Non. En régime micro, vous déclarez votre chiffre d'affaires sur le formulaire 2042-C-PRO. L'administration applique un abattement forfaitaire de 50 % pour les services et de 71 % pour les ventes, sans liasse fiscale ni bilan.</p>
+<p><strong>Puis-je déduire mes dépenses en micro-entreprise ?</strong> Non. L'abattement forfaitaire remplace la déduction des charges réelles. Si vos dépenses professionnelles dépassent cet abattement (cas d'un artisan avec beaucoup de matériaux), le régime réel simplifié peut être plus avantageux.</p>
+<p><strong>Un logiciel de comptabilité remplace-t-il un expert-comptable ?</strong> Pour une micro-entreprise standard (un seul secteur d'activité, pas de TVA, pas de salariés), un logiciel comme Tiime ou Indy couvre 95 % des besoins sans expert-comptable. Un comptable devient utile lors d'un changement de régime, d'un contrôle fiscal ou d'un dépassement du seuil entraînant une sortie du régime micro.</p>
+    `.trim(),
+  },
 
 ]
 

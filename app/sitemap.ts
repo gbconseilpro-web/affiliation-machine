@@ -54,6 +54,9 @@ const blogSlugs = [
   'plateforme-dematerialisation-partenaire-pdp',
   'logiciel-facturation-medecin-liberal-2026',
   'facture-tva-intracommunautaire-autoliquidation',
+  'facture-pro-forma',
+  'devis-gratuit-auto-entrepreneur',
+  'logiciel-comptabilite-micro-entreprise',
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {
