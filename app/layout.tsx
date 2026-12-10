@@ -61,6 +61,8 @@ export default function RootLayout({
                   <li><a href="/guide" className="hover:text-primary-600">Guide facturation électronique</a></li>
                   <li><a href="/comparatif" className="hover:text-primary-600">Comparatif logiciels</a></li>
                   <li><a href="/blog" className="hover:text-primary-600">Blog</a></li>
+                  <li><a href="/barometre-prix" className="hover:text-primary-600">Baromètre des prix 2026</a></li>
+                  <li><a href="/guide/facturation-freelance-france-guide-complet" className="hover:text-primary-600">Guide de la facturation freelance</a></li>
                   <li><a href="/auteur" className="hover:text-primary-600">Notre méthode</a></li>
                 </ul>
               </div>

@@ -7,7 +7,7 @@ const INDY_URL = 'https://www.indy.fr/?ae=2183'
 
 export const metadata: Metadata = {
   title: 'Shine vs Indy 2026 : banque pro ou logiciel comptable pour freelance ?',
-  description: 'Comparatif Shine vs Indy 2026 : deux outils tres differents pour independants. Shine = compte bancaire pro + facturation. Indy = comptabilite + declaration URSSAF. Lequel choisir ?',
+  description: 'Comparatif Shine vs Indy 2026 : Shine est un compte pro avec facturation, Indy un logiciel de comptabilité et de déclaration URSSAF. Lequel choisir ?',
   alternates: {
     canonical: `${SITE_URL}/comparatif/shine-vs-indy`,
   },
@@ -34,7 +34,7 @@ export default function ShineVsIndy() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Shine vs Indy 2026 : comparatif complet pour independants',
-    description: 'Comparatif Shine vs Indy 2026 : deux approches differentes pour les freelances. Shine pour le compte bancaire pro, Indy pour la comptabilite et les declarations.',
+    description: 'Comparatif Shine vs Indy 2026 pour les freelances : Shine pour le compte pro, Indy pour la comptabilité et les déclarations.',
     datePublished: '2026-11-01',
     dateModified: new Date().toISOString().split('T')[0],
     author: { '@type': 'Person', name: 'FacturationPro', url: `${SITE_URL}/auteur` },

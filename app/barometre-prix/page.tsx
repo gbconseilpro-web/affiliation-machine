@@ -11,7 +11,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://facturationpro.com
 
 export const metadata: Metadata = buildMetadata({
   title: 'Barometre prix logiciels facturation freelance 2026 : etude exclusive',
-  description: 'Etude exclusive sur les prix des logiciels de facturation pour freelances et auto-entrepreneurs en France (2026). Analyse de 8 outils : Pennylane, Indy, Tiime, Freebe, Shine, Sellsy, Finom, MyUnisoft.',
+  description: 'Étude exclusive sur les prix de 8 logiciels de facturation pour freelances en France (2026) : Pennylane, Indy, Tiime, Freebe, Shine, Sellsy, Finom, MyUnisoft.',
   path: '/barometre-prix',
   type: 'article',
   publishedAt: '2026-11-01',

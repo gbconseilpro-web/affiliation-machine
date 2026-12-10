@@ -6,7 +6,7 @@ const TIIME_URL = 'https://c3po.link/QsBurabSNE'
 
 export const metadata: Metadata = {
   title: 'Freebe vs Tiime 2026 : quel logiciel pour freelance choisir ?',
-  description: 'Comparatif Freebe vs Tiime : fonctionnalites, tarifs, avis. Deux logiciels de facturation pour independants, mais des positionnements differents. Notre analyse en 2026.',
+  description: 'Comparatif Freebe vs Tiime : fonctionnalités, tarifs, avis. Deux logiciels de facturation pour indépendants, deux positionnements. Analyse 2026.',
   alternates: {
     canonical: `${SITE_URL}/comparatif/freebe-vs-tiime`,
   },

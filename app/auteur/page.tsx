@@ -5,7 +5,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://facturationpro.com
 
 export const metadata: Metadata = {
   title: 'A propos - Notre methode et notre equipe',
-  description: 'Decouvrez qui redige les comparatifs et guides sur FacturationPro. Methode d\'evaluation, experience en facturation electronique et engagements editoriaux.',
+  description: 'Qui rédige les comparatifs et guides de FacturationPro : méthode d\'évaluation, expérience en facturation électronique et engagements éditoriaux.',
   alternates: {
     canonical: `${SITE_URL}/auteur`,
   },

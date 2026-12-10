@@ -14,7 +14,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://facturationpro.com
 
 export const metadata: Metadata = buildMetadata({
   title: 'Comparatif logiciels facturation électronique 2026 : Conformes PDP',
-  description: 'Comparatif des meilleurs logiciels de facturation électronique conformes à la réforme 2026. Certifiés PDP, formats Factur-X, UBL. Avis et tests en conditions réelles.',
+  description: 'Comparatif des meilleurs logiciels de facturation électronique conformes à la réforme 2026 : PDP, formats Factur-X et UBL, avis et tests.',
   path: '/comparatif',
   type: 'article',
   publishedAt: '2026-01-01',

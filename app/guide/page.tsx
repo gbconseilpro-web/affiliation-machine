@@ -10,7 +10,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://facturationpro.com
 
 export const metadata: Metadata = buildMetadata({
   title: 'Guide facturation electronique obligatoire 2026-2028 : tout comprendre',
-  description: 'Guide complet reforme facturation electronique : echeances 2026-2028, formats Factur-X/UBL/CII, PDP vs PPF, micro-entrepreneurs, sanctions et plan d\'action en 5 etapes.',
+  description: 'Guide de la réforme de la facturation électronique : échéances 2026-2028, formats Factur-X, UBL et CII, PDP ou PPF, sanctions, plan d\'action en 5 étapes.',
   path: '/guide',
   type: 'article',
   publishedAt: '2026-01-01',

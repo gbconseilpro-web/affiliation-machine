@@ -10,7 +10,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://facturationpro.com
 
 export const metadata: Metadata = buildMetadata({
   title: 'Facturation freelance en France : guide complet 2026',
-  description: 'Tout ce que le freelance doit savoir sur la facturation en France : mentions obligatoires, TVA, logiciels, facture electronique 2027, modeles gratuits et conseils pratiques.',
+  description: 'Facturation du freelance en France : mentions obligatoires, TVA, logiciels, facture électronique 2027, modèles gratuits et conseils pratiques.',
   path: '/guide/facturation-freelance-france-guide-complet',
   type: 'article',
   publishedAt: '2026-12-04',
@@ -164,7 +164,7 @@ export default function PillarGuidePage() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Facturation freelance en France : guide complet 2026',
-    description: 'Tout ce que le freelance doit savoir sur la facturation en France : mentions obligatoires, TVA, logiciels, facture electronique 2027, modeles gratuits et conseils pratiques.',
+    description: 'Facturation du freelance en France : mentions obligatoires, TVA, logiciels, facture électronique 2027, modèles gratuits et conseils pratiques.',
     author: {
       '@type': 'Person',
       name: 'Guillaume Berthier',
