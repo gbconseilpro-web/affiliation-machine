@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getAllBlogPosts, getBlogPost } from '@/lib/blog-posts'
+import { buildRelated } from '@/lib/related'
 
 export const dynamic = 'force-static'
 
@@ -272,6 +273,11 @@ export default function BlogPostPage({ params }: Props) {
   }
 
   const faqItems = extractFaqFromHtml(post.content)
+  const allPosts = getAllBlogPosts()
+  const relatedSlugs = buildRelated(allPosts)[post.slug] ?? []
+  const relatedPosts = relatedSlugs
+    .map((sl) => allPosts.find((x) => x.slug === sl))
+    .filter((x): x is NonNullable<typeof x> => Boolean(x))
   const faqSchema = faqItems.length > 0 ? {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -355,6 +361,20 @@ export default function BlogPostPage({ params }: Props) {
           className="max-w-none [&_h2]:text-xl [&_h2]:font-bold [&_h2]:mt-8 [&_h2]:mb-3 [&_h3]:text-lg [&_h3]:font-bold [&_h3]:mt-6 [&_h3]:mb-2 [&_p]:leading-relaxed [&_p]:mb-4 [&_a]:text-indigo-600 [&_a]:no-underline hover:[&_a]:underline [&_ul]:space-y-1 [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:list-decimal [&_ol]:pl-6 [&_strong]:text-gray-900 [&_strong]:font-semibold [&_blockquote]:border-l-4 [&_blockquote]:border-indigo-200 [&_blockquote]:pl-4 [&_blockquote]:italic [&_code]:bg-gray-100 [&_code]:px-1 [&_code]:rounded [&_code]:text-sm"
           dangerouslySetInnerHTML={{ __html: post.content }}
         />
+
+        {/* Articles liés : 3 liens par article, chaque article en reçoit au moins 3 */}
+        {relatedPosts.length > 0 && (
+          <section className="mt-12">
+            <h2 className="text-lg font-bold text-gray-900 mb-3">À lire aussi</h2>
+            <ul className="space-y-2">
+              {relatedPosts.map((rp) => (
+                <li key={rp.slug}>
+                  <a href={`/blog/${rp.slug}`} className="text-indigo-600 hover:underline">{rp.title}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* CTA box contextuel */}
         <div className="mt-12 bg-indigo-50 border border-indigo-100 rounded-2xl p-6">
