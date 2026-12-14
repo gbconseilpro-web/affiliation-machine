@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function AuteurPage() {
   const personJsonLd = buildPersonJsonLd({
     name: 'FacturationPro',
-    description: 'Experts en logiciels de facturation electronique pour les independants, auto-entrepreneurs et PME francaises. Nous testons et comparons les solutions en conditions reelles depuis 2023.',
+    description: 'Comparatif indépendant de logiciels de facturation pour freelances et TPE françaises, avec des prix relevés sur les sites des éditeurs.',
     sameAs: [],
   })
 
