@@ -39,7 +39,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <li><strong>Numérotation chronologique :</strong> une séquence unique et sans rupture (ex : FAC-2026-001, FAC-2026-002...)</li>
 <li><strong>Identification du client :</strong> raison sociale, adresse, numéro TVA intracommunautaire si applicable</li>
 <li><strong>Détail de la prestation :</strong> désignation, quantité, prix unitaire HT, taux de TVA, montant TTC</li>
-<li><strong>Mention TVA :</strong> soit le taux applicable, soit "TVA non applicable - art. 293 B du CGI" pour les micro-entrepreneurs sous le seuil de franchise (36 800€ pour les services en 2026)</li>
+<li><strong>Mention TVA :</strong> soit le taux applicable, soit "TVA non applicable - art. 293 B du CGI" pour les micro-entrepreneurs sous le seuil de franchise (37 500€ pour les services en 2026)</li>
 </ul>
 <p>Un bon logiciel de facturation génère toutes ces mentions automatiquement et vous alerte si une information est manquante avant l'envoi.</p>
 
@@ -136,7 +136,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p><strong>Ce qu'Indy fait mieux que les autres :</strong></p>
 <ul>
 <li>La <strong>synchronisation bancaire</strong> est la plus rapide et fiable du comparatif : connexion Open Banking en quelques minutes, catégorisation automatique des transactions, rapprochement avec les factures émises</li>
-<li>Les <strong>alertes de seuil TVA en temps réel</strong> : vous savez exactement où vous en êtes par rapport au plafond de 36 800€ (services) ou 91 900€ (ventes) à tout moment de l'année</li>
+<li>Les <strong>alertes de seuil TVA en temps réel</strong> : vous savez exactement où vous en êtes par rapport au plafond de 37 500€ (services) ou 85 000€ (ventes) à tout moment de l'année</li>
 <li>Les <strong>rappels de déclaration URSSAF</strong> : notifications automatiques avant les échéances mensuelles ou trimestrielles, avec le montant à déclarer calculé automatiquement</li>
 <li>L'<strong>application mobile</strong> iOS/Android est complète : facturation, suivi des encaissements, synchronisation bancaire, tout est accessible</li>
 </ul>
@@ -366,7 +366,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <li><strong>Déclarer votre CA mensuellement ou trimestriellement</strong> sur le site de l'URSSAF</li>
 <li><strong>Tenir un livre de recettes</strong> chronologique de toutes les encaissements</li>
 <li><strong>Conserver vos justificatifs</strong> pendant 10 ans (factures d'achat, notes de frais)</li>
-<li><strong>Surveiller vos seuils de TVA</strong> : 36 800 € pour les prestations de services, 91 900 € pour les activités commerciales</li>
+<li><strong>Surveiller vos seuils de TVA</strong> : 37 500 € pour les prestations de services, 85 000 € pour les activités commerciales</li>
 </ul>
 <p>Un bon logiciel de gestion automatise la plupart de ces tâches et vous évite les erreurs qui peuvent coûter cher lors d'un contrôle URSSAF.</p>
 
@@ -622,7 +622,7 @@ export const BLOG_POSTS: BlogPost[] = [
 </ul>
 
 <h2>Cas particuliers à connaître</h2>
-<p>Pour les <strong>micro-entrepreneurs</strong> sous le seuil de TVA : ajouter la mention "TVA non applicable en vertu de l'article 293 B du CGI". Pour les <strong>auto-entrepreneurs en BTP</strong> : mentionner le numéro d'assurance décennale. Pour les <strong>professions libérales réglementées</strong> : ajouter le numéro d'ordre ou d'inscription.</p>
+<p>Pour les <strong>micro-entrepreneurs</strong> sous le seuil de TVA : ajouter la mention "TVA non applicable en vertu de l'article 293 B du CGI". Pour les <strong>auto-entrepreneurs en BTP</strong> : mentionner le numéro d'assurance décennale. Pour les <strong>professions libérales réglementées</strong> : ajouter le numéro d'ordre ou d'inscription. Pour un acompte versé avant la fin de la mission, voir notre page sur la <a href="/blog/facture-acompte-auto-entrepreneur">facture d'acompte d'un auto-entrepreneur</a>.</p>
 
 <h2>La solution la plus simple</h2>
 <p>Un bon logiciel de facturation intègre toutes ces mentions automatiquement. Avec <a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog">Freebe</a> ou <a href="https://www.indy.fr/?ae=2183">Indy</a>, vous n'avez pas à vous en préoccuper : chaque facture générée est légalement conforme.</p>
@@ -1044,7 +1044,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p>La numérotation doit être <strong>chronologique et continue</strong>, sans trous. Le format le plus simple et le plus lisible : <strong>AAAA-NNN</strong> (exemple : 2026-001, 2026-002, 2026-003). Si vous avez plusieurs clients, vous pouvez ajouter un préfixe client : 2026-CLIENT-001. En cas d'annulation d'une facture, vous ne la supprimez pas : vous émettez un avoir avec le même numéro suivi de "AV" (2026-001-AV). Toutes les applications gèrent cette numérotation automatiquement.</p>
 
 <h2>Question 7 : comment gérer la TVA quand on démarre ?</h2>
-<p>Si votre chiffre d'affaires est inférieur à 36 800 euros par an (prestations de services), vous bénéficiez de la franchise en base de TVA. Concrètement : vous facturez sans TVA et mentionnez "TVA non applicable, article 293 B du CGI" sur chaque facture. Dès que vous dépassez ce seuil en cours d'année, vous devez facturer la TVA à 20% dès le premier jour du mois suivant. <strong>Indy envoie une alerte automatique quand vous approchez du seuil</strong>, ce qui évite les mauvaises surprises.</p>
+<p>Si votre chiffre d'affaires est inférieur à 37 500 euros par an (prestations de services), vous bénéficiez de la franchise en base de TVA. Concrètement : vous facturez sans TVA et mentionnez "TVA non applicable, article 293 B du CGI" sur chaque facture. Dès que vous dépassez ce seuil en cours d'année, vous devez facturer la TVA à 20% dès le premier jour du mois suivant. <strong>Indy envoie une alerte automatique quand vous approchez du seuil</strong>, ce qui évite les mauvaises surprises.</p>
 
 <h2>Question 8 : combien de temps faut-il conserver les factures ?</h2>
 <p><strong>10 ans à compter de la date d'émission</strong>, selon l'article L123-22 du Code de commerce. Cela vaut pour toutes les factures émises et reçues. Une application cloud s'occupe de cet archivage automatiquement, avec des serveurs sécurisés et des backups réguliers. Si vous gérez vos factures en Excel ou Word, c'est vous qui êtes responsable de la conservation et de la lisibilité des fichiers sur 10 ans.</p>
@@ -1103,7 +1103,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p>Indy envoie des rappels automatiques avant chaque échéance URSSAF. Plus de risque d'oublier une déclaration ou de payer une pénalité pour retard.</p>
 
 <h3>Suivi du seuil de TVA</h3>
-<p>Le logiciel affiche en temps réel votre position par rapport aux seuils de franchise en base de TVA (36 800 euros pour les prestations de services en 2026). Une alerte vous prévient quand vous approchez du seuil, vous laissant le temps d'anticiper le passage à la TVA sans être pris au dépourvu.</p>
+<p>Le logiciel affiche en temps réel votre position par rapport aux seuils de franchise en base de TVA (37 500 euros pour les prestations de services en 2026). Une alerte vous prévient quand vous approchez du seuil, vous laissant le temps d'anticiper le passage à la TVA sans être pris au dépourvu.</p>
 
 <h3>Export pour votre expert-comptable</h3>
 <p>Si vous avez un expert-comptable (ou si votre activité grandit au point d'en avoir besoin), les logiciels exportent vos données en formats standardisés : FEC (Fichier des Écritures Comptables), CSV, ou format spécifique à votre cabinet. Cela réduit les honoraires comptables et évite les doubles saisies.</p>
@@ -1163,7 +1163,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p><strong>La solution :</strong> laisser le logiciel gérer la numérotation automatiquement. Ne jamais supprimer une facture : en cas d'erreur, émettre un avoir (FA-2026-001-AV) et une nouvelle facture corrective.</p>
 
 <h2>Erreur n°3 : facturer en HT sans vérifier son statut TVA</h2>
-<p>Un freelance qui dépasse le seuil de franchise en base de TVA (36 800 euros pour les prestations de services en 2026) et continue à facturer sans TVA se retrouve personnellement redevable de la TVA sur toutes les factures émises depuis le dépassement. Il doit reverser la TVA à l'État sans pouvoir la récupérer auprès de ses clients après coup.</p>
+<p>Un freelance qui dépasse le seuil de franchise en base de TVA (37 500 euros pour les prestations de services en 2026) et continue à facturer sans TVA se retrouve personnellement redevable de la TVA sur toutes les factures émises depuis le dépassement. Il doit reverser la TVA à l'État sans pouvoir la récupérer auprès de ses clients après coup.</p>
 <p><strong>La solution :</strong> surveiller son CA en permanence et activer immédiatement la TVA dès le dépassement. Indy envoie une alerte automatique avant le seuil.</p>
 
 <h2>Erreur n°4 : ne pas appliquer les pénalités de retard</h2>
@@ -1503,7 +1503,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p>Indy permet de creer des factures et devis conformes aux exigences legales francaises. L\'interface est epuree et la creation d\'une facture prend moins de 2 minutes. Les fonctionnalites couvrent les besoins standards : logo, mentions obligatoires, envoi par email, factures recurrentes. Points faibles vs Freebe : pas de suivi de temps integre, signatures electroniques absentes du plan de base, relances moins configurables.</p>
 
 <h3>Declarations URSSAF et seuils</h3>
-<p>C\'est la killer feature d\'Indy pour les micro-entrepreneurs : calcul automatique du CA a declarer chaque mois ou trimestre, pre-remplissage de la declaration URSSAF, et surtout des <strong>alertes de seuils</strong> qui vous avertissent quand vous approchez du plafond TVA (36 800 EUR de CA pour les services) ou des limites du regime micro. Pour un AE qui ne veut pas de mauvaise surprise en fin d\'annee, c\'est rassurant.</p>
+<p>C\'est la killer feature d\'Indy pour les micro-entrepreneurs : calcul automatique du CA a declarer chaque mois ou trimestre, pre-remplissage de la declaration URSSAF, et surtout des <strong>alertes de seuils</strong> qui vous avertissent quand vous approchez du plafond TVA (37 500 EUR de CA pour les services) ou des limites du regime micro. Pour un AE qui ne veut pas de mauvaise surprise en fin d\'annee, c\'est rassurant.</p>
 
 <h3>Notes de frais</h3>
 <p>Scan photo des justificatifs (iOS et Android), reconnaissance automatique du montant et de la date, categorisation intelligente. L\'export est disponible en PDF et Excel. Pour les plans Solo et au-dessus, les notes de frais s\'integrent directement dans la comptabilite simplifee.</p>
@@ -1953,7 +1953,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p>Pour les freelances en dehors de ces secteurs, le devis reste fortement recommande pour toute mission superieure a quelques centaines d'euros.</p>
 
 <h2>La facture d'acompte : un cas particulier</h2>
-<p>Lorsque vous demandez un acompte avant de demarrer une mission, vous devez emettre une <strong>facture d'acompte</strong> (et non un devis). Cette facture partielle sera deduite de la facture finale. Le devis ne peut pas servir a demander un paiement.</p>
+<p>Lorsque vous demandez un acompte avant de demarrer une mission, vous devez emettre une <strong>facture d'acompte</strong> (et non un devis). Cette facture partielle sera deduite de la facture finale. Le devis ne peut pas servir a demander un paiement. Mentions, TVA et exemple chiffre : <a href="/blog/facture-acompte-auto-entrepreneur">facture d'acompte pour un auto-entrepreneur</a>.</p>
 
 <h2>Comment gerer devis et factures facilement ?</h2>
 <p>Les logiciels de facturation comme <a href="/blog/freebe-avis-test-complet">Freebe</a> ou <a href="/blog/indy-avis-test-complet">Indy</a> permettent de transformer un devis accepte en facture en un clic, sans ressaisie. C'est un gain de temps considerable et cela evite les erreurs de copier-coller.</p>
@@ -2036,14 +2036,14 @@ export const BLOG_POSTS: BlogPost[] = [
     content: `
 <h2>TVA et auto-entrepreneur : la franchise en base par defaut</h2>
 <p>En France, les auto-entrepreneurs beneficient par defaut de la <strong>franchise en base de TVA</strong>. Concretement, cela signifie que vous n'avez pas a collecter la TVA sur vos ventes, et que vous ne pouvez pas non plus la recuperer sur vos achats. Vos factures indiquent la mention "TVA non applicable - article 293 B du CGI".</p>
-<p>C'est une simplification administrative importante, mais elle n'est pas definitive : des que vous depassez certains seuils de chiffre d'affaires, vous devenez assujetti a la TVA.</p>
+<p>C'est une simplification administrative importante, mais elle n'est pas definitive : des que vous depassez certains seuils de chiffre d'affaires, vous devenez assujetti a la TVA. Si vous facturez la TVA, un acompte la rend exigible des l'encaissement : voir <a href="/blog/facture-acompte-auto-entrepreneur">facture d'acompte et TVA</a>.</p>
 
 <h2>Les seuils de TVA pour les auto-entrepreneurs en 2026</h2>
 <p>Les seuils de la franchise en base de TVA sont les suivants en 2026 :</p>
 <ul>
-<li><strong>Prestations de services et professions liberales</strong> : 36 800 EUR de CA annuel (seuil de base) et 39 100 EUR (seuil majore)</li>
-<li><strong>Commerce et vente de marchandises</strong> : 91 900 EUR de CA annuel (seuil de base) et 101 000 EUR (seuil majore)</li>
-<li><strong>Avocats, auteurs, artistes-interpretes</strong> : seuils specifiques de 47 700 EUR et 58 600 EUR</li>
+<li><strong>Prestations de services et professions liberales</strong> : 37 500 EUR de CA annuel (seuil de base) et 41 250 EUR (seuil majore)</li>
+<li><strong>Commerce et vente de marchandises</strong> : 85 000 EUR de CA annuel (seuil de base) et 93 500 EUR (seuil majore)</li>
+<li><strong>Avocats, auteurs, artistes-interpretes</strong> : seuils specifiques de 50 000 EUR et 55 000 EUR</li>
 </ul>
 <p>Attention : ces seuils sont proratises si vous n'etes pas auto-entrepreneur sur toute l'annee.</p>
 
@@ -4544,7 +4544,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
     content: `
 <h2>Recapitulatif : deux dates a connaitre absolument</h2>
 <p>La reforme de la facturation electronique touche les auto-entrepreneurs en deux temps. <strong>Depuis le 1er septembre 2026</strong>, toute entreprise francaise assujettie a la TVA doit pouvoir recevoir des factures electroniques via une plateforme agreee. C'est deja en vigueur. <strong>A partir du 1er septembre 2027</strong>, les micro-entrepreneurs devront aussi emettre leurs factures en format electronique structure et transmettre des donnees d'e-reporting a l'administration fiscale. Envoyer un PDF par email ne suffira plus pour les clients professionnels etablis en France.</p>
-<p>Si vous etes auto-entrepreneur sous la franchise de TVA (moins de 36 800 EUR de CA pour les services en 2026), vous n'etes pas concerne par l'e-invoicing B2B. En revanche, vous etes concerne par l'e-reporting des operations B2C et internationales.</p>
+<p>Si vous etes auto-entrepreneur sous la franchise de TVA (moins de 37 500 EUR de CA pour les services en 2026), vous devez pouvoir recevoir des factures electroniques depuis le 1er septembre 2026 et en emettre a partir du 1er septembre 2027 (Portail Auto-Entrepreneur, page du 23/04/2026). Les operations B2C et internationales relevent de l'e-reporting.</p>
 
 <h2>E-invoicing ou e-reporting : quelle difference ?</h2>
 <p>Ces deux notions se confondent souvent. Voici la distinction precise :</p>
@@ -4822,7 +4822,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 </div>
 
 <h2>La mention TVA en 2026 : quelle formulation utiliser ?</h2>
-<p>C'est la mention qui genere le plus d'erreurs. Si vous etes auto-entrepreneur sous la franchise de TVA (CA inferieur a 36 800 EUR pour les services ou 91 900 EUR pour les ventes en 2026), vous ne facturez pas de TVA. Vous devez le preciser sur chaque facture.</p>
+<p>C'est la mention qui genere le plus d'erreurs. Si vous etes auto-entrepreneur sous la franchise de TVA (CA inferieur a 37 500 EUR pour les services ou 85 000 EUR pour les ventes en 2026), vous ne facturez pas de TVA. Vous devez le preciser sur chaque facture.</p>
 <p><strong>Ancienne formulation (encore acceptee en transition) :</strong> "TVA non applicable - art. 293 B du CGI"</p>
 <p><strong>Nouvelle formulation en vigueur depuis le 1er septembre 2026 :</strong> "TVA non applicable - art. 91 ter du CGI annexe III"</p>
 <p>Les deux formulations sont acceptees pendant une periode de transition. Mais si vous etes en train de mettre a jour votre modele de facture, adoptez directement la nouvelle reference pour eviter d'avoir a le refaire.</p>
@@ -5288,7 +5288,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <h2>Quelle est la difference entre auto-entrepreneur et micro-entrepreneur ?</h2>
 <p>Depuis 2016, les termes sont officiellement synonymes : le regime de l'auto-entrepreneur a ete integre dans le regime micro-entreprise. Dans cet article, nous utilisons les deux termes de facon interchangeable. Ce qui compte pour votre logiciel de facturation, c'est votre situation :</p>
 <ul>
-  <li><strong>Micro-entreprise sous le seuil de franchise TVA</strong> (moins de 36 800€ de CA annuel pour les prestations de services) : vous ne facturez pas la TVA, vous mentionnez "TVA non applicable - art. 293 B du CGI"</li>
+  <li><strong>Micro-entreprise sous le seuil de franchise TVA</strong> (moins de 37 500€ de CA annuel pour les prestations de services) : vous ne facturez pas la TVA, vous mentionnez "TVA non applicable - art. 293 B du CGI"</li>
   <li><strong>Micro-entreprise assujettie a la TVA</strong> (au-dela du seuil ou option volontaire) : vous collectez la TVA et devez la declarer</li>
   <li><strong>Auto-entrepreneur avec option versement liberatoire</strong> : votre logiciel doit suivre votre CA mensuel ou trimestriel pour votre declaration URSSAF</li>
 </ul>
@@ -5408,9 +5408,9 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <h2>Dois-je facturer la TVA en tant qu'auto-entrepreneur ?</h2>
 <p>La reponse depend de votre chiffre d'affaires et de votre activite. En 2026, le seuil de franchise de TVA est de :</p>
 <ul>
-  <li><strong>36 800€/an</strong> pour les prestations de services (consultants, formateurs, developpeurs, graphistes, etc.)</li>
-  <li><strong>91 900€/an</strong> pour les activites commerciales et l'hebergement</li>
-  <li><strong>47 700€/an</strong> pour les avocats, auteurs et artistes-interpretes</li>
+  <li><strong>37 500€/an</strong> pour les prestations de services (consultants, formateurs, developpeurs, graphistes, etc.)</li>
+  <li><strong>85 000€/an</strong> pour les activites commerciales et l'hebergement</li>
+  <li><strong>50 000€/an</strong> pour les avocats et les auteurs et artistes-interpretes (35 000€ pour leurs autres activites)</li>
 </ul>
 <p>Si votre CA reste sous ces seuils : vous ne facturez pas la TVA et vous mentionnez sur chaque facture "TVA non applicable - art. 293 B du CGI". Votre client ne paie que le montant HT.</p>
 <p>Si vous depassez ces seuils (ou si vous optez volontairement pour la TVA) : vous devez collecter la TVA et la reverser a l'administration fiscale. Votre logiciel de facturation doit gerer les taux de TVA, les declarations et le calcul automatique.</p>
@@ -5557,11 +5557,13 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 
 <h2>Les cas particuliers de TVA</h2>
 <h3>Franchise en base de TVA (micro-entrepreneurs)</h3>
-<p>Si votre chiffre d'affaires est inferieur aux seuils (36 800€ pour les prestations de services, 91 900€ pour les ventes de marchandises en 2026), vous etes en franchise de base. Vos factures doivent mentionner :</p>
+<p>Si votre chiffre d'affaires est inferieur aux seuils (37 500€ pour les prestations de services, 85 000€ pour les ventes de marchandises en 2026), vous etes en franchise de base. Vos factures doivent mentionner :</p>
 <div style="background:#fefce8;border:1px solid #fde047;padding:1rem 1.25rem;border-radius:8px;margin:1rem 0;">
   <p style="margin:0;font-weight:700;">"TVA non applicable - art. 293 B du CGI"</p>
   <p style="margin:0.5rem 0 0;font-size:0.9rem;">Vous ne facturez pas de TVA, vous n'en recuparez pas non plus. Cette mention est obligatoire et remplace le montant TVA.</p>
 </div>
+
+<p>Pour un acompte, la mention de franchise figure aussi sur la facture d'acompte : voir <a href="/blog/facture-acompte-auto-entrepreneur">facture d'acompte pour un auto-entrepreneur</a>.</p>
 
 <h3>Autoliquidation (services a l'etranger)</h3>
 <p>Si vous facturez une entreprise etablie dans un autre pays de l'UE, la TVA est due par votre client (autoliquidation). Vos factures doivent mentionner :</p>
@@ -6083,7 +6085,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <p><strong>Pourquoi l'essai Indy vaut quand meme le coup :</strong></p>
 <ul>
 <li>30 jours pour tester la synchro bancaire la plus rapide du marche (Open Banking)</li>
-<li>Alertes de seuil TVA en temps reel (36 800 EUR pour les services en 2026)</li>
+<li>Alertes de seuil TVA en temps reel (37 500 EUR pour les services en 2026)</li>
 <li>Rappels de declaration URSSAF avec montant calcule automatiquement</li>
 <li>Application mobile complete iOS/Android</li>
 </ul>
@@ -6579,7 +6581,7 @@ SIRET : 987 654 321 00034</p>
 <li><strong>Il s'agit de prestations de services :</strong> conseil, developpement informatique, design, formation, traduction, etc. Pour les ventes de biens physiques, les regles sont differentes (livraisons intracommunautaires).</li>
 <li><strong>Vous avez un numero de TVA intracommunautaire valide :</strong> vous devez etre assujetti a la TVA en France (au-dessus des seuils de franchise) pour facturer en TVA intracommunautaire.</li>
 </ul>
-<p><strong>Cas particulier : auto-entrepreneur sous franchise TVA.</strong> Si vous etes micro-entrepreneur sous le regime de la franchise de TVA (en dessous des seuils : 36 800 EUR pour les services en 2026), vous ne facturez jamais de TVA, que ce soit pour des clients francais ou europeens. Vous n'avez pas de numero de TVA intracommunautaire actif. L'autoliquidation ne vous concerne pas dans ce cas.</p>
+<p><strong>Cas particulier : auto-entrepreneur sous franchise TVA.</strong> Si vous etes micro-entrepreneur sous le regime de la franchise de TVA (en dessous des seuils : 37 500 EUR pour les services en 2026), vous ne facturez jamais de TVA, que ce soit pour des clients francais ou europeens. Vous n'avez pas de numero de TVA intracommunautaire actif. L'autoliquidation ne vous concerne pas dans ce cas.</p>
 
 <h2>Les mentions obligatoires sur une facture intracommunautaire</h2>
 <p>Une facture pour un client professionnel europeen doit contenir des mentions specifiques en plus des mentions habituelles :</p>
@@ -6654,7 +6656,7 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <li><strong>Client europeen non assujetti a la TVA (particulier) :</strong> les regles sont differentes. Pour les services electroniques B2C, le systeme OSS (One Stop Shop) peut s'appliquer. Consultez votre expert-comptable si vous avez des clients particuliers europeens.</li>
 <li><strong>Client hors UE (Suisse, UK post-Brexit, Etats-Unis...) :</strong> ce n'est pas de la TVA intracommunautaire mais de l'export. Les prestations sont generalement exonerees de TVA francaise, avec des regles propres selon le pays. La DES ne s'applique pas pour les pays hors UE.</li>
 <li><strong>Auto-entrepreneur sous franchise TVA avec client europeen :</strong> vous facturez HT, sans TVA, sans mention d'autoliquidation. Vous mentionnez "TVA non applicable - article 293 B du CGI" comme sur vos factures francaises. Pas de DES a faire non plus.</li>
-<li><strong>Depassement du seuil de franchise en cours d'annee :</strong> si vous depassez le seuil de franchise TVA (36 800 EUR) pendant l'annee, vous devez collecter la TVA des le depassement. Pour vos clients europeens assujettis, vous devez alors obtenir votre numero de TVA intracommunautaire et passer en autoliquidation.</li>
+<li><strong>Depassement du seuil de franchise en cours d'annee :</strong> si vous depassez le seuil de franchise TVA (37 500 EUR) pendant l'annee, vous devez collecter la TVA des le depassement. Pour vos clients europeens assujettis, vous devez alors obtenir votre numero de TVA intracommunautaire et passer en autoliquidation.</li>
 </ul>
 
 <h2>FAQ : TVA intracommunautaire et autoliquidation</h2>
@@ -6695,7 +6697,7 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <li>Les coordonnées du client destinataire</li>
 <li>La désignation détaillée des prestations ou produits avec leur quantité</li>
 <li>Le prix unitaire HT et le total HT</li>
-<li>Le taux de TVA applicable ou la mention de franchise si vous êtes micro-entrepreneur sous le seuil de 36 800 EUR (services) ou 91 900 EUR (ventes en 2026)</li>
+<li>Le taux de TVA applicable ou la mention de franchise si vous êtes micro-entrepreneur sous le seuil de 37 500 EUR (services) ou 85 000 EUR (ventes en 2026)</li>
 <li>Le total TTC</li>
 <li>Les conditions de paiement envisagées et les délais prévus</li>
 </ul>
@@ -6739,7 +6741,7 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <li><strong>Les coordonnées du client</strong> : nom, adresse, et numéro de TVA si client professionnel assujetti à la TVA</li>
 <li><strong>La description précise des prestations</strong> : intitulé, quantité ou durée en heures, prix unitaire HT</li>
 <li><strong>Le total HT</strong> de l'ensemble des prestations listées</li>
-<li><strong>La TVA</strong> : soit le taux et le montant, soit la mention "TVA non applicable, article 293 B du CGI" si votre chiffre d'affaires reste sous le seuil de franchise (36 800 EUR pour les services en 2026)</li>
+<li><strong>La TVA</strong> : soit le taux et le montant, soit la mention "TVA non applicable, article 293 B du CGI" si votre chiffre d'affaires reste sous le seuil de franchise (37 500 EUR pour les services en 2026)</li>
 <li><strong>Le total TTC</strong>, identique au total HT pour les auto-entrepreneurs sous franchise de TVA</li>
 <li><strong>Les conditions de paiement</strong> : délai de règlement, acompte éventuel en pourcentage, pénalités de retard au taux légal ou supérieur</li>
 <li><strong>La durée de validité</strong> : par convention commerciale, entre 1 et 3 mois selon la complexité du projet</li>
@@ -6813,6 +6815,77 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
     `.trim(),
   },
 
+  {
+    slug: 'facture-acompte-auto-entrepreneur',
+    title: 'Facture d\'acompte auto-entrepreneur : mentions, TVA et exemple chiffré',
+    excerpt: 'Mentions d\'une facture d\'acompte, mention de TVA en franchise (art. 293 B puis CIBS en 2027), exigibilité de la TVA et exemple : acompte de 30 % sur 1 000 € HT, solde de 700 € HT.',
+    date: '2026-12-15',
+    readTime: 7,
+    category: 'Juridique',
+    keywords: ['facture acompte auto entrepreneur', 'facture d\'acompte mentions', 'facture de solde', 'TVA sur acompte'],
+    image: '/blog/facture-acompte-auto-entrepreneur.svg',
+    metaTitle: 'Facture d\'acompte auto-entrepreneur : mentions et TVA',
+    metaDescription: 'Facture d\'acompte : mentions, TVA exigible dès l\'acompte, mention en franchise (293 B) et exemple chiffré : acompte 30 % sur 1 000 € HT, solde 700 €.',
+    content: `
+<h2>En bref</h2>
+<p>Une facture d'acompte porte la mention « facture d'acompte », un numéro dans la même suite chronologique que vos autres factures, la référence du devis et le montant encaissé. Un auto-entrepreneur en franchise en base de TVA (seuil de 37 500 € de chiffre d'affaires pour les prestations de services en 2026) écrit « TVA non applicable, article 293 B du CGI » ; pour un prestataire redevable de la TVA, la facture d'acompte rend la TVA exigible (service-public.fr).</p>
+
+<h2>Quand émettre une facture d'acompte</h2>
+<p>Vous émettez une facture d'acompte quand un client verse une partie du prix avant la fin de la mission : à la signature du devis, au démarrage ou à la commande de matériel. Le Portail Auto-Entrepreneur (page mise à jour le 23/04/2026) cite des usages de 20 %, 30 % ou 50 % du prix et précise qu'aucune règle légale ne fixe le pourcentage. Le montant de l'acompte s'écrit dans le devis signé par le client.</p>
+<p>La facture d'acompte se distingue du devis, qui est une proposition de prix sans paiement. Pour la différence entre les deux documents, voir <a href="/blog/devis-vs-facture-difference">devis ou facture : la différence</a>.</p>
+
+<h2>Les mentions à porter sur la facture d'acompte</h2>
+<p>La facture d'acompte reprend les mentions d'une facture ordinaire, listées par justice.fr (fiche mise à jour le 06/11/2025), plus quelques éléments propres à l'acompte :</p>
+<ul>
+<li>la mention « facture d'acompte » (Indy, Pennylane et le Portail Auto-Entrepreneur la citent comme obligatoire) ;</li>
+<li>un numéro unique, dans la suite chronologique de toutes vos factures, sans trou ni doublon ;</li>
+<li>la date d'émission et, à la place de la date de la prestation, la date à laquelle l'acompte est versé (justice.fr) ;</li>
+<li>votre identité (nom, SIREN, adresse, mention « EI » ou « entrepreneur individuel » pour une entreprise individuelle) et celle du client ;</li>
+<li>le numéro du devis ou du bon de commande auquel l'acompte se rapporte ;</li>
+<li>la description de la prestation, le montant de l'acompte, et si possible le prix total et le solde restant ;</li>
+<li>le montant hors taxe, le taux et le montant de TVA, puis le total TTC, si vous êtes redevable de la TVA ;</li>
+<li>les conditions de paiement : date d'échéance, taux des pénalités de retard et indemnité forfaitaire de recouvrement de 40 € pour un client professionnel.</li>
+</ul>
+<p>La liste complète des mentions d'une facture figure dans notre page <a href="/blog/mentions-obligatoires-facture-france">mentions obligatoires d'une facture</a>, et dans <a href="/blog/mentions-obligatoires-facture-auto-entrepreneur">celle consacrée à l'auto-entrepreneur</a>.</p>
+
+<h2>La mention de TVA en franchise en base</h2>
+<p>En 2026, la franchise en base de TVA s'applique tant que le chiffre d'affaires de l'année précédente reste sous 37 500 € pour les prestations de services et les professions libérales (tolérance à 41 250 € dans l'année en cours), et sous 85 000 € pour les activités de vente (tolérance à 93 500 €), d'après service-public.fr (fiche vérifiée le 01/01/2026). La facture porte alors « TVA non applicable, article 293 B du CGI », sans ligne de TVA.</p>
+<p>À partir du 1er janvier 2027, Bpifrance Création (article du 26/08/2026) indique que cette mention devient « TVA non applicable, art. L. 233-3 du CIBS » : l'ordonnance n° 2026-671 du 27/07/2026 a reporté à cette date le transfert des règles de TVA du CGI vers le CIBS, qui était prévu au 1er septembre 2026.</p>
+
+<h2>La TVA sur un acompte</h2>
+<p>Si vous facturez la TVA, l'acompte la rend exigible. D'après la fiche de service-public.fr sur les dates d'exigibilité (vérifiée le 25/09/2026), la TVA d'une prestation de services devient exigible « au moment où le prix, ou même les acomptes et avances sont encaissés », et l'émission d'une facture d'acompte pour un service « entraîne toujours l'exigibilité de la TVA ». Pour une livraison de biens, la TVA due sur l'acompte devient exigible dès son encaissement. La TVA de l'acompte n'attend donc pas la fin de la mission : confirmez avec votre service des impôts la période de déclaration à retenir.</p>
+<p>La même fiche mentionne une option pour la TVA sur les débits en cas d'activité mixte. Pour le taux applicable à votre activité, voir <a href="/blog/tva-auto-entrepreneur-guide">TVA et auto-entrepreneur</a>.</p>
+
+<h2>Exemple chiffré : acompte de 30 % sur 1 000 € HT</h2>
+<p>Une prestation de 1 000 € HT, soit 1 200 € TTC à 20 %, avec un acompte de 30 % :</p>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Document</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">HT</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">TVA 20 %</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">TTC</th></tr></thead>
+<tbody>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Facture d'acompte (30 %)</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">300 €</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">60 €</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">360 €</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Facture finale : total de la prestation</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">1 000 €</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">200 €</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">1 200 €</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Moins l'acompte déjà versé</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">- 300 €</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">- 60 €</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">- 360 €</td></tr>
+<tr><td style="padding:8px;"><strong>Solde à payer</strong></td><td style="padding:8px;">700 €</td><td style="padding:8px;">140 €</td><td style="padding:8px;"><strong>840 €</strong></td></tr>
+</tbody></table>
+<p>Pennylane donne le même calcul sur sa fiche (mise à jour le 09/10/2025) : pour 1 000 € HT avec un acompte de 300 € HT, la TVA sur l'acompte est de 60 € à 20 % et de 30 € à 10 %. En franchise en base de TVA, le calcul se réduit aux montants nets : 1 000 € de prestation, 300 € d'acompte, 700 € de solde, sans colonne de TVA.</p>
+
+<h2>La facture de solde</h2>
+<p>La facture finale reprend le total de la prestation, déduit l'acompte déjà versé et fait apparaître le solde à payer, sans refacturer deux fois le même montant (Portail Auto-Entrepreneur, 23/04/2026). Indiquez la référence de la facture d'acompte sur la facture finale : la comptabilité et le client retrouvent ainsi le montant déjà encaissé. Les deux factures gardent leur propre numéro dans la suite chronologique.</p>
+
+<h2>Logiciel de facturation et acomptes</h2>
+<p>Avant de choisir un outil, vérifiez qu'il crée une facture d'acompte puis déduit son montant sur la facture finale. Pennylane indique sur sa fiche pratique (09/10/2025) que l'on peut y saisir des factures d'acompte et créer des factures intermédiaires, dites de situation, depuis le module de devis ; la page ne détaille pas le lien automatique entre l'acompte et la facture finale, à tester pendant l'essai. Notre <a href="/blog/pennylane-avis-test-complet">avis sur Pennylane</a> détaille les offres, et le <a href="/comparatif">comparatif des logiciels de facturation</a> compare les outils pour indépendants. Lien partenaire : <a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier" rel="nofollow sponsored noopener" target="_blank">essayer Pennylane</a> (facturationpro.com reçoit une commission si vous vous abonnez).</p>
+<p>Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir des factures électroniques ; l'émission devient obligatoire pour les micro-entreprises le 1er septembre 2027 (Portail Auto-Entrepreneur). Les factures d'acompte entre entreprises suivent le même calendrier que les autres factures : voir <a href="/blog/facturation-electronique-auto-entrepreneur-2027">facture électronique et auto-entrepreneur en 2027</a>.</p>
+
+<h2>FAQ : facture d'acompte pour un auto-entrepreneur</h2>
+<p><strong>Quel pourcentage d'acompte demander à un client ?</strong><br/>Aucune règle légale ne fixe le pourcentage. Le Portail Auto-Entrepreneur (23/04/2026) cite des usages de 20 %, 30 % ou 50 %. Le pourcentage et le calendrier de paiement s'écrivent dans le devis signé.</p>
+<p><strong>Quelle mention de TVA mettre sur la facture d'acompte d'un micro-entrepreneur ?</strong><br/>En franchise en base de TVA, la facture porte « TVA non applicable, article 293 B du CGI » jusqu'au 31 décembre 2026. À partir du 1er janvier 2027, la mention devient « TVA non applicable, art. L. 233-3 du CIBS » d'après Bpifrance Création (26/08/2026).</p>
+<p><strong>La TVA est-elle due sur un acompte ?</strong><br/>Oui, si vous êtes redevable de la TVA : pour une prestation de services, service-public.fr (fiche vérifiée le 25/09/2026) indique que la TVA devient exigible quand les acomptes sont encaissés et que la facture d'acompte entraîne toujours l'exigibilité. En franchise en base de TVA, vous n'en facturez pas.</p>
+<p><strong>Comment établir la facture de solde ?</strong><br/>Elle indique le total de la prestation, déduit l'acompte déjà versé, puis fait apparaître le solde. Pour 1 000 € HT avec 300 € HT d'acompte, le solde HT est de 700 €. Citez le numéro de la facture d'acompte.</p>
+<p><strong>La facture d'acompte a-t-elle un numéro à part ?</strong><br/>Non. Elle prend le numéro suivant dans la suite chronologique unique de vos factures, sans trou ni doublon (justice.fr, fiche mise à jour le 06/11/2025).</p>
+<p><strong>Faut-il une facture électronique pour un acompte en 2027 ?</strong><br/>L'émission de factures électroniques devient obligatoire pour les micro-entreprises le 1er septembre 2027 (Portail Auto-Entrepreneur) : la facture d'acompte suit le calendrier des autres factures entre entreprises.</p>
+
+<p><em>Sources : <a href="https://www.justice.fr/fiche/mentions-obligatoires-facture" rel="noopener" target="_blank">justice.fr, mentions obligatoires d'une facture</a> (06/11/2025) ; <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F31412" rel="noopener" target="_blank">service-public.fr, dates d'exigibilité de la TVA</a> (vérifiée le 25/09/2026) ; <a href="https://www.service-public.gouv.fr/entreprendre/vosdroits/F21746" rel="noopener" target="_blank">service-public.fr, franchise en base de TVA</a> (vérifiée le 01/01/2026) ; <a href="https://www.portail-autoentrepreneur.fr/academie/gestion-auto-entreprise/facturation/facture-acompte" rel="noopener" target="_blank">Portail Auto-Entrepreneur, facture d'acompte</a> (23/04/2026) ; <a href="https://bpifrance-creation.fr/entrepreneur/actualites/entrepreneurs-petite-mise-a-jour-a-prevoir-vos-factures" rel="noopener" target="_blank">Bpifrance Création, mention TVA sur les factures</a> (26/08/2026) ; <a href="https://www.pennylane.com/fr/fiches-pratiques/facturation/factureacompte" rel="noopener" target="_blank">Pennylane, facture d'acompte</a> (09/10/2025) ; <a href="https://www.indy.fr/guide/facturation/suivi-facturation/facturation-acompte/" rel="noopener" target="_blank">Indy, facturation d'acompte</a> (page consultée le 15/12/2026). Pages lues les 14 et 15/12/2026. Règles susceptibles d'évoluer : vérifiez auprès de votre service des impôts.</em></p>
+`.trim(),
+  },
 ]
 
 export function getBlogPost(slug: string): BlogPost | undefined {

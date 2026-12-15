@@ -1,63 +1,10 @@
 import type { MetadataRoute } from 'next'
+import { BLOG_POSTS } from '@/lib/blog-posts'
 
 const SITE_URL = 'https://facturationpro.com'
 
-// All blog post slugs - synced with lib/blog-posts.ts
-const blogSlugs = [
-  'logiciel-facturation-freelance-2026',
-  'auto-entrepreneur-logiciel-gestion-2026',
-  'freebe-avis-test-complet',
-  'mentions-obligatoires-facture-france',
-  'delai-paiement-facture-freelance',
-  'logiciel-facturation-auto-entrepreneur',
-  'facturation-electronique-2026-guide',
-  'meilleur-logiciel-facturation-freelance',
-  'application-facturation-debutant-freelance',
-  'facturation-urssaf-logiciel',
-  'erreurs-facturation-freelance',
-  'pennylane-avis-test-complet',
-  'note-de-frais-freelance-logiciel',
-  'sasu-eurl-choisir-statut-freelance',
-  'indy-avis-test-complet',
-  'tiime-avis-test-complet',
-  'shine-avis-test-complet',
-  'devis-vs-facture-difference',
-  'logiciel-facturation-artisan',
-  'tva-auto-entrepreneur-guide',
-  'relance-facture-impayee-modele',
-  'cotisations-sociales-freelance-guide',
-  'sellsy-avis-test-complet',
-  'finom-avis-test-complet',
-  'logiciel-facturation-pme-comparatif',
-  'note-de-frais-auto-entrepreneur-guide',
-  'deductibilite-charges-freelance',
-  'contrat-freelance-modele-gratuit',
-  'taux-journalier-moyen-freelance',
-  'facturer-client-etranger-auto-entrepreneur',
-  'portage-salarial-vs-freelance',
-  'comment-trouver-clients-freelance',
-  'myunisoft-avis-test-complet',
-  'logiciel-facturation-sasu',
-  'pennylane-vs-indy',
-  'axonaut-avis-test-complet',
-  'freebe-vs-pennylane',
-  'logiciel-facturation-agence',
-  'creer-facture-conforme-france',
-  'logiciel-facturation-consultant',
-  'logiciel-facturation-graphiste',
-  'logiciel-facturation-developpeur-web',
-  'logiciel-facturation-tpe',
-  'shine-vs-indy-comparatif',
-  'logiciel-facturation-artisan-batiment',
-  'logiciel-facturation-auto-entrepreneur-gratuit',
-  'facture-avoir-comment-faire',
-  'plateforme-dematerialisation-partenaire-pdp',
-  'logiciel-facturation-medecin-liberal-2026',
-  'facture-tva-intracommunautaire-autoliquidation',
-  'facture-pro-forma',
-  'devis-gratuit-auto-entrepreneur',
-  'logiciel-comptabilite-micro-entreprise',
-]
+// Tous les articles de lib/blog-posts.ts (liste dérivée : plus de synchronisation à la main, 4 articles manquaient au 15/12/2026)
+const blogPosts = BLOG_POSTS.map((p) => ({ slug: p.slug, date: p.date }))
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date().toISOString()
@@ -156,9 +103,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   // Blog posts
-  const blogPages: MetadataRoute.Sitemap = blogSlugs.map((slug) => ({
+  const blogPages: MetadataRoute.Sitemap = blogPosts.map(({ slug, date }) => ({
     url: `${SITE_URL}/blog/${slug}`,
-    lastModified: now,
+    lastModified: new Date(date).toISOString(),
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }))

@@ -346,8 +346,8 @@ export default function PillarGuidePage() {
             </p>
             <ul>
               <li><strong>Prestations de services (consultants, developpeurs, graphistes...) :</strong> 36 900 euros de CA annuel</li>
-              <li><strong>Ventes de marchandises :</strong> 91 900 euros de CA annuel</li>
-              <li><strong>Avocats, auteurs, artistes :</strong> seuil specifique de 47 700 euros</li>
+              <li><strong>Ventes de marchandises :</strong> 85 000 euros de CA annuel</li>
+              <li><strong>Avocats, auteurs, artistes :</strong> seuil specifique de 50 000 euros</li>
             </ul>
             <p>
               Si vous depassez le seuil en cours d'annee, vous devenez assujetti a la TVA a partir du 1er jour du mois suivant le depassement.

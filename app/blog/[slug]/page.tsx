@@ -16,16 +16,19 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getBlogPost(params.slug)
   if (!post) return {}
+  // metaTitle (60 caractères au plus) et metaDescription (160 au plus) prennent le pas sur le titre et le résumé quand ils respectent ces limites
+  const metaTitle = post.metaTitle && post.metaTitle.length <= 60 ? post.metaTitle : post.title
+  const metaDescription = post.metaDescription && post.metaDescription.length <= 160 ? post.metaDescription : post.excerpt
   const ogImage = post.image
     ? `https://facturationpro.com${post.image}`
     : 'https://facturationpro.com/og-default.svg'
   return {
-    title: post.title,
-    description: post.excerpt,
+    title: metaTitle,
+    description: metaDescription,
     alternates: { canonical: `https://facturationpro.com/blog/${post.slug}` },
     openGraph: {
-      title: post.title,
-      description: post.excerpt,
+      title: metaTitle,
+      description: metaDescription,
       type: 'article',
       publishedTime: post.date,
       images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }],
@@ -214,7 +217,7 @@ function extractFaqFromHtml(html: string): Array<{ question: string; answer: str
   while ((sectionMatch = faqSectionRegex.exec(html)) !== null) {
     const sectionContent = sectionMatch[1]
     // Extraire les paires question/reponse: <p><strong>question</strong><br/>reponse</p>
-    const qaRegex = /<p[^>]*>\s*<strong[^>]*>([\s\S]*?)<\/strong>\s*(?:<br\s*\/?>|<br>)\s*([\s\S]*?)\s*<\/p>/gi
+    const qaRegex = /<p[^>]*>\s*<strong[^>]*>([\s\S]*?)<\/strong>\s*(?:<br\s*\/?>)?\s*([\s\S]*?)\s*<\/p>/gi
     let qaMatch
     while ((qaMatch = qaRegex.exec(sectionContent)) !== null) {
       const question = qaMatch[1].replace(/<[^>]+>/g, '').trim()

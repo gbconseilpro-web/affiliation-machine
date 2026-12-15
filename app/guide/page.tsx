@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     question: "La reforme s'applique-t-elle aux micro-entrepreneurs en franchise de TVA ?",
-    answer: "Non. Les micro-entrepreneurs sous le seuil de franchise de TVA (36 800 euros pour les prestations de services, 91 900 euros pour les ventes en 2026) ne sont pas concernes par l'obligation d'emission. En revanche, si votre chiffre d'affaires depasse ces seuils et que vous devenez assujetti a la TVA, l'obligation s'applique.",
+    answer: "Non. Les micro-entrepreneurs sous le seuil de franchise de TVA (37 500 euros pour les prestations de services, 85 000 euros pour les ventes en 2026) ne sont pas concernes par l'obligation d'emission. En revanche, si votre chiffre d'affaires depasse ces seuils et que vous devenez assujetti a la TVA, l'obligation s'applique.",
   },
   {
     question: "La reforme s'applique-t-elle aux factures avec des clients etrangers ?",
@@ -435,7 +435,7 @@ export default function GuidePage() {
               <div className="card p-5 border-l-4 border-orange-400">
                 <h3 className="font-bold mb-2">Micro-entrepreneur en franchise de TVA</h3>
                 <p className="text-gray-600 text-sm">
-                  Vous etes sous les seuils (36 800 euros pour les services, 91 900 euros pour les ventes en 2026) et vos factures portent la mention "TVA non applicable - art. 293 B du CGI".
+                  Vous etes sous les seuils (37 500 euros pour les services, 85 000 euros pour les ventes en 2026) et vos factures portent la mention "TVA non applicable - art. 293 B du CGI".
                   Vous n&apos;etes <strong>pas concerne par l&apos;obligation d&apos;emission</strong>. En revanche, vous devrez etre capable de recevoir des factures electroniques de vos fournisseurs assujettis.
                 </p>
               </div>
