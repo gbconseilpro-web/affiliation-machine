@@ -626,6 +626,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <h2>La solution la plus simple</h2>
 <p>Un bon logiciel de facturation intègre toutes ces mentions automatiquement. Avec <a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog">Freebe</a> ou <a href="https://www.indy.fr/?ae=2183">Indy</a>, vous n'avez pas à vous en préoccuper : chaque facture générée est légalement conforme.</p>
+<p>Un <a href="/outils/modele-facture">modèle de facture gratuit</a> reprend ces mentions, calcule les totaux et s'imprime en PDF.</p>
     `.trim(),
   },
   {
@@ -3315,6 +3316,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <p><strong>TJM ou forfait : que choisir ?</strong> Le TJM est plus simple quand le perimetre est flou. Le forfait est plus avantageux quand vous etes tres efficace et pouvez livrer en moins de temps que prevu. Hybride possible : forfait avec TJM pour les depassements.</p>
 <p><strong>Dois-je facturer la TVA sur mon TJM ?</strong> Si vous etes en regime reel (SASU, EURL ou AE au-dela des seuils), oui. Votre TJM s'entend HT, et vous ajoutez 20% de TVA. Un TJM de 800 EUR HT = 960 EUR TTC. Voir notre guide <a href="/blog/tva-auto-entrepreneur-guide">TVA auto-entrepreneur</a>.</p>
 <p><strong>Mon TJM peut-il evoluer a la hausse en cours de mission ?</strong> Oui, a condition que cela soit prevu au contrat (clause de revalorisation annuelle) ou que vous negociiez un avenant. Ne renoncez pas a augmenter par peur de perdre le client : un bon client respecte la valeur de votre travail.</p>
+<p>Pour calculer ton propre minimum de rentabilité, utilise le <a href="/outils/calculateur-tjm">calculateur de TJM</a> : il part du revenu net voulu, des cotisations, des charges et des jours réellement facturables.</p>
     `.trim(),
     date: '2026-11-13',
     category: 'Guides',
@@ -6717,6 +6719,7 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <p><strong>Faut-il archiver une facture pro forma pendant 10 ans ?</strong> L'obligation d'archivage sur 10 ans concerne les factures fiscales au sens de l'article 289 du CGI. La pro forma n'y est pas soumise légalement, mais conservez-la si elle a servi à formaliser un accord commercial.</p>
 <p><strong>Un auto-entrepreneur peut-il émettre une facture pro forma ?</strong> Oui, sans contrainte particulière. Ajoutez la mention "PRO FORMA" en haut du document, précisez la date de validité et incluez votre numéro de SIRET, qui est obligatoire sur tout document commercial.</p>
 <p><strong>Une facture pro forma engage-t-elle le prestataire sur le prix ?</strong> Elle n'est pas juridiquement contraignante en tant que telle. Mais si le client l'a signée ou confirmée par email, un tribunal peut la qualifier d'offre commerciale acceptée et en tirer des conséquences sur le prix convenu.</p>
+<p>Pour une facture classique, le <a href="/outils/modele-facture">générateur de modèle de facture</a> ajoute les mentions de base et la mention de franchise de TVA.</p>
     `.trim(),
   },
   {
