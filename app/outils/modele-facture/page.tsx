@@ -7,7 +7,7 @@ export const dynamic = 'force-static'
 
 export const metadata: Metadata = buildMetadata({
   title: 'Modèle de facture gratuit à remplir et imprimer en PDF',
-  description: 'Modèle de facture gratuit pour freelance et auto-entrepreneur : mentions obligatoires, franchise en base de TVA, calcul des totaux, export PDF. Sans inscription.',
+  description: 'Modèle de facture gratuit pour freelance et auto-entrepreneur : mentions obligatoires, franchise en base de TVA, totaux calculés, export PDF, sans inscription.',
   path: '/outils/modele-facture',
   publishedAt: '2026-12-15',
   updatedAt: '2026-12-15',

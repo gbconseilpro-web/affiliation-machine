@@ -390,7 +390,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <h2>Comparatif des meilleurs logiciels en 2026</h2>
 
-<h3>Indy — Le meilleur rapport qualité/prix</h3>
+<h3>Indy : le meilleur rapport qualité/prix</h3>
 <p>Indy s'est imposé comme la référence pour les auto-entrepreneurs et micro-entrepreneurs. Son atout principal : une synchronisation bancaire automatique qui catégorise vos dépenses et recettes, et génère automatiquement vos récapitulatifs de déclaration.</p>
 <ul>
 <li><strong>Prix</strong> : à partir de 7€/mois (formule Solo)</li>
@@ -398,7 +398,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <li><strong>Idéal pour</strong> : les auto-entrepreneurs qui veulent gagner du temps sans se ruiner</li>
 </ul>
 
-<h3>Tiime — Pour les créatifs et artisans</h3>
+<h3>Tiime : pour les créatifs et artisans</h3>
 <p>Tiime propose une expérience mobile-first très réussie, idéale pour les indépendants qui travaillent souvent sur le terrain. L'application permet de créer et envoyer des factures en quelques secondes depuis son smartphone, et de photographier ses justificatifs directement.</p>
 <ul>
 <li><strong>Prix</strong> : gratuit en version de base, plans payants à partir de 11€/mois</li>
@@ -406,7 +406,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <li><strong>Idéal pour</strong> : les artisans, photographes, graphistes et prestataires de services en déplacement</li>
 </ul>
 
-<h3>Freebe — La solution tout-en-un pour freelances</h3>
+<h3>Freebe : la solution tout-en-un pour freelances</h3>
 <p>Freebe va un peu plus loin que la simple facturation : il intègre également le suivi de projet, la signature électronique de devis et contrats, et un tableau de bord complet de votre activité. C'est la solution idéale si vous jongler avec plusieurs projets simultanément.</p>
 <ul>
 <li><strong>Prix</strong> : à partir de 9,99€/mois</li>
@@ -414,7 +414,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <li><strong>Idéal pour</strong> : les freelances avec plusieurs clients simultanés qui veulent un outil tout-en-un</li>
 </ul>
 
-<h3>Shine — La néobanque avec outils de gestion intégrés</h3>
+<h3>Shine : la néobanque avec outils de gestion intégrés</h3>
 <p>Shine combine un compte bancaire professionnel et des outils de facturation dans une seule application. Si vous cherchez à simplifier au maximum votre setup (un seul abonnement, un seul outil), c'est une option très sérieuse.</p>
 <ul>
 <li><strong>Prix</strong> : à partir de 7,90€/mois (compte bancaire inclus)</li>
