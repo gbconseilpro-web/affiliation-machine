@@ -6949,7 +6949,7 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
     keywords: ['mention obligatoire facture auto entrepreneur', 'facture auto-entrepreneur', 'mentions facture micro-entrepreneur', 'TVA non applicable 293 B'],
     image: '/blog/mentions-obligatoires-facture-auto-entrepreneur.svg',
     metaTitle: "Mentions obligatoires facture auto-entrepreneur 2026",
-    metaDescription: "Mentions obligatoires d'une facture d'auto-entrepreneur : EI, SIREN, TVA non applicable art. 293 B, pénalités de retard, indemnité de 40 € et sanction en cas d'oubli.",
+    metaDescription: "Mentions obligatoires d'une facture d'auto-entrepreneur : EI, SIREN, TVA non applicable art. 293 B, pénalités de retard, indemnité de 40 €, sanction.",
     content: `
 <h2>Les mentions d'une facture d'auto-entrepreneur</h2>
 <p>Une facture de micro-entrepreneur reprend les <a href="/blog/mentions-obligatoires-facture-france">mentions obligatoires de toute facture</a>, avec quelques particularités liées au statut d'entrepreneur individuel et à la franchise en base de TVA.</p>
