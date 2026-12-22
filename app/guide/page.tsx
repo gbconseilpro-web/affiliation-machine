@@ -272,7 +272,7 @@ export default function GuidePage() {
           </div>
 
           <div id="pdp-ppf">
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">4. PDP vs PPF : quelle plateforme choisir ?</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">4. PDP (plateforme agreee) vs PPF : quelle plateforme choisir ?</h2>
             <p className="text-gray-700 leading-relaxed mb-4">
               Pour transmettre et recevoir des factures electroniques, vous devez obligatoirement passer par l&apos;une de ces deux options.
               Il n&apos;est pas possible d&apos;envoyer directement une facture electronique par email, meme en Factur-X.
@@ -303,8 +303,10 @@ export default function GuidePage() {
               </div>
             </div>
             <p className="text-gray-700 leading-relaxed text-sm">
-              La liste officielle des PDP certifiees est disponible sur le site de la DGFiP. En pratique, si vous utilisez deja un logiciel de facturation SaaS (Pennylane, Tiime, Freebe, Indy, Axonaut),
-              verifiez simplement s&apos;il est PDP certifie ou s&apos;il est connecte a une PDP. La plupart des editeurs majeurs ont obtenu ou sont en cours d&apos;obtention de leur certification.
+              Depuis 2026, la DGFiP parle de &laquo; plateforme agreee &raquo; (PA, anciennement PDP) et d&apos;immatriculation, et non de certification. La premiere liste, publiee le 16 janvier 2026, comptait 101 plateformes immatriculees, et elle s&apos;enrichit a mesure que de nouveaux dossiers sont valides.
+              Consultez la{' '}
+              <a href="https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline">liste officielle des plateformes agreees sur impots.gouv.fr</a>{' '}
+              avant de choisir. Si vous utilisez deja un logiciel de facturation SaaS (Pennylane, Tiime, Freebe, Indy, Axonaut), verifiez qu&apos;il est lui-meme une plateforme agreee ou connecte a l&apos;une d&apos;elles : une plateforme non immatriculee ne peut pas transmettre vos factures aux plateformes de vos clients.
             </p>
           </div>
 
