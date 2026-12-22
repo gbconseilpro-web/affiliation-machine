@@ -6889,6 +6889,56 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <p><em>Sources : <a href="https://www.justice.fr/fiche/mentions-obligatoires-facture" rel="noopener" target="_blank">justice.fr, mentions obligatoires d'une facture</a> (06/11/2025) ; <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F31412" rel="noopener" target="_blank">service-public.fr, dates d'exigibilité de la TVA</a> (vérifiée le 25/09/2026) ; <a href="https://www.service-public.gouv.fr/entreprendre/vosdroits/F21746" rel="noopener" target="_blank">service-public.fr, franchise en base de TVA</a> (vérifiée le 01/01/2026) ; <a href="https://www.portail-autoentrepreneur.fr/academie/gestion-auto-entreprise/facturation/facture-acompte" rel="noopener" target="_blank">Portail Auto-Entrepreneur, facture d'acompte</a> (23/04/2026) ; <a href="https://bpifrance-creation.fr/entrepreneur/actualites/entrepreneurs-petite-mise-a-jour-a-prevoir-vos-factures" rel="noopener" target="_blank">Bpifrance Création, mention TVA sur les factures</a> (26/08/2026) ; <a href="https://www.pennylane.com/fr/fiches-pratiques/facturation/factureacompte" rel="noopener" target="_blank">Pennylane, facture d'acompte</a> (09/10/2025) ; <a href="https://www.indy.fr/guide/facturation/suivi-facturation/facturation-acompte/" rel="noopener" target="_blank">Indy, facturation d'acompte</a> (page consultée le 15/12/2026). Pages lues les 14 et 15/12/2026. Règles susceptibles d'évoluer : vérifiez auprès de votre service des impôts.</em></p>
 `.trim(),
   },
+  {
+    slug: 'facture-d-avoir-mentions-tva',
+    title: "Facture d'avoir : mentions obligatoires, TVA et exemple",
+    excerpt: "Quand émettre une facture d'avoir, quelles mentions y inscrire, comment traiter la TVA (y compris en franchise auto-entrepreneur) et combien de temps la conserver.",
+    date: '2026-12-22',
+    readTime: 5,
+    category: 'Guides',
+    keywords: ["facture d'avoir", 'avoir sur facture', 'note de crédit', "mentions facture d'avoir", "avoir auto-entrepreneur"],
+    image: '/blog/facture-d-avoir-mentions-tva.svg',
+    metaTitle: "Facture d'avoir : mentions, TVA et modèle 2026",
+    metaDescription: "Facture d'avoir : quand l'émettre, mentions obligatoires, TVA, avoir total ou partiel et conservation de 10 ans. Guide pour freelances et auto-entrepreneurs.",
+    content: `
+<h2>Facture d'avoir : définition</h2>
+<p>Une facture d'avoir (ou note de crédit) est un document comptable qui annule ou corrige, en totalité ou en partie, une facture déjà émise. Une facture émise ne se modifie pas : l'avoir est une nouvelle pièce, rattachée à la facture d'origine, qui permet de la rectifier de façon régulière.</p>
+<h2>Quand émettre un avoir</h2>
+<ul>
+<li><strong>Erreur sur la facture initiale</strong> : prix, quantité, taux de TVA ou identité du client erronés.</li>
+<li><strong>Retour de marchandises ou prestation non fournie</strong> : le client est remboursé ou son compte est crédité.</li>
+<li><strong>Geste commercial</strong> : remise accordée après l'émission de la facture.</li>
+<li><strong>Annulation de la vente ou résiliation du contrat</strong> : l'avoir est alors total.</li>
+</ul>
+<p>Aucun délai légal n'est fixé pour établir un avoir, mais il est conseillé de l'émettre rapidement pour garder des écritures cohérentes.</p>
+<h2>Mentions à faire figurer sur un avoir</h2>
+<p>L'avoir est assimilé à une facture : il reprend les <a href="/blog/mentions-obligatoires-facture-france">mentions obligatoires d'une facture</a> et suit la même numérotation chronologique et continue. Ajoutez en plus :</p>
+<ul>
+<li>le mot « avoir » de façon visible ;</li>
+<li>le numéro et la date de la facture d'origine ;</li>
+<li>le motif de l'avoir ;</li>
+<li>les montants au négatif (ou la mention « à déduire » à la place de « à payer »).</li>
+</ul>
+<h2>Avoir total ou partiel</h2>
+<ul>
+<li><strong>Avoir total</strong> : même montant que la facture, qui est entièrement annulée. Si la vente a bien lieu, une nouvelle facture correcte est émise.</li>
+<li><strong>Avoir partiel</strong> : seule la différence est créditée (une remise de 200 € sur une facture de 1 200 €, par exemple).</li>
+</ul>
+<h2>TVA et auto-entrepreneur</h2>
+<p>L'avoir reprend le régime de TVA de la facture d'origine. Si votre facture comporte de la TVA, l'avoir la régularise au même taux. Si vous êtes en franchise en base de TVA, votre facture d'origine porte la mention « TVA non applicable, art. 293 B du CGI » et l'avoir ne comporte pas de TVA non plus. Pour les seuils et le fonctionnement, voir le <a href="/blog/tva-auto-entrepreneur-guide">guide de la TVA pour auto-entrepreneur</a>.</p>
+<h2>Conservation</h2>
+<p>L'avoir est une pièce comptable : conservez-le au moins 10 ans, comme les factures. Il doit aussi être enregistré en comptabilité comme tout autre document.</p>
+<h2>Avoir et facturation électronique</h2>
+<p>À partir du 1er septembre 2026, les entreprises assujetties à la TVA reçoivent leurs factures électroniques via une plateforme agréée. L'avoir suit le même circuit que la facture : un logiciel qui génère l'avoir en lien avec la facture d'origine évite les erreurs de rattachement. Pour choisir, voir le <a href="/comparatif">comparatif des logiciels de facturation</a> et notre guide des <a href="/blog/erreurs-facturation-freelance">erreurs de facturation à éviter</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Peut-on modifier une facture déjà envoyée ?</h3>
+<p>Non. Une facture émise se corrige par un avoir, éventuellement suivi d'une nouvelle facture.</p>
+<h3>Un avoir est-il obligatoire pour rembourser un client ?</h3>
+<p>Oui, dès lors que la facture d'origine a été émise : l'avoir prouve la modification ou l'annulation de la vente.</p>
+<h3>Quelle différence entre un avoir et un devis ?</h3>
+<p>Le devis précède la prestation, l'avoir la corrige après facturation. Voir la <a href="/blog/devis-vs-facture-difference">différence entre devis et facture</a>.</p>
+`.trim(),
+  },
 ]
 
 export function getBlogPost(slug: string): BlogPost | undefined {
