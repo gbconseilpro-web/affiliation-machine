@@ -6939,6 +6939,65 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <p>Le devis précède la prestation, l'avoir la corrige après facturation. Voir la <a href="/blog/devis-vs-facture-difference">différence entre devis et facture</a>.</p>
 `.trim(),
   },
+  {
+    slug: 'mentions-obligatoires-facture-auto-entrepreneur',
+    title: "Mentions obligatoires sur une facture d'auto-entrepreneur en 2026",
+    excerpt: "EI, SIREN, TVA non applicable art. 293 B, pénalités de retard et indemnité de 40 € : la liste des mentions d'une facture de micro-entrepreneur, avec la sanction en cas d'oubli.",
+    date: '2026-12-22',
+    readTime: 5,
+    category: 'Guides',
+    keywords: ['mention obligatoire facture auto entrepreneur', 'facture auto-entrepreneur', 'mentions facture micro-entrepreneur', 'TVA non applicable 293 B'],
+    image: '/blog/mentions-obligatoires-facture-auto-entrepreneur.svg',
+    metaTitle: "Mentions obligatoires facture auto-entrepreneur 2026",
+    metaDescription: "Mentions obligatoires d'une facture d'auto-entrepreneur : EI, SIREN, TVA non applicable art. 293 B, pénalités de retard, indemnité de 40 € et amende de 15 € par facture.",
+    content: `
+<h2>Les mentions d'une facture d'auto-entrepreneur</h2>
+<p>Une facture de micro-entrepreneur reprend les <a href="/blog/mentions-obligatoires-facture-france">mentions obligatoires de toute facture</a>, avec quelques particularités liées au statut d'entrepreneur individuel et à la franchise en base de TVA.</p>
+<h2>Vos informations</h2>
+<ul>
+<li>Votre nom et prénom, précédés ou suivis de la mention « Entrepreneur individuel » ou « EI ».</li>
+<li>Votre adresse.</li>
+<li>Votre numéro SIREN.</li>
+</ul>
+<h2>Les informations de la facture et du client</h2>
+<ul>
+<li>Un numéro de facture unique, selon une séquence chronologique et continue.</li>
+<li>La date d'émission de la facture.</li>
+<li>Le nom ou la dénomination sociale du client et son adresse de facturation.</li>
+<li>La désignation des prestations ou produits, la quantité et le prix unitaire hors taxes, ainsi que les remises éventuelles.</li>
+</ul>
+<h2>La TVA</h2>
+<p>En franchise en base de TVA, la mention « TVA non applicable, art. 293 B du CGI » est obligatoire sur chaque facture. Les seuils et le passage à la TVA sont détaillés dans le <a href="/blog/tva-auto-entrepreneur-guide">guide de la TVA pour auto-entrepreneur</a>.</p>
+<h2>Les conditions de paiement</h2>
+<ul>
+<li>La date à laquelle le règlement doit intervenir.</li>
+<li>Les conditions d'escompte en cas de paiement anticipé, ou « Escompte pour paiement anticipé : néant » si vous n'en pratiquez pas.</li>
+<li>Le taux des pénalités de retard. À défaut de taux précisé, le taux légal s'applique.</li>
+<li>Pour un client professionnel, l'indemnité forfaitaire de 40 € pour frais de recouvrement. Elle ne peut pas être réclamée à un particulier.</li>
+</ul>
+<p>Pour les délais, voir le guide sur le <a href="/blog/delai-paiement-facture-freelance">délai de paiement d'une facture</a>.</p>
+<h2>Tableau récapitulatif</h2>
+<table>
+<thead><tr><th>Mention</th><th>Client particulier</th><th>Client professionnel</th></tr></thead>
+<tbody>
+<tr><td>Nom + « EI », adresse, SIREN</td><td>Oui</td><td>Oui</td></tr>
+<tr><td>Numéro unique et date</td><td>Oui</td><td>Oui</td></tr>
+<tr><td>« TVA non applicable, art. 293 B du CGI » (franchise en base)</td><td>Oui</td><td>Oui</td></tr>
+<tr><td>Date de règlement, escompte, taux des pénalités</td><td>Oui</td><td>Oui</td></tr>
+<tr><td>Indemnité forfaitaire de 40 €</td><td>Non</td><td>Oui</td></tr>
+</tbody>
+</table>
+<h2>Sanction en cas d'oubli</h2>
+<p>L'omission ou l'inexactitude d'une mention est sanctionnée par une amende de 15 € par facture, limitée à 25 % du montant de la facture. Une facture erronée se corrige par une <a href="/blog/facture-d-avoir-mentions-tva">facture d'avoir</a>.</p>
+<h2>Facturation électronique</h2>
+<p>Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir des factures électroniques. Les micro-entreprises doivent les émettre à partir du 1er septembre 2027, via une plateforme agréée : voir <a href="/blog/facturation-electronique-auto-entrepreneur-2027">la facturation électronique pour auto-entrepreneur</a>. Un logiciel de facturation conforme ajoute les mentions automatiquement : consultez le <a href="/comparatif">comparatif des logiciels</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Le numéro SIRET est-il obligatoire sur la facture ?</h3>
+<p>Le numéro SIREN est exigé. Indiquer le SIRET est courant et recommandé.</p>
+<h3>Faut-il indiquer les pénalités de retard même si je ne les applique pas ?</h3>
+<p>Oui : le taux des pénalités de retard et l'indemnité de 40 € pour un client professionnel doivent figurer sur la facture.</p>
+`.trim(),
+  },
 ]
 
 export function getBlogPost(slug: string): BlogPost | undefined {
