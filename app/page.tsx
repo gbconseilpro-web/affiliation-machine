@@ -257,6 +257,12 @@ export default function HomePage() {
           <a href="/guide" className="btn-primary text-lg px-8 py-4">
             Lire le guide complet →
           </a>
+          <p className="text-sm text-gray-600 mt-5">
+            Freelance ? Consultez aussi le{' '}
+            <a href="/guide/facturation-freelance-france-guide-complet" className="text-primary-600 font-semibold hover:underline">
+              guide complet de la facturation freelance en France
+            </a>.
+          </p>
         </div>
       </section>
     </>

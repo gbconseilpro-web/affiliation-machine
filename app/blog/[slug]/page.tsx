@@ -406,6 +406,23 @@ export default function BlogPostPage({ params }: Props) {
           </div>
         </div>
 
+        {/* Liens internes vers les guides */}
+        <div className="mt-10 p-5 bg-gray-50 rounded-xl">
+          <h3 className="font-semibold mb-3 text-gray-900">À lire aussi</h3>
+          <ul className="space-y-2 text-sm">
+            <li>
+              <a href="/guide/facturation-freelance-france-guide-complet" className="text-indigo-600 hover:underline">
+                Facturation freelance en France : le guide complet 2026
+              </a>
+            </li>
+            <li>
+              <a href="/guide" className="text-indigo-600 hover:underline">
+                Facturation électronique obligatoire 2026-2028 : le guide
+              </a>
+            </li>
+          </ul>
+        </div>
+
         {/* Back to blog */}
         <div className="mt-8">
           <a href="/blog" className="text-sm text-gray-500 hover:text-indigo-600 transition-colors">

@@ -540,6 +540,16 @@ export default function GuidePage() {
           </div>
         </section>
 
+        <div className="mt-12 p-6 bg-primary-50 border border-primary-200 rounded-xl">
+          <h2 className="text-xl font-bold text-gray-900 mb-2">Pour aller plus loin</h2>
+          <p className="text-gray-700 text-sm mb-3">
+            Mentions obligatoires, TVA, statut, choix du logiciel : le guide complet de la facturation freelance en France couvre tout le cycle, de la première facture aux obligations 2026.
+          </p>
+          <a href="/guide/facturation-freelance-france-guide-complet" className="text-primary-600 font-semibold hover:underline">
+            Lire le guide complet de la facturation freelance en France →
+          </a>
+        </div>
+
         <div className="mt-12 p-5 bg-gray-50 rounded-xl text-sm">
           <h3 className="font-semibold mb-3">Sources officielles</h3>
           <ul className="space-y-1 text-gray-600">
