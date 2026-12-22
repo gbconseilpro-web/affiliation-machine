@@ -5,7 +5,7 @@ import { buildAffiliateLink } from '@/lib/affiliate'
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://facturationpro.com'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Facturation électronique obligatoire 2026 : Êtes-vous prêt ?',
+  title: 'Facturation pro 2026 : logiciels conformes et obligations',
   description: 'La facturation électronique est obligatoire dès 2026. Comparez les meilleurs logiciels conformes et préparez-vous avec notre guide et checklist.',
   path: '/',
   type: 'website',
@@ -226,6 +226,22 @@ export default function HomePage() {
         <p className="text-center text-xs text-gray-400 mt-6">
           Ce site contient des liens affiliés. Nous percevons une commission sans frais supplémentaires pour vous.
         </p>
+      </section>
+
+      {/* Facturation pro */}
+      <section className="py-16">
+        <div className="max-w-3xl mx-auto px-4">
+          <h2 className="text-2xl font-bold mb-4">Facturation pro : ce qu&apos;un logiciel doit couvrir en 2026</h2>
+          <p className="text-gray-700 mb-4">
+            La facturation pro désigne l&apos;émission de factures conformes par une entreprise ou un indépendant. Depuis la réforme, trois fonctions sont à vérifier dans un logiciel de facturation : la réception des factures électroniques à partir du 1er septembre 2026, l&apos;émission au format Factur-X, UBL ou CII selon la taille de l&apos;entreprise, et le transfert des données de transaction à l&apos;administration via une plateforme agréée.
+          </p>
+          <ul className="list-disc pl-6 text-gray-700 space-y-2 mb-4">
+            <li>Mentions obligatoires : <a href="/blog/mentions-obligatoires-facture-france" className="text-primary-600 hover:underline">liste complète des mentions d&apos;une facture</a>.</li>
+            <li>Créer une facture conforme : <a href="/blog/creer-facture-conforme-france" className="text-primary-600 hover:underline">les étapes pour une facture valable en France</a>.</li>
+            <li>Indépendants et freelances : <a href="/guide/facturation-freelance-france-guide-complet" className="text-primary-600 hover:underline">guide de facturation freelance</a>.</li>
+            <li>Choisir un outil : <a href="/comparatif" className="text-primary-600 hover:underline">comparatif des logiciels de facturation</a>.</li>
+          </ul>
+        </div>
       </section>
 
       {/* FAQ */}
