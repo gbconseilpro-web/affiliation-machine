@@ -408,7 +408,7 @@ export default function BlogPostPage({ params }: Props) {
 
         {/* Liens internes vers les guides */}
         <div className="mt-10 p-5 bg-gray-50 rounded-xl">
-          <h3 className="font-semibold mb-3 text-gray-900">À lire aussi</h3>
+          <h3 className="font-semibold mb-3 text-gray-900">Nos guides</h3>
           <ul className="space-y-2 text-sm">
             <li>
               <a href="/guide/facturation-freelance-france-guide-complet" className="text-indigo-600 hover:underline">
