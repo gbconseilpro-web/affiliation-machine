@@ -252,7 +252,7 @@ export default function AvisFinom() {
                 </thead>
                 <tbody>
                   {[
-                    ['Prix mensuel', '14–49€', '7,90€', '9,90€', '29€'],
+                    ['Prix mensuel', '14 à 49€', '7,90€', '9,90€', '29€'],
                     ['Cashback', '✅ jusqu\'à 3%', '❌', '❌', '❌'],
                     ['IBAN français', '❌ (BE)', '✅', '❌', '❌'],
                     ['Facturation', '✅', '✅', '✅', '✅'],

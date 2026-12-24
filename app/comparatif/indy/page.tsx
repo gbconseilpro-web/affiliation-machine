@@ -255,7 +255,7 @@ export default function AvisIndy() {
                 </thead>
                 <tbody>
                   {[
-                    ['Prix mensuel', '0–25€', '9,90€', '29€', 'Gratuit'],
+                    ['Prix mensuel', '0 à 25€', '9,90€', '29€', 'Gratuit'],
                     ['Comptabilité IA', '✅', '❌', '✅', '❌'],
                     ['Déclarations fiscales', '✅', '❌', '✅', '❌'],
                     ['Bilan automatique', '✅', '❌', '✅', '❌'],

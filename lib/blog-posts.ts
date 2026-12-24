@@ -374,7 +374,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p>Tous les logiciels de gestion ne se valent pas, et certains sont clairement surdimensionnés pour le régime micro-entrepreneur. Voici les critères à prioriser :</p>
 
 <h3>1. La facturation légale simplifiée</h3>
-<p>L'outil doit générer automatiquement des factures conformes à la législation française : numérotation chronologique, mentions obligatoires, et pour les auto-entrepreneurs non soumis à la TVA, la mention "TVA non applicable – article 293 B du CGI".</p>
+<p>L'outil doit générer automatiquement des factures conformes à la législation française : numérotation chronologique, mentions obligatoires, et pour les auto-entrepreneurs non soumis à la TVA, la mention "TVA non applicable, article 293 B du CGI".</p>
 
 <h3>2. L'alerte de seuil de TVA</h3>
 <p>Dépasser le seuil de franchise en base de TVA peut avoir des conséquences importantes. Un bon logiciel vous prévient en temps réel lorsque vous approchez de la limite, pour éviter les mauvaises surprises en fin d'année.</p>
@@ -592,6 +592,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p><strong>Y a-t-il une application mobile Freebe ?</strong> Oui, disponible sur iOS et Android, notee 4,7/5. Vous pouvez creer des factures, tracker votre temps et consulter votre tableau de bord depuis votre smartphone.</p>
 
 <p>Testez Freebe gratuitement pendant 30 jours via notre <a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog">lien affilié</a>. Sans engagement, sans carte bancaire.</p>
+<p>Pour comparer Freebe à Tiime, voir le <a href="/comparatif/freebe-vs-tiime">comparatif Freebe contre Tiime</a>.</p>
     `.trim(),
   },
   {
@@ -997,6 +998,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <li><a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier">Pennylane : essai gratuit</a></li>
 <li><a href="https://c3po.link/QsBurabSNE">Tiime : version gratuite</a></li>
 </ul>
+<p>Les tarifs de huit logiciels, relevés le 12 novembre 2026 : <a href="/barometre-prix">baromètre des prix des logiciels de facturation</a>.</p>
     `.trim(),
   },
   {
@@ -1754,6 +1756,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p><strong>Quelle est la difference entre Tiime AE et Tiime Account ?</strong> Tiime AE est destine exclusivement aux auto-entrepreneurs (regime micro). Tiime Account couvre les freelances en societe (SASU, EURL, SARL) avec TVA, bilan simplifie et plusieurs utilisateurs. Si vous passez en societe, vous devrez migrer vers Tiime Account ou changer d\'outil.</p>
 
 <p>Essayez Tiime gratuitement via notre <a href="https://c3po.link/QsBurabSNE">lien affilie</a>, ou comparez-le dans notre <a href="/comparatif/tiime-vs-pennylane">comparatif Tiime vs Pennylane</a>.</p>
+<p>Tiime face à Freebe : voir le <a href="/comparatif/freebe-vs-tiime">comparatif Freebe contre Tiime</a> et la <a href="/comparatif/tiime">fiche comparatif Tiime</a>.</p>
     `.trim(),
   },
   {
@@ -1908,6 +1911,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p><strong>Quelle est la difference entre Shine et Qonto ?</strong> Qonto et Shine sont deux neobanques pro qui se ressemblent. Shine est plus oriente auto-entrepreneurs (mise de cote, simplicite), tandis que Qonto vise plutot les PME avec plusieurs employes (gestion de depenses equipe, virements de masse). Pour un freelance seul, Shine est generalement plus adapte et moins cher.</p>
 
 <p>Ouvrez votre compte Shine via notre <a href="https://c3po.link/nQR5AyKCjc">lien partenaire</a>, ou comparez-le dans notre <a href="/comparatif">comparatif complet</a>.</p>
+<p>Shine face à Indy : voir la <a href="/comparatif/shine">fiche comparatif Shine</a> et le <a href="/comparatif/shine-vs-indy">comparatif Shine contre Indy</a>.</p>
     `.trim(),
   },
   {
@@ -2415,6 +2419,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <p><strong>Sellsy propose-t-il un essai gratuit ?</strong> Oui, Sellsy propose un essai gratuit de 15 jours sans carte bancaire, avec acces a toutes les fonctionnalites du plan Business. C'est suffisant pour tester le CRM, la facturation et les automatisations dans votre contexte.</p>
 
 <p>Essayez <a href="https://go.sellsy.com/landing/indirect-sellsy-partner-program?kfl_ln=gb-conseil">Sellsy gratuitement pendant 15 jours</a>, ou consultez notre <a href="/comparatif">comparatif complet</a>.</p>
+<p>La <a href="/comparatif/sellsy">fiche comparatif Sellsy</a> reprend les tarifs et les limites du logiciel, à côté des autres offres du <a href="/barometre-prix">baromètre des prix</a>.</p>
     `.trim(),
   },
   {
@@ -2566,6 +2571,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <p><strong>Finom vs Qonto : lequel choisir ?</strong> Qonto est plus etabli (plus de 500 000 clients), avec un meilleur service client et des intégrations comptables plus larges, mais pas de cashback. Finom est plus recents mais son cashback le rend plus rentable pour les grosses depenses. Pour une equipe de 10+ personnes, Qonto est generalement preferable.</p>
 
 <p>Essayez <a href="https://o10o.xyz/dpl/6af5b939b3f45?url=https%3A%2F%2Ffinom.co%2Ffr-fr%2F" rel="nofollow sponsored noopener noreferrer" target="_blank">Finom gratuitement pendant 30 jours</a>, ou consultez notre <a href="/comparatif">comparatif complet</a>.</p>
+<p>Pour situer Finom face aux autres offres, consultez la <a href="/comparatif/finom">fiche comparatif Finom</a> et le <a href="/barometre-prix">baromètre des prix des logiciels de facturation</a>.</p>
     `.trim(),
   },
   {
@@ -2654,149 +2660,6 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <p><strong>Mon logiciel actuel est-il conforme a la facturation electronique 2026 ?</strong> Verifiez si votre logiciel figure sur la liste des PDP agreees par la DGFiP (disponible sur impots.gouv.fr). Si non, migrez avant septembre 2026.</p>
 <p><strong>Combien coute un logiciel de facturation pour une PME de 10 personnes ?</strong> Comptez entre 50 et 200 EUR/mois selon les fonctionnalites. Certaines solutions comme Pennylane ont des modeles au nombre d'utilisateurs, d'autres (EBP) ont des tarifs fixes. Le ROI se calcule rapidement sur le temps gagne en gestion comptable.</p>
     `.trim(),
-  },
-  {
-    slug: 'facturation-electronique-2026-guide',
-    title: 'Facturation Electronique 2026 : Guide Complet pour Freelances et PME',
-    excerpt: 'Obligation de facturation electronique en France : qui est concerne, quel logiciel choisir, comment migrer avant septembre 2026. Guide complet avec FAQ.',
-    content: `
-<h2>Facturation electronique 2026 : ce qui change pour votre entreprise</h2>
-<p>La facturation electronique devient obligatoire en France a partir de septembre 2026 pour toutes les entreprises assujetties a la TVA. Cette reforme majeure, portee par la DGFiP, transforme radicalement la relation entre les entreprises et l'administration fiscale. Elle concerne des millions de freelances, auto-entrepreneurs, PME et ETI.</p>
-<p>Dans ce guide complet, nous vous expliquons ce qui change, qui est concerne, comment choisir votre logiciel conforme et comment migrer sereinement avant la date limite.</p>
-
-<h2>Qu'est-ce que la facturation electronique ?</h2>
-<p>La facturation electronique (ou e-facturation) ne se limite pas a envoyer un PDF par email. Selon la definition reglementaire francaise, une facture electronique doit etre :</p>
-<ul>
-<li><strong>Emise dans un format structure</strong> : XML (UBL ou CII), ou format hybride Factur-X (PDF + XML)</li>
-<li><strong>Transmise via une Plateforme de Dematerialisation Partenaire (PDP)</strong> agreee par la DGFiP</li>
-<li><strong>Receptionnee et archivee electroniquement</strong> dans un format permettant le controle fiscal</li>
-</ul>
-<p>Un simple PDF envoye par email ne suffit plus. Il faut passer par le Portail Public de Facturation (PPF), anciennement Chorus Pro, ou une PDP privee agreee.</p>
-
-<h2>Qui est concerne par l'obligation de facturation electronique ?</h2>
-<p>La reforme concerne toutes les transactions entre entreprises assujetties a la TVA en France (transactions B2B). Voici le calendrier d'entree en vigueur :</p>
-
-<h3>Calendrier d'obligation par taille d'entreprise</h3>
-<p><strong>Septembre 2026 :</strong> Les grandes entreprises (plus de 5 000 salaries ou 1,5 milliard EUR de chiffre d'affaires) doivent emettre des factures electroniques. Toutes les entreprises doivent etre capables de <em>recevoir</em> des factures electroniques.</p>
-<p><strong>Septembre 2027 :</strong> Les entreprises de taille intermediaire (ETI : 250 a 5 000 salaries) doivent emettre des factures electroniques.</p>
-<p><strong>Septembre 2027 ou plus :</strong> Les PME, TPE et micro-entreprises (auto-entrepreneurs inclus) doivent emettre des factures electroniques.</p>
-
-<p><strong>Attention :</strong> Meme si vous n'avez pas encore l'obligation d'emettre, vous devez pouvoir <em>recevoir</em> des factures electroniques des septembre 2026 si vos fournisseurs sont des grandes entreprises !</p>
-
-<h3>Qui n'est pas concerne ?</h3>
-<p>Les transactions suivantes sont <strong>exclues</strong> du champ de la reforme :</p>
-<ul>
-<li>Ventes aux particuliers (B2C)</li>
-<li>Transactions avec des entreprises etrangeres (export)</li>
-<li>Entreprises totalement exonerees de TVA (certaines associations, professions de sante...)</li>
-<li>Auto-entrepreneurs en franchise en base de TVA : ils doivent recevoir mais pas necessairement emettre via PDP (a confirmer selon les decrets finaux)</li>
-</ul>
-
-<h2>Les formats de factures electroniques acceptes</h2>
-<p>La DGFiP a valide trois formats de factures electroniques :</p>
-
-<h3>1. Factur-X (format hybride recommande)</h3>
-<p>C'est le format qui facilite la transition car il combine :</p>
-<ul>
-<li>Un PDF lisible par l'humain (pour la visualisation)</li>
-<li>Un fichier XML embarque (pour le traitement automatique)</li>
-</ul>
-<p>La plupart des logiciels francais (Pennylane, Indy, Freebe...) ont opte pour ce format. C'est le choix ideal pour les freelances et TPE car il ressemble a une facture traditionnelle tout en etant conforme.</p>
-
-<h3>2. UBL (Universal Business Language)</h3>
-<p>Format XML pur, standard europeen, utilise notamment dans les transactions transfrontalieres. Adapte aux entreprises travaillant avec des partenaires europeens.</p>
-
-<h3>3. CII (Cross Industry Invoice)</h3>
-<p>Format XML pur base sur la norme UN/CEFACT. Moins courant en France, mais accepte par le PPF.</p>
-
-<h2>Le Portail Public de Facturation (PPF) et les PDP</h2>
-<p>La transmission des factures electroniques se fait obligatoirement via des plateformes agreees :</p>
-
-<h3>Le Portail Public de Facturation (PPF)</h3>
-<p>Le PPF est la plateforme gratuite de l'Etat, successeur de Chorus Pro. Il permet :</p>
-<ul>
-<li>L'emission et la reception de factures electroniques gratuitement</li>
-<li>La transmission des donnees a la DGFiP (e-reporting)</li>
-<li>L'archivage fiscal des factures</li>
-</ul>
-<p>Inconvenient : le PPF est une plateforme basique. Il n'offre pas les fonctionnalites avancees (relances automatiques, tableaux de bord, integration comptable) des logiciels du marche.</p>
-
-<h3>Les Plateformes de Dematerialisation Partenaires (PDP)</h3>
-<p>Les PDP sont des operateurs prives agrees par la DGFiP qui offrent des services a valeur ajoutee en plus de la conformite reglementaire. Parmi les PDP agreees ou en cours d'agrement :</p>
-<ul>
-<li><strong>Pennylane</strong> : logiciel de gestion avec PDP integree, ideal pour PME</li>
-<li><strong>Sellsy</strong> : CRM + facturation avec statut PDP, cible PME avec equipes commerciales</li>
-<li><strong>Indy</strong> : solution tout-en-un pour independants (en cours d'agrement PDP)</li>
-<li><strong>Chorus Pro / PPF</strong> : la plateforme publique gratuite</li>
-</ul>
-<p>Passer par une PDP privee est recommande si vous souhaitez conserver des fonctionnalites avancees (relances, statistiques, integration expert-comptable).</p>
-
-<h2>Quel logiciel choisir pour la facturation electronique 2026 ?</h2>
-<p>Le choix de votre logiciel depend de votre profil. Voici nos recommandations :</p>
-
-<h3>Pour les freelances et auto-entrepreneurs</h3>
-<p><strong><a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog">Freebe</a></strong> est la solution la plus adaptee aux micro-entrepreneurs. Simple, abordable (moins de 10 EUR/mois), il gere la facturation electronique en format Factur-X et est compatible avec le PPF. Sa force : une interface pensee pour les non-comptables.</p>
-<p><strong><a href="https://www.indy.fr/?ae=2183">Indy</a></strong> (ex-Georges) combine compte bancaire et facturation pour les independants. Il prepare activement sa conformite PDP pour 2026 et offre un suivi fiscal automatise tres apprecie des freelances.</p>
-<p><strong><a href="https://c3po.link/QsBurabSNE">Tiime</a></strong> est une autre excellente option pour les independants, avec un accent sur la collaboration avec l'expert-comptable.</p>
-
-<h3>Pour les PME (5 a 250 salaries)</h3>
-<p><strong><a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier">Pennylane</a></strong> est probablement le choix numero un pour les PME francaises qui veulent une solution tout-en-un : facturation electronique conforme PDP, integration expert-comptable native, tableaux de bord financiers en temps reel. Prix : de 74 EUR a 199 EUR/mois selon le plan.</p>
-<p><strong><a href="https://go.sellsy.com/landing/indirect-sellsy-partner-program?kfl_ln=gb-conseil">Sellsy</a></strong> convient parfaitement aux PME avec une equipe commerciale : son CRM natif integre a la facturation et son statut PDP en font une solution tres complete.</p>
-
-<h3>Pour les artisans et commercants</h3>
-<p>Les solutions comme EBP, Sage ou Cegid offrent des versions adaptees aux metiers artisanaux. Ces logiciels traditionnels ont generalement obtenu ou sont en cours d'obtention de leur agrement PDP. Verifiez la date de mise a disposition de la fonctionnalite avant de renouveler votre contrat.</p>
-
-<h2>Comment migrer vers la facturation electronique : les 5 etapes</h2>
-<p>La migration vers la facturation electronique se prepare. Voici notre plan en 5 etapes :</p>
-
-<h3>Etape 1 : Auditer vos pratiques actuelles (maintenant)</h3>
-<p>Recensez tous vos clients B2B francais. Identifiez ceux qui seront obliges d'emettre des factures electroniques des septembre 2026 (grandes entreprises). Ce sont vos fournisseurs prioritaires a surveiller.</p>
-
-<h3>Etape 2 : Choisir votre logiciel conforme (avant mars 2026)</h3>
-<p>Verifiez que votre logiciel actuel figure sur la liste des PDP agreees par la DGFiP. Sinon, migrez vers une solution conforme. La liste est disponible sur le site de la DGFiP (impots.gouv.fr, rubrique "facturation electronique").</p>
-
-<h3>Etape 3 : Former votre equipe (3 mois avant l'echeance)</h3>
-<p>La facturation electronique change les habitudes. Prevoyez une formation pour vos collaborateurs qui emettent ou traitent des factures. Testez les nouveaux workflows avec quelques clients pilotes.</p>
-
-<h3>Etape 4 : Tester sur le PPF ou votre PDP (2 mois avant)</h3>
-<p>Le PPF propose des environnements de test. Testez l'emission et la reception de factures electroniques avant le passage en production. Signalez les problemes a votre editeur logiciel.</p>
-
-<h3>Etape 5 : Basculer et monitorer (j-15 avant l'echeance)</h3>
-<p>Basculez progressivement sur la facturation electronique avec vos clients les plus importants. Conservez vos anciennes factures PDF pendant la periode de transition. Verifiez que les statuts de vos factures (envoyee, recue, acquittee) sont bien traques dans votre logiciel.</p>
-
-<h2>L'e-reporting : l'autre obligation liee a la facturation electronique</h2>
-<p>En plus de la facturation electronique, la reforme introduit l'<strong>e-reporting</strong> : la transmission periodique a la DGFiP de donnees sur vos transactions qui ne sont pas couvertes par la facturation electronique obligatoire :</p>
-<ul>
-<li>Transactions B2C (ventes aux particuliers)</li>
-<li>Transactions avec des entreprises etrangeres</li>
-<li>Paiements recus</li>
-</ul>
-<p>L'e-reporting est transmis de maniere periodique (generalement mensuelle ou trimestrielle selon votre regime TVA) et doit aussi passer par le PPF ou une PDP. La plupart des logiciels de facturation conformes gerent egalement l'e-reporting automatiquement.</p>
-
-<h2>Les sanctions prevues en cas de non-conformite</h2>
-<p>Le non-respect de l'obligation de facturation electronique expose votre entreprise a des sanctions fiscales :</p>
-<ul>
-<li><strong>Amende par facture non conforme</strong> : 15 EUR par facture (plafonnee a 15 000 EUR par an)</li>
-<li><strong>Amende pour defaut d'e-reporting</strong> : 250 EUR par transmission manquante (plafonnee a 15 000 EUR par an)</li>
-<li><strong>Risque de redressement fiscal</strong> en cas de controle si vos factures ne sont pas conformes</li>
-</ul>
-<p>Ces sanctions sont prevues dans la loi de finances 2024 et entreront en vigueur avec les obligations. Prenez la conformite au serieux : le cout d'un bon logiciel est bien inferieur aux risques de sanctions.</p>
-
-<h2>Questions frequentes sur la facturation electronique 2026</h2>
-<p><strong>Suis-je oblige de passer par une PDP privee ?</strong> Non. Vous pouvez utiliser gratuitement le Portail Public de Facturation (PPF). Cependant, si vous souhaitez des fonctionnalites avancees (relances automatiques, integration comptable...), une PDP privee via votre logiciel de facturation est recommandee.</p>
-<p><strong>Mes factures PDF actuelles seront-elles toujours valables ?</strong> Apres l'echeance de votre taille d'entreprise, non. Vous devrez obligatoirement emettre des factures dans un format electronique structure (Factur-X, UBL ou CII) transmis via le PPF ou une PDP. Un PDF envoye par email ne sera plus conforme.</p>
-<p><strong>Que faire si mon client n'est pas encore pret a recevoir des factures electroniques ?</strong> L'obligation de recevoir des factures electroniques s'applique des septembre 2026 pour toutes les entreprises assujetties a la TVA. Si votre client n'est pas pret, il est en infraction. Vous pouvez continuer a lui envoyer des factures papier en parallele pendant la periode de transition, mais cela ne le decharge pas de son obligation.</p>
-<p><strong>Mon logiciel Freebe / Indy / Pennylane est-il deja conforme ?</strong> Les principaux editeurs francais travaillent activement a leur conformite. Freebe, Indy, Pennylane et Sellsy ont communique sur leur roadmap PDP. Contactez directement votre editeur pour connaitre la date de disponibilite de la fonctionnalite et verifiez la liste officielle de la DGFiP.</p>
-<p><strong>La facturation electronique s'applique-t-elle aux factures de sous-traitance ?</strong> Oui. Les factures entre donneurs d'ordre et sous-traitants (relations B2B) entrent dans le champ de la facturation electronique obligatoire.</p>
-<p><strong>Comment archiver mes factures electroniques ?</strong> Les factures electroniques doivent etre archivees dans leur format original (avec le fichier XML) pendant 10 ans. Votre PDP ou le PPF proposent un service d'archivage. Verifiez que votre contrat inclut bien cet archivage a long terme.</p>
-    `.trim(),
-    date: '2026-11-09',
-    category: 'Guides',
-    readTime: 15,
-    author: 'L\'equipe FacturationPro',
-    image: '/blog/facturation-electronique-2026-guide.svg',
-    tags: ['facturation electronique', 'obligation 2026', 'PDP', 'e-reporting', 'DGFiP'],
-    metaDescription: 'Tout comprendre sur l\'obligation de facturation electronique 2026 : calendrier, formats (Factur-X, UBL), PDP agreees, logiciels conformes et etapes de migration. Guide complet et a jour.',
   },
   {
     slug: 'note-de-frais-auto-entrepreneur-guide',
@@ -3816,6 +3679,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <p><strong>Comment savoir si mon expert-comptable utilise MyUnisoft ?</strong> Demandez-lui directement. Environ 3 500 cabinets utilisent MyUnisoft en France. Si votre EC n'est pas utilisateur mais que vous souhaitez en changer, MyUnisoft propose un annuaire de cabinets partenaires sur leur site.</p>
 
 <p>Renseignez-vous aupres de votre expert-comptable, ou demandez une demo directement sur <a href="https://www.myunisoft.fr/demande-demo?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog" rel="nofollow sponsored noopener">myunisoft.fr</a>.</p>
+<p>La <a href="/comparatif/myunisoft">fiche comparatif MyUnisoft</a> donne le positionnement et les tarifs relevés, avec les autres logiciels du <a href="/barometre-prix">baromètre des prix</a>.</p>
     `.trim(),
   },
   {
@@ -5805,6 +5669,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <p><strong>Axonaut remplace-t-il un expert-comptable ?</strong> Non. Axonaut facilite la gestion quotidienne mais ne remplace pas votre expert-comptable pour l'etablissement du bilan, la liasse fiscale et les obligations declaratives. En revanche, il reduit significativement le temps de preparation des documents pour votre EC.</p>
 <p><strong>Quelle est la difference entre un logiciel de facturation TPE et PME ?</strong> Les logiciels PME (EBP, Sage 100, Cegid) sont congus pour des entreprises de 10 a 500 salaries avec des workflows valides complexes, des plans comptables personnalises et des contraintes multi-etablissements. Pour une TPE de 1 a 10 salaries, ces outils sont surdimensionnes et trop couteux (souvent 300 a 500 EUR/mois minimum).</p>
 <p><strong>Un logiciel de facturation TPE inclut-il la gestion de la paie ?</strong> Non, en general. Pennylane, Axonaut et Sellsy ne gèrent pas la paie. Pour la paie de vos salaries, vous avez besoin d'un logiciel dedie (PayFit, Silae, Lucca) ou vous passez par votre expert-comptable.</p>
+<p>Pour comparer les tarifs, voir le <a href="/barometre-prix">baromètre des prix des logiciels de facturation</a>.</p>
     `.trim(),
     date: '2026-11-27',
     readTime: '10 min',
@@ -5926,6 +5791,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <p><strong>Shine est-il une vraie banque ?</strong> Shine dispose d'un agrément d'etablissement de paiement (pas de banque au sens strict). Vos depots sont garantis par le Fonds de Garantie des Depots et de Resolution (FGDR) jusqu'a 100 000 EUR, comme une banque classique.</p>
 <p><strong>Peut-on changer de Shine pour Indy facilement ?</strong> Si vous voulez changer de banque, Shine permet de telecharger vos releves. Indy peut etre utilise avec n'importe quel compte bancaire et se connecte via Open Banking a la plupart des banques francaises (Shine incluse).</p>
 <p><strong>Indy est-il compatible avec la facturation electronique 2027 ?</strong> Indy a annonce son integration de la facturation electronique au format Factur-X. La certification PDP est en cours. Verifiez la feuille de route sur le site Indy pour les dernieres mises a jour.</p>
+<p>Le <a href="/comparatif/shine-vs-indy">comparatif Shine contre Indy</a> présente les tarifs et fonctions côte à côte.</p>
     `.trim(),
     date: '2026-11-27',
     readTime: '9 min',
@@ -6194,6 +6060,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <p><strong>Peut-on utiliser Excel ou Word pour facturer en tant qu'auto-entrepreneur ?</strong> Techniquement oui, mais c'est risque : il est facile d'oublier une mention obligatoire, de faire une erreur de numerotation ou de ne pas archiver correctement. Les outils dedies automatisent tout ca pour quelques euros par mois.</p>
 <p><strong>Indy a-t-il une version gratuite ?</strong> Indy propose un essai gratuit de 30 jours couvrant toutes les fonctionnalites. Il n'existe pas de plan Indy gratuit permanent apres cet essai.</p>
 <p><strong>Quel outil gratuit pour faire une premiere facture rapidement ?</strong> Tiime AE permet de creer une premiere facture conforme en moins de 5 minutes, sans inscription fastidieuse ni carte bancaire.</p>
+<p>Les prix des offres payantes, relevés sur les sites des éditeurs : <a href="/barometre-prix">baromètre des prix des logiciels de facturation</a>.</p>
     `.trim(),
   },
 
@@ -6937,65 +6804,6 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <p>Oui, dès lors que la facture d'origine a été émise : l'avoir prouve la modification ou l'annulation de la vente.</p>
 <h3>Quelle différence entre un avoir et un devis ?</h3>
 <p>Le devis précède la prestation, l'avoir la corrige après facturation. Voir la <a href="/blog/devis-vs-facture-difference">différence entre devis et facture</a>.</p>
-`.trim(),
-  },
-  {
-    slug: 'mentions-obligatoires-facture-auto-entrepreneur',
-    title: "Mentions obligatoires sur une facture d'auto-entrepreneur en 2026",
-    excerpt: "EI, SIREN, TVA non applicable art. 293 B, pénalités de retard et indemnité de 40 € : la liste des mentions d'une facture de micro-entrepreneur, avec la sanction en cas d'oubli.",
-    date: '2026-12-22',
-    readTime: 5,
-    category: 'Guides',
-    keywords: ['mention obligatoire facture auto entrepreneur', 'facture auto-entrepreneur', 'mentions facture micro-entrepreneur', 'TVA non applicable 293 B'],
-    image: '/blog/mentions-obligatoires-facture-auto-entrepreneur.svg',
-    metaTitle: "Mentions obligatoires facture auto-entrepreneur 2026",
-    metaDescription: "Mentions obligatoires d'une facture d'auto-entrepreneur : EI, SIREN, TVA non applicable art. 293 B, pénalités de retard, indemnité de 40 €, sanction.",
-    content: `
-<h2>Les mentions d'une facture d'auto-entrepreneur</h2>
-<p>Une facture de micro-entrepreneur reprend les <a href="/blog/mentions-obligatoires-facture-france">mentions obligatoires de toute facture</a>, avec quelques particularités liées au statut d'entrepreneur individuel et à la franchise en base de TVA.</p>
-<h2>Vos informations</h2>
-<ul>
-<li>Votre nom et prénom, précédés ou suivis de la mention « Entrepreneur individuel » ou « EI ».</li>
-<li>Votre adresse.</li>
-<li>Votre numéro SIREN.</li>
-</ul>
-<h2>Les informations de la facture et du client</h2>
-<ul>
-<li>Un numéro de facture unique, selon une séquence chronologique et continue.</li>
-<li>La date d'émission de la facture.</li>
-<li>Le nom ou la dénomination sociale du client et son adresse de facturation.</li>
-<li>La désignation des prestations ou produits, la quantité et le prix unitaire hors taxes, ainsi que les remises éventuelles.</li>
-</ul>
-<h2>La TVA</h2>
-<p>En franchise en base de TVA, la mention « TVA non applicable, art. 293 B du CGI » est obligatoire sur chaque facture. Les seuils et le passage à la TVA sont détaillés dans le <a href="/blog/tva-auto-entrepreneur-guide">guide de la TVA pour auto-entrepreneur</a>.</p>
-<h2>Les conditions de paiement</h2>
-<ul>
-<li>La date à laquelle le règlement doit intervenir.</li>
-<li>Les conditions d'escompte en cas de paiement anticipé, ou « Escompte pour paiement anticipé : néant » si vous n'en pratiquez pas.</li>
-<li>Le taux des pénalités de retard. À défaut de taux précisé, le taux légal s'applique.</li>
-<li>Pour un client professionnel, l'indemnité forfaitaire de 40 € pour frais de recouvrement. Elle ne peut pas être réclamée à un particulier.</li>
-</ul>
-<p>Pour les délais, voir le guide sur le <a href="/blog/delai-paiement-facture-freelance">délai de paiement d'une facture</a>.</p>
-<h2>Tableau récapitulatif</h2>
-<table>
-<thead><tr><th>Mention</th><th>Client particulier</th><th>Client professionnel</th></tr></thead>
-<tbody>
-<tr><td>Nom + « EI », adresse, SIREN</td><td>Oui</td><td>Oui</td></tr>
-<tr><td>Numéro unique et date</td><td>Oui</td><td>Oui</td></tr>
-<tr><td>« TVA non applicable, art. 293 B du CGI » (franchise en base)</td><td>Oui</td><td>Oui</td></tr>
-<tr><td>Date de règlement, escompte, taux des pénalités</td><td>Oui</td><td>Oui</td></tr>
-<tr><td>Indemnité forfaitaire de 40 €</td><td>Non</td><td>Oui</td></tr>
-</tbody>
-</table>
-<h2>Sanction en cas d'oubli</h2>
-<p>L'omission ou l'inexactitude d'une mention est sanctionnée par une amende de 15 € par facture, limitée à 25 % du montant de la facture. Une facture erronée se corrige par une <a href="/blog/facture-d-avoir-mentions-tva">facture d'avoir</a>.</p>
-<h2>Facturation électronique</h2>
-<p>Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir des factures électroniques. Les micro-entreprises doivent les émettre à partir du 1er septembre 2027, via une plateforme agréée : voir <a href="/blog/facturation-electronique-auto-entrepreneur-2027">la facturation électronique pour auto-entrepreneur</a>. Un logiciel de facturation conforme ajoute les mentions automatiquement : consultez le <a href="/comparatif">comparatif des logiciels</a>.</p>
-<h2>Questions fréquentes</h2>
-<h3>Le numéro SIRET est-il obligatoire sur la facture ?</h3>
-<p>Le numéro SIREN est exigé. Indiquer le SIRET est courant et recommandé.</p>
-<h3>Faut-il indiquer les pénalités de retard même si je ne les applique pas ?</h3>
-<p>Oui : le taux des pénalités de retard et l'indemnité de 40 € pour un client professionnel doivent figurer sur la facture.</p>
 `.trim(),
   },
 ]
