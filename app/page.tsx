@@ -85,7 +85,7 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      {/* HERO — fond violet avec logo + étoiles */}
+      {/* HERO : fond violet avec logo + étoiles */}
       <section className="bg-gradient-to-br from-indigo-700 via-indigo-600 to-purple-700">
         <div className="max-w-5xl mx-auto px-4 py-16 text-center">
           {/* Logo */}
@@ -192,7 +192,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* LOGICIELS CONFORMES — TL;DR */}
+      {/* LOGICIELS CONFORMES : TL;DR */}
       <section className="section max-w-5xl">
         <div className="flex items-center justify-between mb-8">
           <h2 className="text-2xl font-bold">Logiciels conformes à la réforme</h2>

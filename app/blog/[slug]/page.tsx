@@ -400,6 +400,7 @@ export default function BlogPostPage({ params }: Props) {
                 <a
                   key={i}
                   href={btn.href}
+                  {...(btn.href.startsWith('http') ? { rel: 'nofollow sponsored noopener', target: '_blank' } : {})}
                   className="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm px-5 py-2.5 rounded-xl transition-colors"
                 >
                   {btn.label}
@@ -408,6 +409,7 @@ export default function BlogPostPage({ params }: Props) {
                 <a
                   key={i}
                   href={btn.href}
+                  {...(btn.href.startsWith('http') ? { rel: 'nofollow sponsored noopener', target: '_blank' } : {})}
                   className="inline-flex items-center gap-2 bg-white border border-gray-200 hover:border-indigo-300 text-gray-700 hover:text-indigo-600 font-semibold text-sm px-5 py-2.5 rounded-xl transition-colors"
                 >
                   {btn.label}

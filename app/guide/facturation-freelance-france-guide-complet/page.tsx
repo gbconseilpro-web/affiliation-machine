@@ -588,7 +588,7 @@ export default function PillarGuidePage() {
                 </thead>
                 <tbody>
                   {[
-                    ['Plafond de CA', '37 500 euros (services)', 'Illimite', 'Illimite'],
+                    ['Plafond de CA', '83 600 euros (services)', 'Illimite', 'Illimite'],
                     ['TVA', 'Franchise possible', 'Assujetti', 'Assujetti'],
                     ['Mention TVA facture', 'Article 293 B si applicable', 'Numero TVA obligatoire', 'Numero TVA obligatoire'],
                     ['Complexite gestion', 'Faible', 'Elevee', 'Elevee'],
