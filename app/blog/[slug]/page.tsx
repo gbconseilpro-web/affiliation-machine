@@ -198,6 +198,17 @@ function getCtaForSlug(slug: string): CtaConfig {
       ],
     }
   }
+  // Articles TVA (fin de la CA12, CA3) : seuls les logiciels dont la préparation de la CA3 est vérifiée (Pennylane)
+  if (s.includes('ca12') || s.includes('ca3')) {
+    return {
+      title: 'Comparer les logiciels qui préparent la déclaration de TVA',
+      subtitle: 'Offres, prix et conditions de préparation de la CA3 relevés sur les pages des éditeurs.',
+      buttons: [
+        { label: 'Voir le comparatif complet', href: '/comparatif', primary: true },
+        { label: 'Essayer Pennylane', href: 'https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier', primary: false },
+      ],
+    }
+  }
   // Default : comparatif complet
   return {
     title: 'Trouver le meilleur logiciel de facturation',

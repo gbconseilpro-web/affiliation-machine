@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     question: 'Un freelance en micro-entreprise doit-il facturer la TVA ?',
-    answer: 'En franchise de TVA (chiffre d\'affaires inferieur a 36 900 euros pour les prestations de services en 2026), le freelance micro-entrepreneur ne facture pas la TVA et indique la mention "TVA non applicable, article 293 B du CGI". Au-dela du seuil, il devient assujetti a la TVA au taux de 20 % pour la majorite des prestations intellectuelles.',
+    answer: 'En franchise de TVA (chiffre d\'affaires inferieur a 37 500 euros pour les prestations de services en 2026), le freelance micro-entrepreneur ne facture pas la TVA et indique la mention "TVA non applicable, article 293 B du CGI". Au-dela du seuil, il devient assujetti a la TVA au taux de 20 % pour la majorite des prestations intellectuelles.',
   },
   {
     question: 'Quelle est la difference entre une facture et un devis pour un freelance ?',
@@ -234,7 +234,7 @@ export default function PillarGuidePage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 font-bold mt-0.5">✓</span>
-                  <span>En franchise de TVA sous 36 900 euros de CA (2026), vous n'encaissez pas la TVA mais devez le mentionner</span>
+                  <span>En franchise de TVA sous 37 500 euros de CA (2026), vous n'encaissez pas la TVA mais devez le mentionner</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-500 font-bold mt-0.5">✓</span>
@@ -313,7 +313,7 @@ export default function PillarGuidePage() {
 
             <h3>Mention TVA pour les micro-entrepreneurs en franchise</h3>
             <p>
-              Si votre chiffre d'affaires reste sous le seuil de franchise de TVA (36 900 euros pour les prestations de services en 2026), vous ne facturez pas la TVA. Vous devez alors obligatoirement mentionner sur chaque facture : <strong>"TVA non applicable, article 293 B du CGI"</strong>.
+              Si votre chiffre d'affaires reste sous le seuil de franchise de TVA (37 500 euros pour les prestations de services en 2026), vous ne facturez pas la TVA. Vous devez alors obligatoirement mentionner sur chaque facture : <strong>"TVA non applicable, article 293 B du CGI"</strong>.
             </p>
             <p>
               L'absence de cette mention peut etre sanctionnee. Elle informe votre client qu'aucune TVA ne peut etre deduite sur cette facture.
@@ -345,7 +345,7 @@ export default function PillarGuidePage() {
               La majorite des micro-entrepreneurs demarrent en franchise de TVA. Ce regime vous dispense de collecter et de reverser la TVA, a condition de rester sous les seuils annuels (2026) :
             </p>
             <ul>
-              <li><strong>Prestations de services (consultants, developpeurs, graphistes...) :</strong> 36 900 euros de CA annuel</li>
+              <li><strong>Prestations de services (consultants, developpeurs, graphistes...) :</strong> 37 500 euros de CA annuel</li>
               <li><strong>Ventes de marchandises :</strong> 85 000 euros de CA annuel</li>
               <li><strong>Avocats, auteurs, artistes :</strong> seuil specifique de 50 000 euros</li>
             </ul>
@@ -363,6 +363,10 @@ export default function PillarGuidePage() {
               <li>Reverser la TVA collectee nette de la TVA deductible sur vos achats</li>
               <li>Deposer des declarations de TVA periodiques (mensuelle, trimestrielle ou annuelle selon votre regime)</li>
             </ol>
+
+            <p>
+              Le regime simplifie de TVA, qui permettait une declaration annuelle (CA12), est supprime au 1er janvier 2027 : les entreprises qui facturent la TVA passent a la CA3, trimestrielle par defaut. Voir <a href="/blog/fin-ca12-regime-simplifie-tva-2027">la fin de la CA12 et le calendrier 2027</a> et <a href="/blog/declaration-ca3-comment-la-remplir">comment remplir la declaration CA3</a>. La franchise en base n&apos;est pas concernee.
+            </p>
 
             <h3>Taux de TVA applicables aux freelances</h3>
             <div className="not-prose overflow-x-auto my-6">
@@ -584,7 +588,7 @@ export default function PillarGuidePage() {
                 </thead>
                 <tbody>
                   {[
-                    ['Plafond de CA', '36 900 euros (services)', 'Illimite', 'Illimite'],
+                    ['Plafond de CA', '37 500 euros (services)', 'Illimite', 'Illimite'],
                     ['TVA', 'Franchise possible', 'Assujetti', 'Assujetti'],
                     ['Mention TVA facture', 'Article 293 B si applicable', 'Numero TVA obligatoire', 'Numero TVA obligatoire'],
                     ['Complexite gestion', 'Faible', 'Elevee', 'Elevee'],

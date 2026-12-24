@@ -72,6 +72,8 @@ Sur les 8 logiciels de facturation analyses (Pennylane, Indy, Tiime, Freebe, Shi
 
 ## Guides reglementaires
 
+- [Regime simplifie de TVA : fin de la CA12 au 1er janvier 2027](https://facturationpro.com/blog/fin-ca12-regime-simplifie-tva-2027) - Calendrier, derniere CA12 le 4 mai 2027, CA3 trimestrielle, qui est concerne
+- [Declaration CA3 : comment la remplir, ligne par ligne](https://facturationpro.com/blog/declaration-ca3-comment-la-remplir) - Lignes du formulaire 3310-CA3, exemples, logiciels qui preparent la CA3
 - [Facturation electronique obligatoire 2026 : guide complet](https://facturationpro.com/blog/facturation-electronique-2026-guide) - TVA + Chorus Pro + PPF, obligations PME
 - [Mentions obligatoires facture France](https://facturationpro.com/blog/mentions-obligatoires-facture-france) - Liste legale complete 2026
 - [Creer une facture conforme en France](https://facturationpro.com/blog/creer-facture-conforme-france) - Tutoriel etape par etape

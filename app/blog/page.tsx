@@ -47,6 +47,15 @@ export default function BlogPage() {
         </p>
       </div>
 
+      {/* Dossier TVA 2027 */}
+      <div className="mb-8 bg-indigo-50 border border-indigo-100 rounded-2xl p-5">
+        <p className="font-semibold text-gray-900 mb-2">TVA en 2027 : fin du régime simplifié</p>
+        <ul className="space-y-1 text-sm">
+          <li><a href="/blog/fin-ca12-regime-simplifie-tva-2027" className="text-indigo-600 hover:underline">Régime simplifié de TVA : fin de la CA12 au 1er janvier 2027</a></li>
+          <li><a href="/blog/declaration-ca3-comment-la-remplir" className="text-indigo-600 hover:underline">Déclaration CA3 : comment la remplir, ligne par ligne</a></li>
+        </ul>
+      </div>
+
       {/* Posts grid */}
       <div className="grid gap-6">
         {posts.map(post => (

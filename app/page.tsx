@@ -240,6 +240,7 @@ export default function HomePage() {
             <li>Créer une facture conforme : <a href="/blog/creer-facture-conforme-france" className="text-primary-600 hover:underline">les étapes pour une facture valable en France</a>.</li>
             <li>Indépendants et freelances : <a href="/guide/facturation-freelance-france-guide-complet" className="text-primary-600 hover:underline">guide de facturation freelance</a>.</li>
             <li>Choisir un outil : <a href="/comparatif" className="text-primary-600 hover:underline">comparatif des logiciels de facturation</a>.</li>
+            <li>TVA en 2027 : <a href="/blog/fin-ca12-regime-simplifie-tva-2027" className="text-primary-600 hover:underline">fin du régime simplifié de TVA et de la CA12</a>, puis <a href="/blog/declaration-ca3-comment-la-remplir" className="text-primary-600 hover:underline">déclaration CA3, ligne par ligne</a>.</li>
           </ul>
         </div>
       </section>

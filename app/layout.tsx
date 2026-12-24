@@ -62,6 +62,8 @@ export default function RootLayout({
                   <li><a href="/comparatif" className="hover:text-primary-600">Comparatif logiciels</a></li>
                   <li><a href="/blog" className="hover:text-primary-600">Blog</a></li>
                   <li><a href="/barometre-prix" className="hover:text-primary-600">Baromètre des prix 2026</a></li>
+                  <li><a href="/blog/fin-ca12-regime-simplifie-tva-2027" className="hover:text-primary-600">Fin du régime simplifié de TVA</a></li>
+                  <li><a href="/blog/declaration-ca3-comment-la-remplir" className="hover:text-primary-600">Déclaration CA3</a></li>
                   <li><a href="/guide/facturation-freelance-france-guide-complet" className="hover:text-primary-600">Guide de la facturation freelance</a></li>
                   <li><a href="/auteur" className="hover:text-primary-600">Notre méthode</a></li>
                 </ul>

@@ -1267,7 +1267,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p>Le dashboard Pennylane est l\'un des meilleurs du marche : CA du mois vs periode precedente, tresorerie en temps reel, factures en attente de paiement, TVA a declarer, echeancier. Tout est visible d\'un coup d\'oeil. Adapte a un freelance qui veut piloter son activite sans etre comptable.</p>
 
 <h3>Declarations de TVA</h3>
-<p>En plan Business, Pennylane calcule automatiquement votre TVA collectee et deductible chaque mois/trimestre et pre-remplit la declaration. Il ne la soumet pas directement a l\'administration (cela reste la responsabilite du declarant ou de l\'EC), mais reduit drastiquement le temps de preparation.</p>
+<p>En plan Business, Pennylane calcule automatiquement votre TVA collectee et deductible chaque mois/trimestre et pre-remplit la declaration. D\'apres l\'aide de Pennylane lue le 24/12/2026, la teledeclaration de la TVA est reservee a l\'abonnement « Premium avec comptabilite internalisee » : le detail des offres et des lignes de la CA3 figure dans notre page sur la <a href="/blog/declaration-ca3-comment-la-remplir">declaration CA3</a>.</p>
 
 <h2>Points forts et points faibles</h2>
 <h3>Ce qui nous a convaincus</h3>
@@ -1507,6 +1507,9 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <h3>Declarations URSSAF et seuils</h3>
 <p>C\'est la killer feature d\'Indy pour les micro-entrepreneurs : calcul automatique du CA a declarer chaque mois ou trimestre, pre-remplissage de la declaration URSSAF, et surtout des <strong>alertes de seuils</strong> qui vous avertissent quand vous approchez du plafond TVA (37 500 EUR de CA pour les services) ou des limites du regime micro. Pour un AE qui ne veut pas de mauvaise surprise en fin d\'annee, c\'est rassurant.</p>
+
+<h3>Declaration de TVA</h3>
+<p>Indy prepare la declaration de TVA du regime reel normal (CA3) : d\'apres sa page des prix lue le 23/12/2026, les declarations de TVA sont incluses a partir de l\'offre Autonomie, et la teletransmission de la declaration est facultative. Le detail figure dans notre page sur la <a href="/blog/declaration-ca3-comment-la-remplir">declaration CA3</a>.</p>
 
 <h3>Notes de frais</h3>
 <p>Scan photo des justificatifs (iOS et Android), reconnaissance automatique du montant et de la date, categorisation intelligente. L\'export est disponible en PDF et Excel. Pour les plans Solo et au-dessus, les notes de frais s\'integrent directement dans la comptabilite simplifee.</p>
@@ -2069,6 +2072,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <li>Conserver le droit de recuperer la TVA sur vos achats professionnels</li>
 </ul>
 <p>Un logiciel comme <a href="/blog/indy-avis-test-complet">Indy</a> ou <a href="/blog/pennylane-avis-test-complet">Pennylane</a> peut automatiser la preparation de vos declarations de TVA et reduire considerablement ce travail administratif.</p>
+<p>Au 1er janvier 2027, le regime simplifie de TVA est supprime : les entreprises qui deposaient la declaration annuelle CA12 passent a la CA3, trimestrielle par defaut. Le calendrier et les entreprises concernees sont detailles dans <a href="/blog/fin-ca12-regime-simplifie-tva-2027">la fin du regime simplifie de TVA</a>, et le remplissage dans <a href="/blog/declaration-ca3-comment-la-remplir">la declaration CA3, ligne par ligne</a>. Les auto-entrepreneurs en franchise en base ne sont pas concernes.</p>
 
 <h2>Peut-on opter volontairement pour la TVA ?</h2>
 <p>Oui, un auto-entrepreneur peut choisir de devenir assujetti a la TVA volontairement, meme sans depasser les seuils. Cela peut etre interessant si vos clients sont eux-memes assujettis (entreprises) et si vous avez des achats importants sur lesquels recuperer la TVA.</p>
@@ -4476,6 +4480,7 @@ A defaut, je me verrai contraint d'engager une procedure judiciaire d'injonction
 <li><strong>Lister vos clients professionnels en France :</strong> c'est pour eux que l'e-invoicing sera obligatoire. Collectez leurs numeros SIREN maintenant.</li>
 <li><strong>Mettre a jour la mention TVA :</strong> si vous emettez encore des factures avec "art. 293 B du CGI", passez a "art. 91 ter du CGI annexe III" pour etre dans les clous des le 1er septembre 2026.</li>
 <li><strong>Ne pas attendre le dernier moment :</strong> la migration vers un outil conforme prend du temps (import des donnees, apprentissage, verification des modeles de facture).</li>
+<li><strong>Suivre le calendrier de TVA de 2027 :</strong> le regime simplifie de TVA est supprime au 1er janvier 2027 et la derniere CA12 est a deposer avant le 4 mai 2027, voir <a href="/blog/fin-ca12-regime-simplifie-tva-2027">la fin du regime simplifie de TVA</a>.</li>
 </ul>
 
 <h2>Quel logiciel choisir pour etre pret en 2027 ?</h2>
@@ -6723,7 +6728,7 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <p>À partir du 1er janvier 2027, Bpifrance Création (article du 26/08/2026) indique que cette mention devient « TVA non applicable, art. L. 233-3 du CIBS » : l'ordonnance n° 2026-671 du 27/07/2026 a reporté à cette date le transfert des règles de TVA du CGI vers le CIBS, qui était prévu au 1er septembre 2026.</p>
 
 <h2>La TVA sur un acompte</h2>
-<p>Si vous facturez la TVA, l'acompte la rend exigible. D'après la fiche de service-public.fr sur les dates d'exigibilité (vérifiée le 25/09/2026), la TVA d'une prestation de services devient exigible « au moment où le prix, ou même les acomptes et avances sont encaissés », et l'émission d'une facture d'acompte pour un service « entraîne toujours l'exigibilité de la TVA ». Pour une livraison de biens, la TVA due sur l'acompte devient exigible dès son encaissement. La TVA de l'acompte n'attend donc pas la fin de la mission : confirmez avec votre service des impôts la période de déclaration à retenir.</p>
+<p>Si vous facturez la TVA, l'acompte la rend exigible. D'après la fiche de service-public.fr sur les dates d'exigibilité (vérifiée le 25/09/2026), la TVA d'une prestation de services devient exigible « au moment où le prix, ou même les acomptes et avances sont encaissés », et l'émission d'une facture d'acompte pour un service « entraîne toujours l'exigibilité de la TVA ». Pour une livraison de biens, la TVA due sur l'acompte devient exigible dès son encaissement. La TVA de l'acompte n'attend donc pas la fin de la mission : confirmez avec votre service des impôts la période de déclaration à retenir. Le régime simplifié de TVA et sa déclaration annuelle CA12 disparaissent au 1er janvier 2027 : voir <a href="/blog/fin-ca12-regime-simplifie-tva-2027">la fin de la CA12 et le calendrier des déclarations</a>.</p>
 <p>La même fiche mentionne une option pour la TVA sur les débits en cas d'activité mixte. Pour le taux applicable à votre activité, voir <a href="/blog/tva-auto-entrepreneur-guide">TVA et auto-entrepreneur</a>.</p>
 
 <h2>Exemple chiffré : acompte de 30 % sur 1 000 € HT</h2>
@@ -6804,6 +6809,191 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <p>Oui, dès lors que la facture d'origine a été émise : l'avoir prouve la modification ou l'annulation de la vente.</p>
 <h3>Quelle différence entre un avoir et un devis ?</h3>
 <p>Le devis précède la prestation, l'avoir la corrige après facturation. Voir la <a href="/blog/devis-vs-facture-difference">différence entre devis et facture</a>.</p>
+`.trim(),
+  },
+  {
+    slug: 'fin-ca12-regime-simplifie-tva-2027',
+    title: 'Régime simplifié de TVA : fin de la CA12 au 1er janvier 2027',
+    excerpt: 'Le régime simplifié de TVA est supprimé le 1er janvier 2027 : calendrier daté, tableau avant et après, entreprises concernées, dernière CA12 le 4 mai 2027 et première CA3.',
+    date: '2026-12-24',
+    readTime: 9,
+    category: 'Guides',
+    keywords: ['régime simplifié tva', 'fin régime simplifié tva', 'CA12', 'dernière CA12', 'CA3', 'régime réel normal TVA 2027'],
+    image: '/blog/fin-ca12-regime-simplifie-tva-2027.svg',
+    metaTitle: 'Régime simplifié de TVA : fin au 1er janvier 2027',
+    metaDescription: 'Régime simplifié de TVA supprimé au 1er janvier 2027 : dernière CA12 le 4 mai 2027, première CA3, seuils trimestriel et mensuel, qui est concerné.',
+    content: `
+<h2>En bref</h2>
+<p>Le régime simplifié de TVA est supprimé le 1er janvier 2027 (article 38 de la loi de finances pour 2025) : les entreprises qui déposaient la déclaration annuelle CA12 passent au régime réel normal et déposent la CA3, trimestrielle par défaut (impots.gouv.fr, 22/09/2026). La dernière CA12, pour un exercice clos le 31 décembre 2026, est à déposer au plus tard le 4 mai 2027 ; la franchise en base de TVA n'est pas concernée.</p>
+
+<h2>Ce qui change au 1er janvier 2027</h2>
+<p>Après la suppression, il ne reste que deux régimes de TVA : la franchise en base et le régime réel normal (service-public.fr, fiche sur la déclaration de TVA, vérifiée le 06/11/2026). Le tableau compare les règles du régime simplifié, valables jusqu'au 31 décembre 2026, et celles du régime réel normal applicable ensuite.</p>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Point</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Jusqu'au 31/12/2026 (régime simplifié)</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">À partir du 01/01/2027 (régime réel normal)</th></tr></thead>
+<tbody>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Déclaration</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">CA12 annuelle (formulaire 3517-S)</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">CA3 (formulaire 3310-CA3), trimestrielle par défaut, mensuelle selon le chiffre d'affaires ou sur option</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Acomptes</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">55 % de la TVA de l'année précédente en juillet, 40 % en décembre, solde à la CA12</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Pas d'acompte en juillet ni en décembre 2027 pour un exercice calé sur l'année civile</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Paiement</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Deux acomptes puis le solde au dépôt de la CA12</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">À chaque CA3, au dépôt de la déclaration</td></tr>
+<tr><td style="padding:8px;">Dépôt</td><td style="padding:8px;">Téléprocédure obligatoire, au plus tard le 2e jour ouvré suivant le 1er mai pour un exercice civil</td><td style="padding:8px;">Téléprocédure obligatoire, entre le 15 et le 24 du mois suivant la période, date exacte dans l'espace professionnel</td></tr>
+</tbody></table>
+<p>Sources du tableau : service-public.fr (fiche vérifiée le 06/11/2026), impots.gouv.fr (actualité du 22/09/2026, modifiée le 23/09/2026). La page de service-public.fr et la notice du formulaire 3310-CA3 lues le 24/12/2026 énoncent encore la limite de 4 000 € de TVA annuelle pour déclarer chaque trimestre ; pour les déclarations de 2027, l'actualité d'impots.gouv.fr du 22/09/2026 fixe les seuils décrits plus bas.</p>
+
+<h2>Calendrier daté</h2>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Date</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Échéance</th></tr></thead>
+<tbody>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Décembre 2026</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Dernier acompte de 40 % de la TVA de l'exercice précédent (service-public.fr)</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">1er janvier 2027</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Le régime simplifié de TVA est supprimé</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">15 au 26 avril 2027</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Dépôt et paiement de la CA3 mensuelle ou trimestrielle, à la date indiquée dans l'espace professionnel (calendrier fiscal d'avril 2027) ; pour un exercice civil, la première CA3 porte sur janvier ou sur le 1er trimestre 2027</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">30 avril 2027</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">CA12E d'un exercice clos le 31 janvier 2027, avec 15 jours de plus pour les utilisateurs de la téléprocédure (calendrier fiscal d'avril 2027)</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;"><strong>4 mai 2027</strong></td><td style="padding:8px;border-bottom:1px solid #e5e7eb;"><strong>Dernière CA12 pour un exercice clos le 31 décembre 2026</strong> (impots.gouv.fr, 22/09/2026)</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Juillet 2027</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Acompte non dû pour un exercice civil et pour un exercice clos de janvier à juin 2027 ; dû pour un exercice clos de juillet à novembre 2027 si la TVA exigible de l'exercice précédent dépasse 1 000 €</td></tr>
+<tr><td style="padding:8px;">Décembre 2027</td><td style="padding:8px;">Acompte non dû</td></tr>
+</tbody></table>
+<p>Le 4 mai 2027 correspond au deuxième jour ouvré suivant le 1er mai, qui tombe un samedi en 2027. Pour un exercice clos entre janvier et novembre 2027, la dernière CA12 est due dans les 3 mois de la clôture, puis la première CA3 porte sur le premier mois ou trimestre suivant la clôture (impots.gouv.fr, 22/09/2026).</p>
+
+<h2>Qui est concerné</h2>
+<ul>
+<li><strong>Les redevables du régime simplifié.</strong> Jusqu'au 31/12/2026, ce régime s'applique de plein droit entre 85 000 € et 840 000 € de chiffre d'affaires hors taxe pour la vente de biens, et entre 37 500 € et 254 000 € pour les prestations de services, avec moins de 15 000 € de TVA annuelle ; il peut aussi être choisi sur option (economie.gouv.fr, page du 27/05/2026).</li>
+<li><strong>Les micro-entrepreneurs qui ont opté pour la TVA ou dépassé les seuils de la franchise.</strong> Le Portail Auto-Entrepreneur (mis à jour le 03/12/2026) indique que les auto-entrepreneurs concernés passent automatiquement au régime réel normal, sans démarche, et déposent des CA3.</li>
+<li><strong>Pas les exploitants agricoles.</strong> Les exploitants relevant du régime simplifié de l'agriculture (RSA) ou du remboursement forfaitaire agricole ne sont pas concernés (impots.gouv.fr, 22/09/2026).</li>
+<li><strong>Pas les entreprises en franchise en base de TVA.</strong> Le Portail Auto-Entrepreneur précise que la franchise en base n'est pas concernée par ce changement.</li>
+</ul>
+
+<h2>Trimestrielle ou mensuelle : les seuils de 2027</h2>
+<p>La CA3 est trimestrielle quand le chiffre d'affaires, majoré des acquisitions taxables, n'a pas dépassé 1 000 000 € l'année précédente et ne dépasse pas 1 100 000 € l'année en cours. Au-delà de ces seuils, la déclaration est mensuelle d'office (impots.gouv.fr, 22/09/2026). L'administration se fonde sur le chiffre d'affaires de la dernière déclaration annuelle ; sans déclaration annuelle disponible, le rythme trimestriel s'applique (Legifiscal, MoneyVox du 08/10/2026). Une entreprise sous les seuils peut demander le rythme mensuel par la messagerie sécurisée de l'espace professionnel, avec effet au premier jour du trimestre civil suivant (Portail Auto-Entrepreneur, 03/12/2026).</p>
+<p>Le détail du remplissage de la déclaration figure dans notre page <a href="/blog/declaration-ca3-comment-la-remplir">déclaration CA3 : comment la remplir, ligne par ligne</a>.</p>
+
+<h2>Effet sur la trésorerie en 2027</h2>
+<p>Les acomptes de juillet et de décembre disparaissent pour un exercice civil, et la TVA se règle à chaque dépôt de CA3. En avril 2027, l'entreprise à l'année civile dépose la CA3 du 1er trimestre entre le 15 et le 26 avril, puis la dernière CA12 au plus tard le 4 mai : deux paiements de TVA en moins de trois semaines.</p>
+
+<h2>Franchise en base et régime simplifié : deux régimes distincts</h2>
+<p>La franchise en base dispense de déclarer et de facturer la TVA ; le régime simplifié, lui, concerne des entreprises qui facturent la TVA et la déclarent une fois par an. Les seuils de la franchise ne changent pas pour 2027 : 37 500 € pour les prestations de services et 85 000 € pour la vente de biens, avec des tolérances de 41 250 € et 93 500 € l'année en cours (service-public.fr, fiche vérifiée le 01/01/2026 ; Portail Auto-Entrepreneur, 03/12/2026). Un auto-entrepreneur qui dépasse ces seuils facture la TVA et entre dans le régime réel normal.</p>
+<p>La mention de TVA des factures en franchise change de référence légale au 1er janvier 2027 (impots.gouv.fr, page modifiée le 14/10/2026) ; l'ancienne référence au CGI reste acceptée jusqu'au 30 juin 2028 d'après le Portail Auto-Entrepreneur. Voir <a href="/blog/tva-auto-entrepreneur-guide">TVA et auto-entrepreneur</a> et <a href="/blog/facture-acompte-auto-entrepreneur">facture d'acompte et mention de TVA</a>.</p>
+
+<h2>Marche à suivre avant le 4 mai 2027</h2>
+<ol>
+<li>Vérifier dans l'espace professionnel d'impots.gouv.fr le régime de TVA et le rythme de déclaration affichés pour 2027.</li>
+<li>Choisir le rythme mensuel par la messagerie sécurisée si l'entreprise le préfère, sachant que l'effet commence au trimestre civil suivant.</li>
+<li>Tenir la TVA collectée et la TVA déductible par mois ou par trimestre, et non plus sur l'année.</li>
+<li>Déposer la dernière CA12 avant le 4 mai 2027 pour un exercice clos le 31 décembre 2026.</li>
+<li>Vérifier que le logiciel de comptabilité ou l'expert-comptable prépare la CA3 : les offres de plusieurs éditeurs sont comparées dans <a href="/blog/declaration-ca3-comment-la-remplir">notre page sur la CA3</a>.</li>
+<li>Prévoir l'échéance suivante : l'émission de factures électroniques devient obligatoire pour les micro-entreprises le 1er septembre 2027 (Portail Auto-Entrepreneur), voir <a href="/blog/facturation-electronique-auto-entrepreneur-2027">facture électronique et auto-entrepreneur en 2027</a>.</li>
+</ol>
+<p>Pour choisir un outil de facturation et de comptabilité, consultez le <a href="/comparatif">comparatif des logiciels de facturation</a>, le <a href="/guide/facturation-freelance-france-guide-complet">guide de la facturation freelance</a> et le <a href="/outils/modele-facture">modèle de facture gratuit</a> ; la page d'<a href="/">accueil</a> du site présente les logiciels comparés.</p>
+
+<h2>FAQ : fin du régime simplifié de TVA</h2>
+<p><strong>Quand le régime simplifié de TVA est-il supprimé ?</strong><br/>Le 1er janvier 2027, en application de l'article 38 de la loi de finances pour 2025 (impots.gouv.fr, actualité du 22/09/2026). Il est remplacé par le régime réel normal.</p>
+<p><strong>Quelle est la date limite de la dernière CA12 ?</strong><br/>Le 4 mai 2027 au plus tard pour un exercice clos le 31 décembre 2026 (impots.gouv.fr, 22/09/2026). Pour un exercice clos entre janvier et novembre 2027, la CA12 est due dans les 3 mois de la clôture.</p>
+<p><strong>Un auto-entrepreneur en franchise en base de TVA est-il concerné ?</strong><br/>Non. Le Portail Auto-Entrepreneur (03/12/2026) indique que les entreprises en franchise en base ne sont pas concernées. Un auto-entrepreneur qui facture la TVA au régime simplifié passe au régime réel normal sans démarche.</p>
+<p><strong>La CA3 sera-t-elle mensuelle ou trimestrielle ?</strong><br/>Trimestrielle par défaut si le chiffre d'affaires, majoré des acquisitions taxables, reste sous 1 000 000 € l'année précédente et 1 100 000 € l'année en cours ; mensuelle au-delà, ou sur option par la messagerie sécurisée (impots.gouv.fr, 22/09/2026).</p>
+<p><strong>Faut-il encore verser des acomptes en 2027 ?</strong><br/>Pas pour un exercice calé sur l'année civile : l'acompte de juillet 2027 n'est pas dû, celui de décembre 2027 non plus. Pour un exercice clos de juillet à novembre 2027, l'acompte de juillet est dû si la TVA exigible de l'exercice précédent dépasse 1 000 € (impots.gouv.fr, 22/09/2026).</p>
+<p><strong>Faut-il changer de logiciel pour déposer la CA3 ?</strong><br/>La CA3 se télédéclare dans l'espace professionnel d'impots.gouv.fr ou par un logiciel ; aucun changement de logiciel n'est exigé. Les fonctions de préparation de la CA3 de plusieurs logiciels sont vérifiées dans notre page sur la <a href="/blog/declaration-ca3-comment-la-remplir">déclaration CA3</a>.</p>
+
+<p><em>Sources : <a href="https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027" rel="noopener" target="_blank">impots.gouv.fr, le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027</a> (publiée le 22/09/2026, modifiée le 23/09/2026) ; <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F23566" rel="noopener" target="_blank">service-public.fr, déclarer et payer la TVA</a> (vérifiée le 06/11/2026) ; <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F21746" rel="noopener" target="_blank">service-public.fr, franchise en base de TVA</a> (vérifiée le 01/01/2026) ; <a href="https://www.impots.gouv.fr/calendrier-fiscal/2027-04" rel="noopener" target="_blank">impots.gouv.fr, calendrier fiscal d'avril 2027</a> ; <a href="https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/autres-impots-et-taxes/tva-quels-sont-les-differents-regimes-dimposition" rel="noopener" target="_blank">economie.gouv.fr, les régimes d'imposition à la TVA</a> (27/05/2026) ; <a href="https://www.impots.gouv.fr/professionnel/questions/je-suis-micro-entrepreneur-ou-la-tete-dune-micro-entreprise-ai-je-des" rel="noopener" target="_blank">impots.gouv.fr, obligations déclaratives du micro-entrepreneur</a> (modifiée le 14/10/2026) ; <a href="https://www.portail-autoentrepreneur.fr/academie/statut-auto-entrepreneur/changements-auto-entrepreneur" rel="noopener" target="_blank">Portail Auto-Entrepreneur, changements en 2027</a> (03/12/2026) ; <a href="https://www.legifiscal.fr/actualites-fiscales/4655-tva-fin-regime-simplifie-1er-janvier-2027-mode-emploi.html" rel="noopener" target="_blank">Legifiscal, fin du régime simplifié, mode d'emploi</a> ; <a href="https://www.moneyvox.fr/banque-pro/actualites/110678/le-regime-simplifie-imposition-a-la-tva-supprime-au-1er-janvier-2027-ce-qui-change-pour-les-pros" rel="noopener" target="_blank">MoneyVox</a> (08/10/2026). Pages lues les 23 et 24/12/2026. Fiche entreprendre.service-public.gouv.fr A19171 non relue directement (accès refusé à l'outil de lecture). Règles susceptibles d'évoluer : vérifiez dans votre espace professionnel.</em></p>
+`.trim(),
+  },
+  {
+    slug: 'declaration-ca3-comment-la-remplir',
+    title: 'Déclaration CA3 : comment la remplir, ligne par ligne',
+    excerpt: 'Déclaration CA3 (formulaire 3310-CA3) : lignes du cadre A et du cadre B, calcul de la TVA due ou du crédit, deux exemples chiffrés et logiciels qui préparent la CA3.',
+    date: '2026-12-24',
+    readTime: 10,
+    category: 'Guides',
+    keywords: ['ca3', 'déclaration ca3', 'comment remplir ca3', 'formulaire 3310-CA3', 'déclaration de TVA', 'logiciel déclaration TVA'],
+    image: '/blog/declaration-ca3-comment-la-remplir.svg',
+    metaTitle: 'Déclaration CA3 : comment la remplir, ligne par ligne',
+    metaDescription: 'Déclaration CA3 (3310-CA3) : lignes A1, 16, 23, TD, 28, crédit de TVA, deux exemples chiffrés et les logiciels qui préparent la CA3, sources DGFiP.',
+    content: `
+<h2>En bref</h2>
+<p>La CA3 (formulaire 3310-CA3) est la déclaration de TVA du régime réel normal : elle se dépose en ligne, chaque mois ou chaque trimestre, et la TVA due est égale à la TVA brute (ligne 16) moins la TVA déductible (ligne 23), d'après la notice de la DGFiP lue le 24/12/2026. Elle remplace la CA12 pour les entreprises du régime simplifié à partir du 1er janvier 2027 (impots.gouv.fr, 22/09/2026).</p>
+
+<h2>Qui dépose une CA3</h2>
+<p>La CA3 concerne les entreprises au régime réel normal de TVA. À partir de 2027, ce régime s'applique aussi aux entreprises qui étaient au régime simplifié et déposaient la CA12 : le calendrier et les seuils sont détaillés dans <a href="/blog/fin-ca12-regime-simplifie-tva-2027">la fin du régime simplifié de TVA au 1er janvier 2027</a>. Une entreprise en franchise en base de TVA ne dépose pas de CA3 (impots.gouv.fr, obligations déclaratives du micro-entrepreneur).</p>
+
+<h2>Rythme, dépôt et paiement</h2>
+<ul>
+<li><strong>Télédéclaration obligatoire.</strong> Le dépôt se fait par EDI (logiciel ou prestataire) ou par EFI (espace professionnel d'impots.gouv.fr avec certificat numérique), et le paiement se fait en ligne ; la somme est prélevée au plus tôt à la date d'échéance (notice 3310-NOT-CA3-SD).</li>
+<li><strong>Date.</strong> Entre le 15 et le 24 du mois suivant la période, la date exacte figurant dans l'espace professionnel (service-public.fr, fiche vérifiée le 06/11/2026). Le calendrier fiscal d'avril 2027 indique un dépôt et un paiement entre le 15 et le 26 avril 2027.</li>
+<li><strong>Rythme en 2027.</strong> Trimestriel jusqu'à 1 000 000 € de chiffre d'affaires l'année précédente et 1 100 000 € l'année en cours, mensuel au-delà ou sur option (impots.gouv.fr, 22/09/2026). La notice lue le 24/12/2026 mentionne encore la limite de 4 000 € de TVA annuelle, qui précède cette réforme.</li>
+<li><strong>Une déclaration par période.</strong> La notice interdit de cumuler plusieurs mois ou plusieurs trimestres ; une période sans opération se déclare « Néant ».</li>
+</ul>
+
+<h2>Cadre A : montant des opérations</h2>
+<p>Le cadre A reprend le chiffre d'affaires hors TVA de la période. Lignes les plus utilisées d'après la notice 3310-NOT-CA3-SD de la DGFiP :</p>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Ligne</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Contenu</th></tr></thead>
+<tbody>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">A1</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Montant hors TVA des opérations taxables qui constituent le chiffre d'affaires : ventes de biens, prestations de services, travaux immobiliers</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">A2</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Opérations taxables particulières hors chiffre d'affaires courant : cessions d'immobilisations, autoliquidations, droits d'auteur soumis à retenue</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">A3</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Achats de prestations de services à un prestataire non établi en France, imposables en France</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">B2</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Acquisitions intracommunautaires taxables, hors TVA</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">B5</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Correctifs du chiffre d'affaires (rabais, avoirs), sans montant négatif</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">E1, E2</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Opérations non taxées : exportations hors UE (E1), autres opérations non taxées du chiffre d'affaires (E2)</td></tr>
+<tr><td style="padding:8px;">F2</td><td style="padding:8px;">Livraisons intracommunautaires exonérées à un assujetti</td></tr>
+</tbody></table>
+<p>Les autres lignes (A4, A5, B1, B3, B4, E3 à E6, F1, F3 à F9) correspondent à des importations, régimes douaniers, produits pétroliers ou cas particuliers ; la notice les détaille.</p>
+
+<h2>Cadre B : décompte de la TVA</h2>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Ligne</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Contenu</th></tr></thead>
+<tbody>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">08, 09, 9B</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Une ligne par taux en France continentale, avec la base hors TVA et la TVA correspondante ; le taux normal est de 20 %</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">15</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Reversement de TVA antérieurement déduite (régularisations)</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">16</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Total de la TVA brute</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">17</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">TVA brute sur les acquisitions intracommunautaires de la ligne B2</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">19, 20</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">TVA déductible par catégorie : immobilisations, puis autres biens et services (Pennylane indique la ligne 19 pour les immobilisations et la ligne 20 pour les autres biens et services, fiche du 13/01/2026)</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">21</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Compléments de déduction (omissions, régularisations, impayés, avoirs)</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">22</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Crédit antérieur reporté ; un crédit dont le remboursement a été demandé ne peut plus être imputé</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">23</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Total de la TVA déductible</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">TD</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">TVA due : ligne 16 moins ligne 23, si le résultat est positif ou nul</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">28</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">TVA nette due : TD moins les crédits d'accise imputés, sans valeur négative</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">25, 26, 27</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Crédit de TVA (25), partie demandée en remboursement (26), reste reporté sur la ligne 22 de la déclaration suivante (27 = 25 moins 26)</td></tr>
+<tr><td style="padding:8px;">32</td><td style="padding:8px;">Total à payer, taxes assimilées comprises</td></tr>
+</tbody></table>
+<p>Pour la ligne 26, la notice fixe un minimum de 760 € pour une déclaration de janvier à novembre ou des trimestres 1 à 3, et de 150 € pour décembre ou le 4e trimestre. Source du tableau : notice 3310-NOT-CA3-SD, impots.gouv.fr, lue le 24/12/2026 (l'édition ne porte pas d'année imprimée).</p>
+
+<h2>Exemple 1 : TVA à payer</h2>
+<p>Exemple fictif, un trimestre : 10 000 € HT de prestations de services à 20 %, et 3 000 € HT d'achats de services avec 600 € de TVA déductible.</p>
+<ul>
+<li>A1 : 10 000 € (chiffre d'affaires hors TVA).</li>
+<li>Ligne du taux normal (08, 09 ou 9B selon le taux, d'après la notice) : base 10 000 €, TVA 2 000 €. Ligne 16 : 2 000 €.</li>
+<li>Ligne 20 (autres biens et services) : 600 €. Ligne 23 : 600 €.</li>
+<li>TD : 2 000 − 600 = 1 400 €. Ligne 28 : 1 400 € à payer au dépôt.</li>
+</ul>
+
+<h2>Exemple 2 : crédit de TVA</h2>
+<p>Exemple fictif, un trimestre : 2 000 € HT de ventes avec 400 € de TVA, et 5 000 € HT d'achats avec 1 000 € de TVA déductible.</p>
+<ul>
+<li>Ligne 16 : 400 €. Ligne 23 : 1 000 €. TD : aucune TVA due.</li>
+<li>Ligne 25 (crédit) : 1 000 − 400 = 600 €.</li>
+<li>Ce crédit est inférieur au minimum de 760 € de la ligne 26 pour un trimestre 1 à 3 : il n'est pas remboursable ce trimestre et la ligne 27 le reporte sur la ligne 22 de la déclaration suivante.</li>
+</ul>
+
+<h2>Logiciels qui préparent la CA3</h2>
+<p>Nous avons vérifié, sur les pages des éditeurs lues les 23 et 24/12/2026, ce que chaque logiciel affilié du site fait de la CA3. Les prix sont ceux affichés hors taxe à cette date.</p>
+<table style="width:100%;border-collapse:collapse;font-size:14px;">
+<thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Logiciel</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Ce que dit l'éditeur</th><th style="text-align:left;padding:8px;border-bottom:2px solid #e5e7eb;">Offre et prix affichés</th></tr></thead>
+<tbody>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Pennylane</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Préremplit la CA3 depuis les écritures et la transmet à l'administration (fiche du 13/01/2026) ; télédéclaration réservée à l'abonnement « Premium avec comptabilité internalisée » et au rôle « Comptable interne » (aide Pennylane)</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Premium : 79 € par mois HT, « + Module comptable » ; seule offre où la page des tarifs mentionne les déclarations de TVA en EDI</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Indy</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">La CA3 est remplie automatiquement ; la télétransmission est possible mais facultative, et les montants se reportent sinon dans l'espace professionnel (aide Indy, 09/11/2026)</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Déclarations de TVA à partir de l'offre Autonomie ; la page des tarifs (modifiée le 23/12/2026) affiche plusieurs montants selon les blocs (15, 24 ou 49 € par mois), à vérifier sur la page</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Tiime</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Déclaration de TVA depuis l'application web, télétransmission annulable pendant 2 heures ; réservée à un utilisateur rattaché à un cabinet comptable partenaire ayant activé l'option (aide Tiime, 16/09/2026)</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Offres Smart (17,99 € par mois HT, 215,88 € HT facturés par an) et Business (24,99 € par mois HT, 299,88 € HT par an), hors offre Free ; la page affiche aussi des tarifs plus élevés selon la taille</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Axonaut</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Calcule la TVA collectée et déductible ; la déclaration se dépose sur impots.gouv.fr (article mis à jour le 15/12/2026)</td><td style="padding:8px;border-bottom:1px solid #e5e7eb;">Essai gratuit de 15 jours ; tarif non indiqué sur la page lue</td></tr>
+<tr><td style="padding:8px;">Finom</td><td style="padding:8px;">Prépare les déclarations de TVA ; le pied de page précise que Finom ne transmet pas les déclarations aux autorités fiscales françaises, contrairement à une phrase de la FAQ qui parle de « déposer »</td><td style="padding:8px;">Tableau des offres citant « Déclaration automatique de la TVA (CA3 et CA12) » sans identifier l'offre ; Solo 9 € par mois et Basic 15 € par mois après 6 mois gratuits</td></tr>
+</tbody></table>
+<p>Les pages de Shine et de Freebe lues à cette date décrivent la déclaration sur impots.gouv.fr sans fonction de préparation de la CA3 dans le logiciel ; elles ne figurent donc pas dans le tableau. Les offres et les conditions changent : vérifiez-les sur le site de l'éditeur avant de vous abonner. Voir les avis détaillés : <a href="/blog/pennylane-avis-test-complet">Pennylane</a>, <a href="/blog/indy-avis-test-complet">Indy</a>, <a href="/blog/tiime-avis-test-complet">Tiime</a>, <a href="/blog/axonaut-avis-test-complet">Axonaut</a>, <a href="/blog/finom-avis-test-complet">Finom</a>, et le <a href="/comparatif">comparatif des logiciels de facturation</a>.</p>
+<p>Liens partenaires (facturationpro.com reçoit une commission si vous vous abonnez, sans coût supplémentaire pour vous) : <a href="https://lb.affilae.com/r/?p=608019f0b27a1f2e0480a96d&af=792&lp=https%3A%2F%2Fwww.pennylane.com%2Ffr%3Futm_source%3Dafl%26utm_campaign%3Dpennylane-fr%26utm_medium%3Dguillaume-berthier" rel="nofollow sponsored noopener" target="_blank">Pennylane</a>, <a href="https://www.indy.fr/?ae=2183" rel="nofollow sponsored noopener" target="_blank">Indy</a>, <a href="https://c3po.link/QsBurabSNE" rel="nofollow sponsored noopener" target="_blank">Tiime</a>, <a href="https://axonaut.com/?a=B7B10H14AC" rel="nofollow sponsored noopener" target="_blank">Axonaut</a>, <a href="https://o10o.xyz/dpl/6af5b939b3f45?url=https%3A%2F%2Ffinom.co%2Ffr-fr%2F" rel="nofollow sponsored noopener" target="_blank">Finom</a>.</p>
+<p>Pour la mise en place, voir aussi <a href="/guide/facturation-freelance-france-guide-complet">le guide de la facturation freelance</a>, <a href="/outils/modele-facture">le modèle de facture gratuit</a> et <a href="/">la page d'accueil</a> du site.</p>
+
+<h2>FAQ : déclaration CA3</h2>
+<p><strong>Où déposer la CA3 ?</strong><br/>En ligne, dans la rubrique de déclaration de TVA de l'espace professionnel d'impots.gouv.fr, ou par un logiciel qui transmet par EDI. La notice impose la télédéclaration (impots.gouv.fr, notice 3310-NOT-CA3-SD).</p>
+<p><strong>Quelle est la date limite de la CA3 ?</strong><br/>Entre le 15 et le 24 du mois suivant la période d'après service-public.fr (fiche vérifiée le 06/11/2026). La date exacte est indiquée dans l'espace professionnel ; pour avril 2027, le calendrier fiscal indique le 15 au 26 avril.</p>
+<p><strong>Que faire en cas de crédit de TVA ?</strong><br/>Le crédit apparaît à la ligne 25. Il est reporté à la ligne 22 de la déclaration suivante, ou remboursé s'il atteint 760 € (150 € pour décembre ou le 4e trimestre) et que vous le demandez à la ligne 26 (notice 3310-NOT-CA3-SD).</p>
+<p><strong>Faut-il déposer une CA3 sans opération ?</strong><br/>Oui : une période sans opération se déclare « Néant » (notice 3310-NOT-CA3-SD).</p>
+<p><strong>Peut-on regrouper plusieurs mois dans une seule CA3 ?</strong><br/>Non. La notice interdit de cumuler plusieurs mois ou trimestres sur une même déclaration.</p>
+<p><strong>Quelle différence entre la CA3 et la CA12 ?</strong><br/>La CA12 est la déclaration annuelle du régime simplifié, supprimé le 1er janvier 2027 ; la CA3 est la déclaration mensuelle ou trimestrielle du régime réel normal (impots.gouv.fr, 22/09/2026). La dernière CA12 est due le 4 mai 2027 pour un exercice clos le 31 décembre 2026 : voir <a href="/blog/fin-ca12-regime-simplifie-tva-2027">la fin de la CA12</a>.</p>
+
+<p><em>Sources : <a href="https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5426.pdf" rel="noopener" target="_blank">impots.gouv.fr, notice 3310-NOT-CA3-SD</a> (lue le 24/12/2026) ; <a href="https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027" rel="noopener" target="_blank">impots.gouv.fr, suppression du régime simplifié</a> (22/09/2026) ; <a href="https://www.impots.gouv.fr/calendrier-fiscal/2027-04" rel="noopener" target="_blank">impots.gouv.fr, calendrier fiscal d'avril 2027</a> ; <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F23566" rel="noopener" target="_blank">service-public.fr, déclarer et payer la TVA</a> (vérifiée le 06/11/2026) ; <a href="https://www.pennylane.com/fr/fiches-pratiques/comptabilite/ca3" rel="noopener" target="_blank">Pennylane, fiche CA3</a> (13/01/2026) ; <a href="https://help.pennylane.com/fr/articles/18708-teledeclarer-la-tva" rel="noopener" target="_blank">Pennylane, télédéclarer la TVA</a> ; <a href="https://www.pennylane.com/fr/tarifs" rel="noopener" target="_blank">Pennylane, tarifs</a> ; <a href="https://wikicompta.indy.fr/fr/articles/5430390-comment-faire-ma-declaration-de-tva-au-regime-normal" rel="noopener" target="_blank">Indy, déclaration de TVA au régime normal</a> (09/11/2026) ; <a href="https://www.indy.fr/prix/" rel="noopener" target="_blank">Indy, prix</a> (modifiée le 23/12/2026) ; <a href="https://support.tiime.fr/fr/articles/502859-declarer-votre-tva-depuis-tiime" rel="noopener" target="_blank">Tiime, déclarer votre TVA</a> (16/09/2026) ; <a href="https://www.tiime.fr/tarifs" rel="noopener" target="_blank">Tiime, tarifs</a> ; <a href="https://axonaut.com/blog/declaration-tva/" rel="noopener" target="_blank">Axonaut, déclaration de TVA</a> (mis à jour le 15/12/2026) ; <a href="https://finom.co/fr-fr/business-account-accounting/" rel="noopener" target="_blank">Finom, comptabilité</a>. Pages lues les 23 et 24/12/2026. Les montants de l'exemple sont fictifs. Règles et prix susceptibles d'évoluer : vérifiez auprès de votre service des impôts et de l'éditeur.</em></p>
 `.trim(),
   },
 ]
