@@ -628,6 +628,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <h2>La solution la plus simple</h2>
 <p>Un bon logiciel de facturation intègre toutes ces mentions automatiquement. Avec <a href="https://www.freebe.me/?utm_source=facturationpro&utm_medium=affiliation&utm_campaign=blog">Freebe</a> ou <a href="https://www.indy.fr/?ae=2183">Indy</a>, vous n'avez pas à vous en préoccuper : chaque facture générée est légalement conforme.</p>
 <p>Un <a href="/outils/modele-facture">modèle de facture gratuit</a> reprend ces mentions, calcule les totaux et s'imprime en PDF.</p>
+<p>Pour replacer ces mentions dans l'ensemble de la facturation d'un indépendant (TVA, numérotation, délais de paiement, archivage), voir le <a href="/guide/facturation-freelance-france-guide-complet">guide de la facturation freelance en France</a>.</p>
     `.trim(),
   },
   {
@@ -6571,7 +6572,7 @@ TVA autoliquidee par le preneur - Art. 283 1 du CGI / Art. 196 de la directive 2
 <li>Les coordonnées du client destinataire</li>
 <li>La désignation détaillée des prestations ou produits avec leur quantité</li>
 <li>Le prix unitaire HT et le total HT</li>
-<li>Le taux de TVA applicable ou la mention de franchise si vous êtes micro-entrepreneur sous le seuil de 37 500 EUR (services) ou 85 000 EUR (ventes en 2026)</li>
+<li>Le taux de TVA applicable ou la mention de franchise si vous êtes micro-entrepreneur sous le seuil de 37 500 EUR (services) ou 85 000 EUR (ventes en 2026), règles détaillées dans le <a href="/guide/facturation-freelance-france-guide-complet">guide de la facturation freelance en France</a></li>
 <li>Le total TTC</li>
 <li>Les conditions de paiement envisagées et les délais prévus</li>
 </ul>

@@ -433,6 +433,9 @@ export default function GuidePage() {
             <p className="text-gray-700 leading-relaxed mb-3">
               La situation des freelances depend directement de leur statut TVA, pas de leur statut juridique.
             </p>
+            <p className="text-gray-700 leading-relaxed mb-3">
+              Mentions, TVA, numerotation et delais de paiement d&apos;un freelance sont detailles dans le <a href="/guide/facturation-freelance-france-guide-complet" className="text-primary-600 hover:underline">guide de la facturation freelance en France</a>.
+            </p>
             <div className="space-y-4 my-6">
               <div className="card p-5 border-l-4 border-orange-400">
                 <h3 className="font-bold mb-2">Micro-entrepreneur en franchise de TVA</h3>

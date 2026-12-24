@@ -104,7 +104,7 @@ export default function HomePage() {
             <span className="whitespace-nowrap">choisir en 2026 ?</span>
           </h1>
           <p className="text-indigo-200 text-lg mb-8 max-w-2xl mx-auto">
-            Comparatif des 8 meilleurs outils pour freelances et auto-entrepreneurs.
+            Comparatif des 8 meilleurs outils de facturation pro pour freelances et auto-entrepreneurs.
             Tarifs, fonctionnalités, essais gratuits : tout est là.
           </p>
 
@@ -233,7 +233,7 @@ export default function HomePage() {
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-4">Facturation pro : ce qu&apos;un logiciel doit couvrir en 2026</h2>
           <p className="text-gray-700 mb-4">
-            La facturation pro désigne l&apos;émission de factures conformes par une entreprise ou un indépendant. Depuis la réforme, trois fonctions sont à vérifier dans un logiciel de facturation : la réception des factures électroniques à partir du 1er septembre 2026, l&apos;émission au format Factur-X, UBL ou CII selon la taille de l&apos;entreprise, et le transfert des données de transaction à l&apos;administration via une plateforme agréée.
+            La facturation pro désigne l&apos;émission de factures conformes par une entreprise ou un indépendant ; FacturationPro compare les logiciels pour freelances, auto-entrepreneurs, SASU, EURL et TPE. Depuis la réforme, trois fonctions sont à vérifier dans un logiciel de facturation : la réception des factures électroniques à partir du 1er septembre 2026, l&apos;émission au format Factur-X, UBL ou CII selon la taille de l&apos;entreprise, et le transfert des données de transaction à l&apos;administration via une plateforme agréée.
           </p>
           <ul className="list-disc pl-6 text-gray-700 space-y-2 mb-4">
             <li>Mentions obligatoires : <a href="/blog/mentions-obligatoires-facture-france" className="text-primary-600 hover:underline">liste complète des mentions d&apos;une facture</a>.</li>
